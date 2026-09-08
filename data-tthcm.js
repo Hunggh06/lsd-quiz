@@ -4552,3728 +4552,8 @@ window.TTHCM_DATA = {
    ]
   },
   {
-   "title": "TTHCM - Đề tổng hợp (15 đề 29-43, 375 câu)",
+   "title": "TTHCM - Đề Tổng hợp 1 (Đề 29-33) (125 câu)",
    "questions": [
-    {
-     "q": "Hãy tìm đáp án nhấn mạnh tư tưởng pháp trị nhân văn Hồ Chí Minh?",
-     "options": {
-      "A": "Pháp luật phải thẳng tay trừng trị những kẻ bất liêm, bất kỳ kẻ ấy ở địa vị nào, làm nghề nghiệp gì",
-      "B": "Nhục hình là lối dã man, là cách của đế quốc tư bản phong kiến, nó dùng để trị quần chúng, trị cách mạng. Chúng ta có chính sách đúng, có lý lẽ đúng, có lực lượng mạnh, sao còn dùng cách dã man",
-      "C": "Chính phủ tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu",
-      "D": "Chúng ta phải có một Hiến pháp dân chủ"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-1",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10850
-    },
-    {
-     "q": "Tìm đáp án xác định tầm quan trọng của văn hóa kiến thức đối với mạnh yếu của dân tộc?",
-     "options": {
-      "A": "Đề nghị mở một chiến dịch để chống nạn mù chữ.",
-      "B": "Một dân tộc dốt là một dân tộc yếu.",
-      "C": "Mở một chiến dịch giáo dục lại tinh thần nhân dân bằng cách thực hiện : cần, kiệm, liêm, chính.",
-      "D": "Chúng ta phải làm cho dân tộc chúng ta trở nên một dân tộc dũng cảm, yêu nước, yêu lao động, một dân tộc xứng đáng với nước Việt Nam độc lập."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-2",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10851
-    },
-    {
-     "q": "Tìm đáp án thể hiện tư tưởng giáo dục nhân văn của Hồ Chí Minh?",
-     "options": {
-      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành.",
-      "B": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh, nước biếc câu cá, trồng hoa, sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi.",
-      "C": "Đối với cha mẹ, vợ con (của thương binh và liệt sĩ) mà thiếu sức lao động và túng thiếu, thì chính quyền địa phương (nếu ở nông thôn thì chính quyền xã cùng hợp tác xã nông nghiệp) phải giúp đỡ họ có công ăn việc làm thích hợp, quyết không để họ bị đói",
-      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân, ta cũng phải giúp họ tiến bộ bằng cách làm cho cái phần thiện nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-3",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10852
-    },
-    {
-     "q": "Tìm đáp án không đúng về chữ Chính trong tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Tự mình phải Chính trước, mới giúp được người khác Chính.",
-      "B": "Chính là gốc rễ của Cần, Kiệm, Liêm.",
-      "C": "Làm việc Chính, là người Thiện.",
-      "D": "Chính nghĩa là không tà, nghĩa là thẳng thắn, đúng đắn."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-4",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10853
-    },
-    {
-     "q": "Tìm đáp án thể hiện biện pháp thực hiện chữ Cần theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Cần là siêng năng, chăm chỉ, cố gắng, dẻo dai.",
-      "B": "Cần là làm việc phải đặt ra mục tiêu, lập kế hoạch và phân công công việc rõ ràng, Cần phải đi với Chuyên.",
-      "C": "Cần là mọi người đều phải Cần, cả nước đều phải Cần.",
-      "D": "Cả nước siêng năng thì nước mạnh giàu."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-5",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10854
-    },
-    {
-     "q": "Tìm đáp án xác định quan hệ đúng đắn với mọi người?",
-     "options": {
-      "A": "Phải thực hành chữ Bác - ái.",
-      "B": "Chớ nịnh hót người trên. Chớ xem thường người dưới.",
-      "C": "Phải để việc nước lên trên việc tư, việc nhà.",
-      "D": "Thái độ phải chân thành, khiêm tốn, phải thật thà đoàn kết."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-6",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10855
-    },
-    {
-     "q": "Tìm đáp án thể hiện biện pháp thực hiện chữ Liêm trong tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Liêm là phải trong sạch, không tham lam.",
-      "B": "Liêm là mọi người đều phải Liêm.",
-      "C": "Quan tham vì dân dại.",
-      "D": "Liêm là phải tuyên truyền và kiểm soát, giáo dục và pháp luật, từ trên xuống dưới, từ dưới lên trên."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-7",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10856
-    },
-    {
-     "q": "Tìm đáp án xác định các lĩnh vực cần thực hiện chữ Kiệm?",
-     "options": {
-      "A": "Kiệm là tiết kiệm, không xa xỉ, không hoang phí, không bừa bãi.",
-      "B": "Kiệm không phải là bủn xỉn.",
-      "C": "Kiệm là khéo tổ chức, sắp xếp.",
-      "D": "Kiệm là tiết kiệm thời gian, tiền của, sức lao động."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-8",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10857
-    },
-    {
-     "q": "Tìm đáp án xác định nội dung của chữ Cần trong tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Cần là siêng năng, chăm chỉ, cố gắng, dẻo dai.",
-      "B": "Cần là phải có kế hoạch, có phân công.",
-      "C": "Cần phải đi với Chuyên. Cần là chống lại sự lười biếng.",
-      "D": "Lười biếng là kẻ địch của chữ Cần, lười biếng là kẻ địch của dân tộc."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-9",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10858
-    },
-    {
-     "q": "Tìm đáp án thể hiện sai tư tưởng Hồ Chí Minh về đạo đức?",
-     "options": {
-      "A": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân.",
-      "B": "Đạo đức cũ và đạo đức mới căn bản là không khác nhau.",
-      "C": "Người đảng viên, người cán bộ tốt muốn trở nên người cách mạng chân chính, không có gì là khó cả. Điều đó hoàn toàn do lòng mình mà ra.",
-      "D": "Cần, Kiệm, Liêm, Chính là nền tảng của đời sống mới."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-10",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10859
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh trong các luận điểm sau?",
-     "options": {
-      "A": "Hãy xoá bỏ tình trạng người bóc lột người thì tình trạng dân tộc này bóc lột dân tộc khác sẽ bị xoá bỏ",
-      "B": "Khi mà sự đối kháng giữa các giai cấp trong nội bộ dân tộc không còn nữa thì sự thù địch giữa các dân tộc cũng đồng thời mất theo",
-      "C": "Giải phóng giai cấp là nhiệm vụ trung tâm, là điều kiện để giải phóng dân tộc",
-      "D": "Trong điều kiện các nước thuộc địa thì giải phóng dân tộc là cơ sở để giải phóng giai cấp, giải phóng con người"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-11",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10860
-    },
-    {
-     "q": "Xác định luận điểm viết thiếu nội dung quan trọng về đại đoàn kết dân tộc trong tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, gồm công nhân, nông dân và các tầng lớp nhân dân lao động khác",
-      "B": "Tính chất của đại đoàn kết là rộng rãi, chặt chẽ và lâu dài",
-      "C": "Trong công tác đoàn kết phải chống khuynh hướng cô độc hẹp hòi và đoàn kết vô nguyên tắc",
-      "D": "Trong mấy triệu người cũng có người thế này thế khác. Vậy nên ta phải khoan hồng đại độ"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-12",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10861
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh xác định đoàn kết là một chính sách cơ bản có tính chiến lược, nhất quán lâu dài?",
-     "options": {
-      "A": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
-      "B": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
-      "C": "Đoàn kết là một chính sách dân tộc, không phải là một thủ đoạn chính trị",
-      "D": "Đoàn kết của ta không những rộng rãi mà còn lâu dài."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-13",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10862
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh thể hiện rõ nhất giá trị nhân văn trong đạo đức mới?",
-     "options": {
-      "A": "Đối với mọi người phải thực hành chữ Bác ái",
-      "B": "Người siêng năng thì mau tiến bộ. Cả nước siêng năng thì nước mạnh giàu",
-      "C": "Để thực hiện chữ Liêm, cần có tuyên truyền và kiểm soát, giáo dục và pháp luật, từ trên xuống, từ dưới lên",
-      "D": "Người có 4 đức: cần, kiệm, liêm, chính.Thiếu một đức thì không thành người"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-14",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10863
-    },
-    {
-     "q": "Tìm luận điểm mà Hồ Chí Minh đã nhấn mạnh giá trị nhân văn trong trọng trách lãnh đạo đất nước của Chính phủ?",
-     "options": {
-      "A": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước hoàn toàn thắng lợi thì công việc đầu tiên của Chính phủ là công việc đối với con người",
-      "B": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân tộc ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành",
-      "C": "Đoàn kết là môt truyền thống cưc kỳ quý báu của Đảng và nhân dân ta. Cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
-      "D": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-15",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10864
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh xác định đại đoàn kết là nhiệm vụ có ý nghĩa chiến lược, lâu dài?",
-     "options": {
-      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
-      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
-      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc; ta còn phải đoàn kết để xây dựng nước nhà",
-      "D": "Đoàn kết là một chính sách dân tộc, không phải là một thủ đoạn chính trị"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-16",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10865
-    },
-    {
-     "q": "Phát hiện một điểm viết sai tư tưởng Hồ Chí Minh về ba kẻ địch của chủ nghĩa xã hội?",
-     "options": {
-      "A": "Chủ nghĩa tư bản và bọn đế quốc là kẻ địch rất nguy hiểm",
-      "B": "Thói quen và truyền thống lạc hậu cũng là kẻ địch to, nhưng chúng ta có thể trấn áp nó",
-      "C": "Loại kẻ địch thứ ba là chủ nghĩa cá nhân",
-      "D": "Chủ nghĩa cá nhân là bạn đồng minh của hai kẻ địch trên"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-17",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10866
-    },
-    {
-     "q": "Tìm câu thể hiện sai tư tưởng Hồ Chí Minh về vai trò của Chủ nghĩa dân tộc?",
-     "options": {
-      "A": "Chủ nghĩa dân tộc đã gây nên cuộc nổi dậy chống thuế năm 1908",
-      "B": "Chủ nghĩa dân tộc thúc giục thanh niên bãi khóa",
-      "C": "Chủ nghĩa dân tộc làm nhà vua mưu tính khởi nghĩa 1917",
-      "D": "Chủ nghĩa dân tộc thức tỉnh ý thức đấu tranh giai cấp của toàn dân"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-18",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10867
-    },
-    {
-     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã xuất phát từ thực tiễn, không giáo điều khi tiếp nhận chủ nghĩa Mác?",
-     "options": {
-      "A": "Cuộc đấu tranh giai cấp không diễn ra giống như ở phương Tây",
-      "B": "Xem xét lại chủ nghĩa Mác về cơ sở lịch sử của nó, củng cố nó bằng dân tộc phương Đông",
-      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
-      "D": "Mác đã xây dựng học thuyết của mình trên một triết lý nhất định của lịch sử, nhưng lịch sử nào ? Lịch sử châu Âu. Mà châu Âu là gì ? Đó chưa phải là toàn thể nhân loại"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-19",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10868
-    },
-    {
-     "q": "Tìm nội dung thể hiện tư tưởng Hồ Chí Minh về chủ trương đại đoàn kết rộng rãi trong cách mạng Việt Nam?",
-     "options": {
-      "A": "Chiến tranh đã làm thay đổi chủ nghĩa dân tộc",
-      "B": "Chủ nghĩa dân tộc là động lực lớn của đất nước.",
-      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
-      "D": "Đảng phải hết sức liên lạc với tiểu tư sản trí thức, trung nông, thanh niên, Tân Việt để kéo họ đi vào phe vô sản giai cấp. Còn đối với bọn phú nông, trung, tiểu địa chủ và tư bản An Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng, ít lâu mới làm c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-20",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10869
-    },
-    {
-     "q": "Tìm nội dung trong \"Di chúc\" của Hồ Chí Minh thể hiện sự mẫn cảm và tầm nhìn xa của Người đối với việc ngăn ngừa nguy cơ suy thoái trong Đảng?",
-     "options": {
-      "A": "Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
-      "B": "Trong Đảng thực hành dân chủ rộng rãi để củng cố và phát triển sự đoàn kết và thống nhất của Đảng. Phải có tình đồng chí thương yêu lẫn nhau",
-      "C": "Ngay sau khi cuộc kháng chiến chống Mỹ cứu nước hoàn toàn thắng lợi, việc cần làm trước tiên là chỉnh đốn lại Đảng",
-      "D": "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-21",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10870
-    },
-    {
-     "q": "Phát hiện một ý kiến còn thiếu nội dung quan trọng trong quan niệm của Hồ Chí Minh về con người?",
-     "options": {
-      "A": "Chữ người, nghĩa hẹp là gia đình, anh em, họ hàng, bạn bè. Nghĩa rộng là đồng bào cả nước",
-      "B": "Dù màu da có khác nhau, trên đời này chỉ có hai giống người: giống người bóc lột và giống người bị bóc lột",
-      "C": "Trên quả đất có hàng muôn triệu người. Song số người ấy có thể chia làm hai hạng: người thiện và người ác",
-      "D": "Và cũng chỉ có một mối tình hữu ái là thật mà thôi: tình hữu ái vô sản"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-22",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10871
-    },
-    {
-     "q": "Chỉ ra luận điểm bao quát nhất của Hồ Chí Minh về tác phong cần có trong học tập lý luận?",
-     "options": {
-      "A": "Phải nêu cao tác phong độc lập suy nghĩ và tự do tư tưởng",
-      "B": "Đọc tài liệu thì phải đào sâu hiểu kỹ",
-      "C": "Không tin một cách mù quáng từng câu một trong sách",
-      "D": "Có vấn đề chưa thật thông suốt thì mạnh dạn đề ra và thảo luận cho vỡ lẽ"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-23",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10872
-    },
-    {
-     "q": "Tìm đáp án thể hiện sai nội dung Nghị Quyết TW 8 (tháng 5-1941) của Hồ Chí Minh?",
-     "options": {
-      "A": "Chiến thuật hiện tại của Đảng là phải vận dụng một phương pháp hiệu triệu hết sức thống thiết",
-      "B": "Mặt trận hiệu triệu của Đảng hiện nay không thể gọi như trước mà phải đổi ra cái tên khác cho có tính chất giai cấp hơn",
-      "C": "Đánh thức được tinh thần dân tộc xưa nay trong nhân dân",
-      "D": "Cốt yếu của cuộc vận động hiện thời là làm thế nào đánh đuổi được giặc Pháp- Nhật"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-24",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10873
-    },
-    {
-     "q": "Tìm luận điểm đúng theo Tư tưởng Hồ Chí Minh về mâu thuẫn cơ bản của xã hội Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX?",
-     "options": {
-      "A": "Mâu thuẫn giữa giai cấp nông dân với giai cấp địa chủ",
-      "B": "Mâu thuẫn giữa giai cấp công nhân với giai cấp tư sản",
-      "C": "Mâu thuẫn giữa triều đình phong kiến lỗi thời với nhu cầu phát triển",
-      "D": "Mâu thuẫn giữa toàn thể dân tộc với đế quốc thực dân Pháp"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
-     "id": "tthcm-TONGHOP-25",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
-     "question_id": 10874
-    },
-    {
-     "q": "Tìm đáp án thể hiện tư tưởng giáo dục nhân văn Hồ Chí Minh?",
-     "options": {
-      "A": "Tôi hiến cả đời tôi cho dân tộc tôi",
-      "B": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng và gộp cả những đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi",
-      "C": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh nước biếc để câu cá, trồng hoa sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi",
-      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân ta phải giúp họ tiến bộ bằng cách làm cho cái phần thiện trong con người nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-26",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10825
-    },
-    {
-     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã đánh giá đúng vai trò của chủ nghĩa dân tộc đối với cách mạng Việt Nam?",
-     "options": {
-      "A": "Cuộc đấu tranh giai cấp không diễn ra giống như ở phương Tây",
-      "B": "Chủ nghĩa dân tộc là động lực lớn của đất nước",
-      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
-      "D": "Nếu nông dân gần như chẳng có gì thì địa chủ cũng không có vốn liếng gì lớn"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-27",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10826
-    },
-    {
-     "q": "Tìm nội dung xác định vai trò quyết định của đại đoàn kết dân tộc đối với sự tồn vong và phát triển của đất nước Việt Nam?",
-     "options": {
-      "A": "Lúc nào nhân dân ta đoàn kết muôn người như một t.hì nước ta độc lập tự do. Trái lại lúc nào dân ta không đoàn kết thì bị nước ngoài xâm lấn",
-      "B": "Bất kỳ ai mà thật thà tán thành hòa bình, thống nhất, độc lập, dân chủ thì dù người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
-      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc, ta còn phải đòan kết xây dựng nước nhà",
-      "D": "Ai có tài, có đức, có sức,có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-28",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10827
-    },
-    {
-     "q": "Tìm nội dung trong tư tưởng Hồ Chí Minh xác định mức độ rộng rãi của khối đại đoàn kết dân tộc?",
-     "options": {
-      "A": "Lúc nào nhân dân ta đoàn kết muôn người như một thì nước ta độc lập tự do. Trái lại lúc nào dân ta không đoàn kết thì bị nước ngoài xâm lấn",
-      "B": "Bất kỳ ai mà thật thà tán thành hòa bình thống nhất độc lập dân chủ thì dù người đó trước đây chống đối chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
-      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc, ta còn phải đoàn kết xây dựng nước nhà",
-      "D": "Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-29",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10828
-    },
-    {
-     "q": "Tìm nội dung nhấn mạnh yếu tố tình cảm nhân văn để củng cố sự đoàn kết của Đảng trong ‘‘Di Chúc’’ của Hồ Chí Minh?",
-     "options": {
-      "A": "Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
-      "B": "Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ trung thành của nhân dân",
-      "C": "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư",
-      "D": "Trong Đảng thực hành dân chủ rộng rãi để củng cố và phát triển sự đoàn kết và thống nhất của Đảng. Phải có tình đồng chí thương yêu lẫn nhau"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-30",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10829
-    },
-    {
-     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã nhấn mạnh giá trị nhân văn trong việc học tập chủ nghĩa Mác – Lênin?",
-     "options": {
-      "A": "Hiểu chủ nghĩa Mác Lênin tức là cách mạng phân công cho việc gì đều phải làm tròn nhiệm vụ",
-      "B": "Không nên đào tạo ra những con người thuộc sách làu làu, cụ Mác nói thế này, cụ Lênin nói thế kia, nhưng quét nhà lại để cho nhà đầy rác",
-      "C": "Hiểu chủ nghĩa Mác Lênin là phải sống với nhau có tình có nghĩa",
-      "D": "Học tập những chân lý tuyệt đối của chủ nghĩa Mác - Lênin để áp dụng một cách sáng tạo vào hoàn cảnh thực tế của nước ta"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-31",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10830
-    },
-    {
-     "q": "Tìm một ý kiến viết sai nội dung tư tưởng Hồ Chí Minh về Cần, Kiệm, Liêm, Chính?",
-     "options": {
-      "A": "Cần là lao động cần cù, siêng năng, lao động có kế hoạch, sáng tạo, có năng suất lao động cao",
-      "B": "Kiệm là không xa xỉ, không hoang phí, không bừa bãi",
-      "C": "Liêm là không tham địa vị, không tham tiền tài, không tham sung sướng, không ham người tâng bốc mình",
-      "D": "Chính là trong sạch, không tham lam đồng xu, hạt thóc của Nhà nước, của dân"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-32",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10831
-    },
-    {
-     "q": "Chỉ ra luận điểm chứng tỏ Hồ Chí Minh có tầm nhìn xa về sự cần thiết phải phát triển kinh tế nhiều thành phần?",
-     "options": {
-      "A": "Trong chế độ dân chủ mới, có năm loại kinh tế khác nhau (1953)",
-      "B": "Chúng tôi chủ trương làm cho tư bản Việt Nam phát triển. Mà chỉ có độc lập thì tư bản Việt Nam mới phát triển (1947)",
-      "C": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng",
-      "D": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-33",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10832
-    },
-    {
-     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về xây dựng kinh tế cũng đồng thời là xây dựng văn hoá?",
-     "options": {
-      "A": "Đảng ta là một đảng cầm quyền",
-      "B": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
-      "C": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc ‘‘Đầu tiên là công việc đối với con người’’",
-      "D": "Công việc xây dựng và khôi phục đất nước sau thắng Mỹ rất to lớn, nặng nề, phức tạp mà cũng rất vẻ vang. Đây là cuộc chiến đấu chống lại những gì đã cũ kỹ, hư hỏng, để tạo ra những cái mới mẻ, tốt tươi"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-34",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10833
-    },
-    {
-     "q": "Tìm câu thể hiện đức tính tiết kiệm vì dân của Hồ Chí Minh trong các câu dưới đây?",
-     "options": {
-      "A": "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết. Đảng phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội “vừa hồng vừa chuyên”",
-      "B": "Đảng ta là một đảng cầm quyền",
-      "C": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
-      "D": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc ‘‘Đầu tiên là công việc đối với con người’"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-35",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10834
-    },
-    {
-     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về sự thống nhất giữa đức và tài trong sự nghiệp giáo dục con người?",
-     "options": {
-      "A": "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết. Đảng phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội “vừa hồng vừa chuyên”",
-      "B": "Đảng ta là một đảng cầm quyền",
-      "C": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
-      "D": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc đầu tiên là công việc đối với con người"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-36",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10835
-    },
-    {
-     "q": "Tìm câu Hồ Chí Minh nhấn mạnh yếu tố nhân văn trong thực hiện việc xây dựng khối đại đoàn kết dân tộc?",
-     "options": {
-      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
-      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
-      "C": "Đoàn kết của ta không những rộng rãi mà còn lâu dài",
-      "D": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-37",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10836
-    },
-    {
-     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về mục tiêu cao cả của Chính phủ đối với dân?",
-     "options": {
-      "A": "Nếu nước độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có nghĩa lí gì",
-      "B": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
-      "C": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân",
-      "D": "Việc gì có lợi cho dân, ta phải hết sức làm. Việc gì có hại đến dân, ta phải hết sức tránh"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-38",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10837
-    },
-    {
-     "q": "Tìm luận điểm thể hiện tư tưởng cốt lõi trong “Chiến thuật vận động” của Nghị Quyết TW 8 (tháng 5.1941)?",
-     "options": {
-      "A": "Những khẩu hiệu cao chưa thực hiện được trong tình thế hiện tại thì không để vào",
-      "B": "Chiến thuật hiện tại của Đảng là phải vận dụng một phương pháp hiệu triệu hết sức thống thiết",
-      "C": "Đánh thức được tinh thần dân tộc xưa nay trong nhân dân",
-      "D": "Cốt yếu của cuộc vận động hiện thời là làm thế nào đánh đuổi được giặc Pháp- Nhật"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-39",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10838
-    },
-    {
-     "q": "Chỉ ra luận điểm thể hiện lý tưởng nhân văn Hồ Chí Minh?",
-     "options": {
-      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành",
-      "B": "Sau khi tôi qua đời, chớ nên tổ chức điếu phúng linh đình, để khỏi lãng phí thì giờ và tiền bạc của nhân dân",
-      "C": "Lúc chúng ta nâng bát cơm mà ăn, nghĩ đến kẻ đói khổ, chúng ta không khỏi động lòng. Vậy tôi xin đề nghị với đồng bào cả nước, tôi xin thực hành trước: cứ 10 ngày nhịn ăn một bữa, mỗi tháng nhịn 3 bữa. Đem gạo đó (mỗi bữa một bơ) để cứu dân nghèo",
-      "D": "Tôi tuyệt nhiên không ham muốn công danh phú quý chút nào. Bây giờ phải gánh chức Chủ tịch là vì đồng bào ủy thác thì tôi phải gánh sức làm, cũng như một người lính vâng mệnh lệnh của quốc dân ra trước mặt trận. Bao giờ đồng bào cho tôi lui, thì tôi rấ"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-40",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10839
-    },
-    {
-     "q": "Tìm đáp án đúng về các tiền đề tư tưởng - lý luận hình thành Tư tưởng Hồ Chí Minh:",
-     "options": {
-      "A": "Truyền thống văn hóa dân tộc",
-      "B": "Chủ nghĩa Mác - Lênin",
-      "C": "Tinh hoa văn hóa nhân loại",
-      "D": "Cả a, b, c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-41",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10840
-    },
-    {
-     "q": "Tìm một nhân tố không thuộc về phẩm chất cá nhân của Nguyễn Ái Quốc?",
-     "options": {
-      "A": "Là người có tư duy độc lập, tự chủ, sáng tạo và đầu óc phê phán, nhạy bén với cái mới",
-      "B": "Là người khổ công học tập, bản lĩnh kiên cường",
-      "C": "Là người dân của một dân tộc bị áp bức",
-      "D": "Là một người yêu nước, thương dân"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-42",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10841
-    },
-    {
-     "q": "Các đáp án sau đây viết về xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX. Tìm đáp án nhầm lẫn?",
-     "options": {
-      "A": "Xã hội Việt Nam có nhiều biến động: chính quyền triều Nguyễn đã từng bước khuất phục trước sự xâm lược của thực dân Pháp",
-      "B": "Nhiều quốc gia độc lập đã trở thành thuộc địa của thực dân Pháp",
-      "C": "Tư tưởng mang ý thức hệ phong kiến của những người lãnh đạo phong trào cách mạng đã lỗi thời",
-      "D": "Cách mạng Việt Nam khủng hoảng về đường lối cứu nước"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-43",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10842
-    },
-    {
-     "q": "Trong bài “Con đường dẫn tôi đến với chủ nghĩa Lênin” điều Nguyễn Ái Quốc muốn nghe thảo luận hơn cả là điều gì?",
-     "options": {
-      "A": "Thảo luận về chiến tranh thế giới thứ nhất",
-      "B": "Thảo luận Cách mạng vô sản",
-      "C": "Thảo luận quốc tế nào bênh vực nhân dân các nước thuộc địa",
-      "D": "Thảo luận vận mệnh của giai cấp công nhân."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-44",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10843
-    },
-    {
-     "q": "Theo bạn thì học chủ nghĩa Mác theo cách nào là đúng?",
-     "options": {
-      "A": "Học chủ nghĩa Mác là học tập cái tinh thần xử trí mọi việc, đối với mọi người và đối với bản thân mình",
-      "B": "Học thuộc lòng một số sách vở của chủ nghĩa Mác - Lênin",
-      "C": "Học lý luận của Mác về đấu tranh giai cấp thì mình cũng phải ra khẩu hiệu giai cấp tranh đấu",
-      "D": "Học chủ nghĩa Mác - Lênin để tìm ra những kết luận có sẵn cho con đường giải phóng dân tộc"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-45",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10844
-    },
-    {
-     "q": "Nguyễn Ái Quốc đã tiếp nhận được giá trị tinh thần từ nền văn hóa phương Tây? Tìm đáp án không đúng?",
-     "options": {
-      "A": "Tư tưởng về xây dựng Nhà nước Pháp quyền của dân, do dân và vì dân",
-      "B": "Tư tưởng tự do, bình đẳng, bác ái trong bản Tuyên ngôn Nhân quyền và Dân quyền của cách mạng Pháp 1791",
-      "C": "Tiếp thu giá trị của tưởng nhân quyền được ghi trong Tuyên ngôn độc lập của nước Mỹ 1776",
-      "D": "Học thuyết “Tam dân” của Tôn Trung Sơn"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-46",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10845
-    },
-    {
-     "q": "Phát hiện một luận điểm nhầm lẫn trong các câu viết sau đây?",
-     "options": {
-      "A": "Nguyễn ái Quốc đến với chủ nghĩa Mác - Lênin theo phương pháp nhận thức mác xít, đồng thời theo lối “đắc ý, vong ngôn'ơ",
-      "B": "Nguyễn Ái Quốc đến với chủ nghĩa Mác - Lênin để đáp ứng nhu cầu nhận thức của mình",
-      "C": "Trong 10 năm (1911-1920) của quá trình tìm đường cứu nước, Nguyễn Ái Quốc đã hoàn thiện cho bản thân mình bản lĩnh tư duy độc lập, tự chủ, sáng tạo, nhờ đó khi tiếp thu chủ nghĩa Mác và vận dụng chủ nghĩa Mác - Lênin không rơi vào giáo điều sao chép",
-      "D": "Khi đến với Chủ nghĩa Mác- Lênin, Nguyễn Ái Quốc đã có một học vấn chắc chắn, năng lực trí tuệ sắc sảo"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-47",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10846
-    },
-    {
-     "q": "Nhân tố nào sau đây thuộc về phẩm chất trí tuệ đặc sắc nhất làm tiền đề cho Nguyễn ái Quốc trở thành nhà tư tưởng?",
-     "options": {
-      "A": "Sự khổ công học tập, tinh thần nhẫn nại quyết tâm theo đuổi mục tiêu",
-      "B": "Tư duy độc lập, tự chủ sáng tạo, với đầu óc phê phán tinh tường, sáng suốt trong nghiên cứu lý luận và tổng kết lý luận, thực tiễn",
-      "C": "Tình cảm mãnh liệt của một con người suốt đời yêu nước thương dân",
-      "D": "Ý chí rất cao của một chiến sĩ cộng sản nhiệt thành cách mạng"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-48",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10847
-    },
-    {
-     "q": "Nhân tố nào sau đây là phẩm chất căn bản xuyên suốt cuộc đời hoạt động của Nguyễn Tất Thành- Nguyễn Ái Quốc- Hồ Chí Minh?",
-     "options": {
-      "A": "Sự khổ công học tập, tinh thần nhẫn nại quyết tâm theo đuổi mục tiêu",
-      "B": "Tư duy độc lập, tự chủ sáng tạo, với đầu óc phê phán tinh tường, sáng suốt trong nghiên cứu lý luận và tổng kết lý luận, thực tiễn",
-      "C": "Tình cảm mãnh liệt của một con người suốt đời yêu nước thương dân",
-      "D": "Ý chí rất cao của một chiến sĩ cộng sản nhiệt thành cách mạng"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-49",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10848
-    },
-    {
-     "q": "“Một trong những nguồn gốc của tư tưởng Hồ Chí Minh là tiếp thu văn hóa phương Đông”. Tìm luận điểm viết nhầm?",
-     "options": {
-      "A": "Tiếp thu những mặt tích cực của Nho giáo",
-      "B": "Kế thừa các giá trị văn hóa tiến bộ của thời kỳ Phục hưng",
-      "C": "Tiếp thu chủ nghĩa Tam dân của Tôn Trung Sơn",
-      "D": "Tiếp thu tư tưởng vị tha của Phật Giáo"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
-     "id": "tthcm-TONGHOP-50",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
-     "question_id": 10849
-    },
-    {
-     "q": "Phát hiện một đáp án viết sai về con đường đến với chủ nghĩa Mác - Lênin của Hồ Chí Minh?",
-     "options": {
-      "A": "Trên hành trình tìm đường cứu nước ở lứa tuổi 20, điều mà Nguyễn ái Quốc muốn biết hơn cả khi tham gia các cuộc thảo luận là Quốc tế nào bênh vực nhân dân các nước thuộc địa",
-      "B": "Trong quá trình bôn ba tìm đường cứu nước, Nguyễn ái Quốc đã hoàn thiện cho mình bản lĩnh tư duy độc lập, tự chủ, sáng tạo, nhờ đó khi tiếp thu và vận dụng chủ nghĩa Mác - Lênin không rơi vào giáo điều, sao chép",
-      "C": "Ngay từ đầu, chủ nghĩa cộng sản đã đưa Nguyễn ái Quốc tin theo chủ nghĩa Lênin, tin theo Quốc tế thứ ba",
-      "D": "Nguyễn ái Quốc tiếp thu lý luận Mác - Lênin theo phương pháp nhận thức macxít, đồng thời theo lối “đắc ý, vong ngôn” của văn hóa phương Đông."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-51",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10800
-    },
-    {
-     "q": "Tìm luận điểm viết sai tư tưởng Hồ Chí Minh trong tài liệu ‘‘Báo cáo về Bắc kỳ, Trung Kỳ và Nam kỳ’’?",
-     "options": {
-      "A": "Đấu tranh giai cấp không diễn ra gay gắt và quyết liệt giống như ở phương Tây",
-      "B": "Xung đột quyền lợi của họ giảm thiểu",
-      "C": "Chiến tranh đã làm thay đổi chủ nghĩa dân tộc",
-      "D": "Đối với phương Đông, trong đó có Việt Nam, giải phóng giai cấp là nhiệm vụ trên hết, trước hết"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-52",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10801
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh trong các đáp án sau?",
-     "options": {
-      "A": "Mỗi một người phải nhớ rằng có độc lập mới tự lập, có tự cường mới tự do",
-      "B": "Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hoàn bình, độc lập và phát triển",
-      "C": "Việt Nam chủ động hội nhập kinh tế quốc tế và khu vực",
-      "D": "Phát huy tối đa nội lực, nâng cao hiệu quả hợp tác quốc tế"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-53",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10802
-    },
-    {
-     "q": "Tìm luận điểm thể hiện tư duy độc lập, sáng tạo của Nguyễn Ái Quốc khi tiếp nhận chủ nghĩa Mác- Lênin được thể hiện trong tài liệu “Báo cáo về Bắc kỳ, Trung kỳ và Nam kỳ”?",
-     "options": {
-      "A": "Nếu nông dân chỉ sống bằng cái tối thiểu cần thiết thì đời sống của địa chủ cũng chẳng có gì là xa hoa",
-      "B": "Xung đột về quyền lợi của họ được giảm thiểu. Điều đó không thể chối cãi được",
-      "C": "Mai đây, khi CNTB phương Tây làm thay đổi phương Đông thì đấu tranh giai cấp ở đó có trở nên quyết liệt hay không? Đại thể là có, nếu xét gương của Nhật Bản",
-      "D": "Dù sao thì cũng không thể cấm bổ sung \"cơ sở lịch sử\" của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời mình không thể có được"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-54",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10803
-    },
-    {
-     "q": "Chỉ ra luận điểm chứng tỏ Hồ Chí Minh có tầm nhìn xa về sự cần thiết phải phát triển kinh tế tư nhân?",
-     "options": {
-      "A": "Chủ nghĩa dân tộc là động lực lớn của đất nước (1924)",
-      "B": "Chúng tôi chủ trương làm cho tư bản Việt Nam phát triển. Mà chỉ có độc lập thì tư bản Việt Nam mới phát triển (1947)",
-      "C": "Đoàn kết của ta không những rộng rãi mà còn lâu dài",
-      "D": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-55",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10804
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh xác định cơ sở cơ bản để thực hiện đại đoàn kết dân tộc?",
-     "options": {
-      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
-      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ.",
-      "C": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ",
-      "D": "Trong mấy triệu người cũng có người thế này thế khác, nhưng thế này thế khác đều dòng dõi tổ tiên ta… nên ai cũng có ít hay nhiều lòng ái quốc"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-56",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10805
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh về bản chất dân chủ của Chính phủ nước Việt Nam Dân chủ Cộng hoà?",
-     "options": {
-      "A": "Nếu không có nhân dân thì Chính phủ không đủ lực lượng. Nếu không có Chính phủ thì nhân dân không có ai dẫn đường",
-      "B": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
-      "C": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân",
-      "D": "Việc gì có lợi cho dân, ta phải hết sức làm. Việc gì có hại đến dân, ta phải hết sức tránh."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-57",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10806
-    },
-    {
-     "q": "Tìm luận điểm thể hiện tư tưởng Hồ Chí Minh về ‘‘độc lập dân tộc gắn liền với chủ nghĩa xã hội”?",
-     "options": {
-      "A": "Nếu không có nhân dân thì Chính phủ không đủ lực lượng. Nếu không có Chính phủ thì nhân dân không có ai dẫn đường",
-      "B": "Nếu nước độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có nghĩa lí gì",
-      "C": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
-      "D": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-58",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10807
-    },
-    {
-     "q": "Tìm luận điểm thể hiện tình cảm nhân văn Hồ Chí Minh?",
-     "options": {
-      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân tộc ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành",
-      "B": "Đoàn kết của ta không những rộng rãi mà còn đoàn kết lâu dài",
-      "C": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân",
-      "D": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng, và gộp cả những nỗi đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-59",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10808
-    },
-    {
-     "q": "Tìm luận điểm của Hồ Chí Minh xác định vai trò của đạo đức đối với người cách mạng?",
-     "options": {
-      "A": "Đạo đức cũ là đạo đức thủ cựu, nó vì danh vọng của cá nhân",
-      "B": "Đạo đức mới là vĩ đại, nó vì sự nghiệp chung của dân tộc, của loài người",
-      "C": "Đạo đức là cái gốc của người cách mạng",
-      "D": "Người có 4 tính (cần, kiệm, liêm, chính). Thiếu một tính không thành người"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-60",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10809
-    },
-    {
-     "q": "Tìm luận điểm thể hiện quan niệm của Hồ Chí Minh về nghĩa rộng của chữ Cần?",
-     "options": {
-      "A": "Người siêng học tập thì mau biết",
-      "B": "Người siêng nghĩ ngợi thì hay có sáng kiến",
-      "C": "Người siêng làm thì nhất định thành công",
-      "D": "Cả nước siêng năng thì nước mạnh giàu"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-61",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10810
-    },
-    {
-     "q": "Tìm luận điểm thể hiện quan niệm mới của Hồ Chí Minh về chữ Liêm?",
-     "options": {
-      "A": "Liêm là trong sạch, không tham lam",
-      "B": "Ngày xưa, dưới chế độ phong kiến, những người làm quan không đục khoét dân, thì gọi là Liêm, chữ Liêm ấy chỉ có nghĩa hẹp",
-      "C": "Chữ Liêm phải đi đôi với chữ Kiệm",
-      "D": "Ngày nay, chữ Liêm có nghĩa rộng hơn, là mọi người đều phải Liêm"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-62",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10811
-    },
-    {
-     "q": "Chỉ ra ý kiến của Hồ Chí Minh về giáo dục con người?",
-     "options": {
-      "A": "Bản chất con người vốn thiện nên chủ trương đức trị, coi trọng biện pháp giáo dục",
-      "B": "Bản chất con người vốn tính ác nên chủ trương pháp trị",
-      "C": "Bản chất con người vốn thiện vì do Chúa sinh ra nên khuyến khích cuộc sống tâm linh hướng thiện",
-      "D": "Trong mỗi con người đều có cái thiện và cái ác ở trong lòng. Ta phải biết làm cho phần tốt ở trong mỗi con người nảy nở như hoa mùa xuân để phần xấu mất dần đi."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-63",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10812
-    },
-    {
-     "q": "Trong các biện pháp thực hiện chữ Liêm mà Hồ Chí Minh đã nêu, biện pháp nào là đòi hỏi bức xúc nhất của nhân dân và nhà nước ta hiện nay?",
-     "options": {
-      "A": "Tuyên truyền và kiểm soát. Giáo dục và phát luật từ trên xuống, từ dưới lên",
-      "B": "Pháp luật phải thẳng tay trừng trị những kẻ bất liêm, bất kỳ kẻ ấy ở địa vị nào, làm nghề nghiệp gì",
-      "C": "Dân phải biết quyền hạn của mình, biết kiểm soát cán bộ để giúp cán bộ thực hiện chữ Liêm",
-      "D": "Cán bộ phải thực hành chữ Liêm trước để làm kiểu mẫu cho dân"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-64",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10813
-    },
-    {
-     "q": "Hãy chỉ ra nhận định chứng tỏ Hồ Chí Minh tiếp nhận giá trị tích cực của Nho giáo?",
-     "options": {
-      "A": "Trong học thuyết của Khổng Tử có nhiều điều không đúng",
-      "B": "Tư tưởng của Khổng Tử chỉ thích hợp với một xã hội bình yên không bao giờ thay đổi",
-      "C": "Tuy Khổng Tử là phong kiến song những điều hay trong học thuyết của ông thì ta nên học",
-      "D": "Khổng Tử là người phát ngôn bênh vực những người bóc lột chống lại những người bị áp bức"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-65",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10814
-    },
-    {
-     "q": "Tìm luận điểm Nhà nước do dân trong tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Chính phủ là công bộc của dân",
-      "B": "Bao nhiêu lợi ích đều vì dân",
-      "C": "Bao nhiêu quyền hạn đều của dân",
-      "D": "Chính quyền từ xã đến chính phủ trung ương do dân cử ra"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-66",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10815
-    },
-    {
-     "q": "Phẩm chất thật thà, thương yêu, hết lòng giúp đỡ đồng chí và đồng bào thể hiện đức tính nào?",
-     "options": {
-      "A": "Nhân",
-      "B": "Nghĩa",
-      "C": "Trí",
-      "D": "Dũng"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-67",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10816
-    },
-    {
-     "q": "Phẩm chất ngay thẳng, không có tư tâm, không làm việc bậy, thấy việc phải thì làm, thấy việc phải thì nói thể hiện đức tính nào?",
-     "options": {
-      "A": "Nhân",
-      "B": "Nghĩa",
-      "C": "Trí",
-      "D": "Dũng"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-68",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10817
-    },
-    {
-     "q": "Phẩm chất đầu óc trong sạch, sáng suốt, không mùa quáng, biết xem người, biết xét việc thuộc đức tính nào?",
-     "options": {
-      "A": "Nhân",
-      "B": "Nghĩa",
-      "C": "Trí",
-      "D": "Dũng"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-69",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10818
-    },
-    {
-     "q": "Phẩm chất dũng cảm, gan góc, gặp việc phải có gan làm, thấy khuyết điểm có gan sửa chữa, cực khổ khó khăn có gan chịu đựng. Có gan chống lại vinh hoa, phú quý không chính đáng ; không bao giờ rụt rè, nhút nhát thuộc đức tính nào?",
-     "options": {
-      "A": "Nhân",
-      "B": "Nghĩa",
-      "C": "Trí",
-      "D": "Dũng"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-70",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10819
-    },
-    {
-     "q": "Phẩm chất không tham địa vị. Không tham tiền tài. Không tham sung sướng. Không ham người tâng bốc mình thuộc đức tính nào?",
-     "options": {
-      "A": "Nghĩa",
-      "B": "Trí",
-      "C": "Dũng",
-      "D": "Liêm"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-71",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10820
-    },
-    {
-     "q": "Phẩm chất siêng năng, chăm chỉ, cố gắng dẻo dai : siêng học tập, siêng nghĩ ngợi, siêng làm, siêng hoạt động… thuộc đức tính nào?",
-     "options": {
-      "A": "Cần",
-      "B": "Kiệm",
-      "C": "Liêm",
-      "D": "Chính"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-72",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10821
-    },
-    {
-     "q": "Phẩm chất không xa xỉ, không hoang phí, không bừa bãi, không bủn xỉn. Khi không nên tiêu xài thì một đồng xu cũng không nên tiêu. Khi có việc đáng làm, thì dù bao nhiêu công, tốn bao nhiêu của, cũng vui lòng là thuộc đức tính nào?",
-     "options": {
-      "A": "Cần",
-      "B": "Kiệm",
-      "C": "Liêm",
-      "D": "Chính"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-73",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10822
-    },
-    {
-     "q": "Phẩm chất trong sạch, không tham lam, không đục khoét dân, không trộm của công làm của tư thể hiện đức tính nào?",
-     "options": {
-      "A": "Cần",
-      "B": "Kiệm",
-      "C": "Liêm.",
-      "D": "Chính"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-74",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10823
-    },
-    {
-     "q": "Tìm đáp án thể hiện lý tưởng nhân văn Hồ Chí Minh?",
-     "options": {
-      "A": "Tôi hiến cả đời tôi cho dân tộc tôi",
-      "B": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng và gộp cả những đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi",
-      "C": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh nước biếc để câu cá, trồng hoa, sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi",
-      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân, ta phải giúp họ tiến bộ bằng cách làm cho cái phần thiện trong con người nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
-     "id": "tthcm-TONGHOP-75",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
-     "question_id": 10824
-    },
-    {
-     "q": "Giai đoạn hình thành tư tưởng yêu nước, thương nòi của Nguyễn Ái Quốc được tính từ:",
-     "options": {
-      "A": "Trước năm 1911",
-      "B": "Năm 1911 -1920",
-      "C": "Năm 1921 - 1930"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-76",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10775
-    },
-    {
-     "q": "Giai đoạn tìm tòi con đường cứu nước, giải phóng dân tộc được tính từ:",
-     "options": {
-      "A": "1890 → 1911",
-      "B": "1911 → 1920",
-      "C": "1921 → 1930"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-77",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10776
-    },
-    {
-     "q": "Giai đoạn hình thành cơ bản tư tưởng về cách mạng Việt Nam được tính từ:",
-     "options": {
-      "A": "1911 → 1920",
-      "B": "1921 → 1930",
-      "C": "1930 → 1941"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-78",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10777
-    },
-    {
-     "q": "Trong những luận điểm sau đây, luận điểm nào thể hiện Tư tưởng dựa vào sức mình là chính?",
-     "options": {
-      "A": "Công cuộc giải phóng anh em chỉ có thể thực hiện được bằng sự nổ lực của bản thân anh em",
-      "B": "Đem sức ta mà tự giải phóng cho ta",
-      "C": "Cả a & b"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-79",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10778
-    },
-    {
-     "q": "Vấn đề dân tộc trong Tư tưởng Hồ Chí Minh trong thời đại cách mạng vô sản là vấn đề:",
-     "options": {
-      "A": "Dân tộc nói chung",
-      "B": "Dân tộc học",
-      "C": "Dân tộc thuộc địa"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-80",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10779
-    },
-    {
-     "q": "Thực chất vấn đề dân tộc thuộc địa trong Tư tưởng Hồ Chí Minh là:",
-     "options": {
-      "A": "Đấu tranh giải phóng dân tộc khỏi sự áp bức,thống trị của nước ngoài, giành độc lập dân tộc, thành lập nhà nước dân tộc độc lập, và đưa đất nước phát triển theo xu thế thời đại",
-      "B": "Đòi quyền tự do dân chủ tối thiểu cho nhân dân",
-      "C": "Bình đẳng dân tộc"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-81",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10780
-    },
-    {
-     "q": "Nội dung cơ bản của Bản Yêu sách gồm 8 điểm do Nguyễn Ái Quốc gửi đến hội nghị Véc-xây (Pháp) đề cập vấn đề:",
-     "options": {
-      "A": "Đòi quyền tự do tối thiểu cho nhân dân",
-      "B": "Đòi quyền bình đẳng pháp lý cho nhân dân",
-      "C": "Cả a & b"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-82",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10781
-    },
-    {
-     "q": "Theo Hồ Chí Minh độc lập tự do là?",
-     "options": {
-      "A": "Quyền thiêng liêng của tất cả các dân tộc",
-      "B": "Quyền bất khả xâm phạm của tất cả các dân tộc",
-      "C": "Quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-83",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10782
-    },
-    {
-     "q": "Vấn đề dân tộc trong Tư tưởng Hồ Chí Minh là sự kết hợp nhuần nhuyễn:",
-     "options": {
-      "A": "Dân với giai cấp",
-      "B": "Độc lập dân tộc và CNXH",
-      "C": "Chủ nghĩa yêu nước với chủ nghĩa thực tế",
-      "D": "Cả a, b, c đều đúng"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-84",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10783
-    },
-    {
-     "q": "Hồ Chí Minh là người đấu tranh đòi quyền độc lập cho:",
-     "options": {
-      "A": "Dân tộc Việt Nam",
-      "B": "Các dân tộc thuộc địa phương đông",
-      "C": "Dân tộc Việt Nam và tất cả các dân tộc bị áp bức trên thế giới"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-85",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10784
-    },
-    {
-     "q": "Theo Hồ Chí Minh Cách mạng giải phóng dân tộc phải:",
-     "options": {
-      "A": "Đi theo con đường của các bậc tiền bối Việt Nam",
-      "B": "Đi theo con đường cách mạng Pháp-Mỹ",
-      "C": "Đi theo con đường cách mạng vô sản"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-86",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10785
-    },
-    {
-     "q": "Cách mạng giải phóng dân tộc muốn thắng lợi phải:",
-     "options": {
-      "A": "Có tổ chức đoàn thể lãnh đạo",
-      "B": "Có Đảng của giai cấp công nhân lãnh đạo",
-      "C": "Có một cá nhân suất sắc lãnh đạo"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-87",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10786
-    },
-    {
-     "q": "Cách mạng giải phóng dân tộc là sự nghiệp đoàn kết của:",
-     "options": {
-      "A": "Giai cấp công nhân",
-      "B": "Giai cấp công nhân và nông dân",
-      "C": "Toàn dân trên cơ sở liên minh công nông"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-88",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10787
-    },
-    {
-     "q": "Cách mạng giải phóng dân tộc muốn giành được thắng lợi phải:",
-     "options": {
-      "A": "Tiến hành chủ động và sáng tạo",
-      "B": "Dựa vào sự thắng lợi của cách mạng ở các nước thuộc địa khác",
-      "C": "Dựa vào sự thắng lợi của cách mạng vô sản ở chính quốc"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-89",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10788
-    },
-    {
-     "q": "Trong Tư tưởng Hồ Chí Minh nhiệm vụ hàng đầu trên hết trước hết của cách mạng VN là:",
-     "options": {
-      "A": "Giải phóng dân tộc",
-      "B": "Giải phóng giai cấp",
-      "C": "Giải phóng con người"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-90",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10789
-    },
-    {
-     "q": "Thực chất của giải phóng giai cấp theo Tư tưởng Hồ Chí Minh là:",
-     "options": {
-      "A": "Xóa hết các giai cấp bóc lột với tính cách giai cấp thống trị xã hội",
-      "B": "Tiêu diệt cá nhân những con người thuộc giai cấp bóc lột",
-      "C": "Cả a và b"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-91",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10790
-    },
-    {
-     "q": "Trong Tư tưởng Hồ Chí Minh, giải phóng con người trước hết là:",
-     "options": {
-      "A": "Giải phóng quần chúng lao động",
-      "B": "Giải phóng giai cấp công nhân",
-      "C": "Giải phóng giai cấp nông dân"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-92",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10791
-    },
-    {
-     "q": "Giải phóng dân tộc theo Tư tưởng Hồ Chí Minh, xét về thực chất là:",
-     "options": {
-      "A": "Đánh đổ ách áp bức, thống trị của đế quốc, thực dân giành độc lập dân tộc",
-      "B": "Giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập",
-      "C": "Đánh đổ ách áp bức thống trị của đế quốc, thực dân giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập và tự do lựa chọn con đường phát triển của dân tộc phù hợp với phát triển của xu thế thời đại"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-93",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10792
-    },
-    {
-     "q": "Các loại kẻ thù cần phải đánh đổ trong qua trình giải phóng dân tộc, giải phóng giai cấp, giải phóng con người theo Tư tưởng Hồ Chí Minh là:",
-     "options": {
-      "A": "Đế quốc, thực dân và tay sai của chúng",
-      "B": "Nghèo nàn dốt nát, lạc hậu và chủ nghĩa cá nhân với mọi hình thức",
-      "C": "Cả a và b"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-94",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10793
-    },
-    {
-     "q": "Các lực lưỡng thực hiện giải phóng dân tộc, giải phóng giai cấp, giải phóng con người theo Tư tưởng Hồ Chí Minh là:",
-     "options": {
-      "A": "Đảng Cộng sản",
-      "B": "Khối đại đoàn kết dân tộc, đoàn kết toàn dân mà nồng cốt là liên minh công – nông – chính thức",
-      "C": "Các lực lưỡng cách mạng thế giới",
-      "D": "Cả a, b và c đều đúng"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-95",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10794
-    },
-    {
-     "q": "Nội dung cốt lõi của Tư tưởng Hồ Chí Minh là:",
-     "options": {
-      "A": "Độc lập dân tộc",
-      "B": "Chủ nghĩa Xã Hội",
-      "C": "Độc lập dân tộc gắn liền với chủ nghĩa Xã hội"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-96",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10795
-    },
-    {
-     "q": "Theo Tư tưởng Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ:",
-     "options": {
-      "A": "Do giai công nhân làm chủ",
-      "B": "Giai cấp nông dân làm chủ",
-      "C": "Do nhân dân làm chủ"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-97",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10796
-    },
-    {
-     "q": "Theo Hồ Chí Minh nền kinh tế mà chúng ta xây dựng phải được tạo lập trên cơ sở:",
-     "options": {
-      "A": "Nền công nghiệp hiện đại",
-      "B": "Nền nông nghiệp hiện đại",
-      "C": "Chế độ công hữu và tư liệu sản xuất"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-98",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10797
-    },
-    {
-     "q": "Theo Hồ Chí Minh trong thời kì hóa độ, nền kinh tế phải đảm bảo cho phát triền ưu tiên là:",
-     "options": {
-      "A": "Kinh tế hợp tác xã",
-      "B": "Kinh tế tư bản tư nhân",
-      "C": "Kinh tế quốc doanh"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-99",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10798
-    },
-    {
-     "q": "Theo Hồ Chí Minh muốn xây dựng chủ nghĩa xã hội, trước hết cần có:",
-     "options": {
-      "A": "Cơ sở vật chất vững chắc",
-      "B": "Con người năng động sáng tạo",
-      "C": "Con người Xã Hội Chủ Nghĩa"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
-     "id": "tthcm-TONGHOP-100",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
-     "question_id": 10799
-    },
-    {
-     "q": "Các lĩnh vực chính của văn hoá theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Văn hóa giáo dục, văn hóa văn nghệ, văn hóa đời sống.",
-      "B": "Văn hoá nghệ thuật, văn hóa chính trị, văn hóa giao tiếp.",
-      "C": "Văn hoá đời sống mới, văn hóa văn nghệ, văn hóa chính trị.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-101",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10750
-    },
-    {
-     "q": "Bài hát “Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng” do nhạc sĩ nào sáng tác?",
-     "options": {
-      "A": "Phong Nhã",
-      "B": "Nguyễn Văn Hiên",
-      "C": "Trịnh Công Sơn",
-      "D": "Vũ Hoàng"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-102",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10751
-    },
-    {
-     "q": "Đồng bào miền Nam được Hồ Chí Minh tặng danh hiệu: “Thành đồng Tổ quốc” vào năm nào?",
-     "options": {
-      "A": "Năm 1946",
-      "B": "Năm 1951",
-      "C": "Năm 1954",
-      "D": "Năm 1960"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-103",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10752
-    },
-    {
-     "q": "Hồ Chí Minh căn dặn: “Làm việc phải có công tâm, công đức. Mình có quyền dùng người thì phải dùng những người có tài năng, làm được việc. Chớ vì là con bầu bạn mà kéo vào chức nọ, chức kia. Chớ vì sợ mất địa vị mà dìm những kẻ có tài hơn mình, phải trung thành với Chính phủ, với đồng bào. Chớ lên mặt quan cách mạng”. Lời căn dặn trên được trích trong tác phẩm nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Di chúc",
-      "B": "Đời sống mới",
-      "C": "Đường Kách mệnh",
-      "D": "Sửa đổi lối làm việc"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-104",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10753
-    },
-    {
-     "q": "“Phê bình mình cũng như phê bình người phải ráo riết, triệt để, thật thà, không nể nang, không thêm bớt, phải vạch rõ ưu điểm và khuyết điểm. Đồng thời chớ dùng những lời mỉa mai, chua cay, đâm chọc. Phê bình việc làm, chứ không phê bình người”. Câu nói trên của Hồ Chí Minh chỉ cho chúng ta biết điều gì?",
-     "options": {
-      "A": "Cách thức tự phê bình và phê bình",
-      "B": "Mục đích tự phê bình và phê bình",
-      "C": "Điều kiện để đoàn kết thống nhất",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-105",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10754
-    },
-    {
-     "q": "“Đảng là trí tuệ, lương tâm, danh dự cả dân tộc và thời đại”. Hãy cho biết luận điểm trên là của ai?",
-     "options": {
-      "A": "C. Mác",
-      "B": "V.I. Lênin",
-      "C": "J. Stalin",
-      "D": "Hồ Chí Minh"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-106",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10755
-    },
-    {
-     "q": "Theo Hồ Chí Minh, bốn đức tính cần thiết nhất cho con người là gì?",
-     "options": {
-      "A": "Cần, kiệm, liêm, chính.",
-      "B": "Trung, trí, dũng, liêm.",
-      "C": "Lễ, trí, tín, dũng.",
-      "D": "Nhân, nghĩa, trí, tín."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-107",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10756
-    },
-    {
-     "q": "Chọn câu trả lời đúng với tư tưởng Hồ Chí Minh về vai trò của Đảng Cộng sản Việt Nam với Mặt trận dân tộc thống nhất.",
-     "options": {
-      "A": "Đảng Cộng sản Việt Nam là một thành viên của Mặt trận dân tộc thống nhất.",
-      "B": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Mặt trận dân tộc thống nhất.",
-      "C": "Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-108",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10757
-    },
-    {
-     "q": "Hãy cho biết tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng.",
-     "options": {
-      "A": "Bản án chế độ thực dân Pháp",
-      "B": "Đường Kách mệnh",
-      "C": "Sửa đổi lối làm việc",
-      "D": "Đạo đức cách mạng"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-109",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10758
-    },
-    {
-     "q": "“Không sợ thiếu, chỉ sợ không công bằng Không sợ nghèo, chỉ sợ lòng dân không yên” Câu nói trên của Hồ Chí Minh được ra đời năm nào?",
-     "options": {
-      "A": "Năm 1944",
-      "B": "Năm 1966",
-      "C": "Năm 1967",
-      "D": "Năm 1969"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-110",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10759
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh đạo đức có vai trò như thế nào trong đời sống xã hội?",
-     "options": {
-      "A": "Đạo đức là gốc, là nền tảng của người cách mạng, vũ khí sắc bén trong cuộc đấu tranh cách mạng.",
-      "B": "Đạo đức là thước đo lòng cao thượng của con người.",
-      "C": "Đạo đức là nhân tố tạo nên sức hấp dẫn của chủ nghĩa xã hội.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-111",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10760
-    },
-    {
-     "q": "Vấn đề đạo đức được Hồ Chí Minh xem xét như thế nào?",
-     "options": {
-      "A": "Đối với mọi đối tượng",
-      "B": "Trên mọi lĩnh vực, mọi phạm vi",
-      "C": "Trong cả ba mối quan hệ chủ yếu của mỗi người - đối với mình, đối với người, đối với việc",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-112",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10761
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, phẩm chất đạo đức quan trọng nhất, bao trùm nhất của con người Việt Nam mới là gì?",
-     "options": {
-      "A": "Trung với nước, hiếu với dân",
-      "B": "Yêu thương con người",
-      "C": "Cần, kiệm, liêm, chính, chí công vô tư",
-      "D": "Tinh thần quốc tế trong sáng"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-113",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10762
-    },
-    {
-     "q": "Thế nào là “Trung với nước” theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Tuyệt đối trung thành với sự nghiệp dựng nước và giữ nước",
-      "B": "Trung thành với con đường đi lên chủ nghĩa xã hội của đất nước",
-      "C": "Suốt đời phấn đấu cho Đảng, cho cách mạng",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-114",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10763
-    },
-    {
-     "q": "Biểu hiện của “Hiếu với dân” theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Thương dân, tin dân, phục vụ nhân dân hết lòng",
-      "B": "Phải làm theo tất cả những điều dạy bảo của dân",
-      "C": "Trước tiên phải phụng dưỡng tốt cho cha mẹ",
-      "D": "Hiểu dân, lấy dân làm gốc, làm theo dân"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-115",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10764
-    },
-    {
-     "q": "Theo Hồ Chí Minh “Chính” được thể hiện qua những mối quan hệ nào?",
-     "options": {
-      "A": "Quan hệ gia đình, làng xã, quốc gia",
-      "B": "Quan hệ với mình, với người, với việc",
-      "C": "Quan hệ với đồng bào, đồng chí, anh em",
-      "D": "Quan hệ với mình, với việc"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-116",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10765
-    },
-    {
-     "q": "Theo Hồ Chí Minh để xây dựng nền tảng đạo đức mới cần phải dựa trên những nguyên tắc?",
-     "options": {
-      "A": "Lập trường dân chủ tư sản",
-      "B": "Lập trường dân tộc chủ nghĩa",
-      "C": "Lập trường giai cấp công nhân",
-      "D": "Lập trường yêu nước"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-117",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10766
-    },
-    {
-     "q": "Nguyên tắc cơ bản để xây dựng nền đạo đức mới theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Nói đi đôi với làm, nêu gương về đạo đức",
-      "B": "Xây đi đôi với chống",
-      "C": "Tu dưỡng đạo đức suốt đời",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-118",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10767
-    },
-    {
-     "q": "Phong trào “Ba xây, ba chống” theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Xây dựng kinh tế, chính trị, xã hội; chống giặc đói, giặc dốt và giặc ngoại xâm.",
-      "B": "Xây dựng ý thức trách nhiệm, xây dựng đạo đức mới và nếp sống mới; chống tham ô, lãng phí, quan liêu.",
-      "C": "Nâng cao ý thức trách nhiệm, tăng cường quản lý kinh tế - tài chính, cải tiến kĩ thuật; chống tham ô, lãng phí, quan liêu."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-119",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10768
-    },
-    {
-     "q": "Hãy cho biết động lực bao trùm của chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh.",
-     "options": {
-      "A": "Con người",
-      "B": "Kinh tế",
-      "C": "Dân chủ",
-      "D": "Tiến bộ, công bằng"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-120",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10769
-    },
-    {
-     "q": "“Tham ô, lãng phí và bệnh quan liêu, dù cố ý hay không cũng là bạn đồng minh của thực dân phong kiến. Nó làm hỏng tinh thần trong sạch và ý chí khắc khổ của cán bộ ta, nó phá hoại đạo đức cách mạng của ta là cần, kiệm, liêm, chính”. Câu nói trên của Hồ Chí Minh được ra đời trong hoàn cảnh nào?",
-     "options": {
-      "A": "Buổi ra mắt Đảng Lao động Việt Nam",
-      "B": "Lời kêu gọi toàn quốc kháng chiến",
-      "C": "Bài nói nhân dịp phát động phong trào tăng gia sản xuất và thực hành tiết kiệm",
-      "D": "Phát động chống nạn thất học"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-121",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10770
-    },
-    {
-     "q": "“Mục đích của Đảng Lao Động Việt Nam có thể gồm trong tám chữ là: Đoàn kết toàn dân, phụng sự Tổ quốc”.Câu nói trên của Hồ Chí Minh ra đời vào thời gian và hoàn cảnh nào?",
-     "options": {
-      "A": "Tháng 10/1950, tổng kết chiến dịch Biên Giới.",
-      "B": "Ngày 3/3/1951, tại buổi ra mắt của Đảng Lao động Việt Nam.",
-      "C": "Ngày 19/9/1954, khi thăm đền Hùng, Phú Thọ.",
-      "D": "Ngày 3/3/1960, kết thúc Đại hội III của Đảng Lao động Việt Nam."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-122",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10771
-    },
-    {
-     "q": "Một nhà nước pháp quyền có hiệu lược pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh phải là:",
-     "options": {
-      "A": "Một nhà nước hợp hiến",
-      "B": "Một nhà nước thống nhất, có quyền quốc gia",
-      "C": "Một nhà nuón cùa dân, do dân, vì dân",
-      "D": "Một nhà nước không có tiêu cực, không có đặc quyền, đặc lợi"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-123",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10772
-    },
-    {
-     "q": "Theo tư trưởng Hồ Chí Minh, luận điểm đảng cộng sản Việt Nam là “Đảng của giai cấp công nhân, đồng thời là đảng của dân tộc Việt Nam.” Nhằm:",
-     "options": {
-      "A": "Xác định vị trí thế cầm quyền của đảng",
-      "B": "Xác định bản chất giai cấp của đảng",
-      "C": "Xá định chức năng của đảng",
-      "D": "Xác định vai trò lãnh đạo của đảng"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-124",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10773
-    },
-    {
-     "q": "Một trong những truyền thống tốt đẹp của tư tưởng và văn hóa Việt Nam được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
-     "options": {
-      "A": "Chủ Nghĩa yêu nước Việt Nam",
-      "B": "Những mặt tích cực của Nho Giáo",
-      "C": "Tư tưởng vị tha của Phật Giáo"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
-     "id": "tthcm-TONGHOP-125",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
-     "question_id": 10774
-    },
-    {
-     "q": "“Một dân tộc dốt là một dân tộc yếu”. Câu trên được trích từ bài viết nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Chống nạn thất học.",
-      "B": "Thư gửi các học sinh.",
-      "C": "Những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng hòa.",
-      "D": "Cả a và b."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-126",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10725
-    },
-    {
-     "q": "“Làm cách mạng rồi thì quyền trao cho …, chớ để trong tay một bọn ít người”. Hãy điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Giai cấp công nhân",
-      "B": "Giai cấp nông dân",
-      "C": "Dân chúng số nhiều",
-      "D": "Cả a và b"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-127",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10726
-    },
-    {
-     "q": "Hồ Chí Minh quan niệm thế nào về dân chủ?",
-     "options": {
-      "A": "Dân là chủ; dân làm chủ",
-      "B": "Dân luôn phải có trách nhiệm đối với nhà nước",
-      "C": "Dân có quyền làm bất cứ việc gì mà nhà nước không cấm",
-      "D": "Cả a, b và c"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-128",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10727
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, dân chủ trong lĩnh vực nào là quan trọng nhất?",
-     "options": {
-      "A": "Kinh tế",
-      "B": "Văn hóa",
-      "C": "Chính trị",
-      "D": "Xã hội"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-129",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10728
-    },
-    {
-     "q": "Thế nào là Nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Là một Nhà nước hợp pháp, hợp hiến",
-      "B": "Hoạt động quản lý nhà nước bằng hiến pháp, pháp luật và chú trọng đưa pháp luật vào cuộc sống",
-      "C": "Xây dựng đội ngũ cán bộ, công chức đủ đức và tài",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-130",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10729
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, dân chủ được thể hiện và bảo đảm trong đạo luật cơ bản nào?",
-     "options": {
-      "A": "Hiến pháp",
-      "B": "Luật dân sự và tố tụng dân sự",
-      "C": "Luật kinh doanh",
-      "D": "Luật hôn nhân và gia đình"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-131",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10730
-    },
-    {
-     "q": "Phát huy dân chủ trong cơ quan, tổ chức nào là quan trọng nhất để từ đó có thể phát huy dân chủ trong toàn xã hội?",
-     "options": {
-      "A": "Phát huy dân chủ trong Đảng",
-      "B": "Phát huy dân chủ trong Nhà nước",
-      "C": "Phát huy dân chủ trong Mặt trận Tổ quốc và các đoàn thể chính trị",
-      "D": "Cả a, b và c"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-132",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10731
-    },
-    {
-     "q": "Để thực hành dân chủ rộng rãi, theo Hồ Chí Minh cần phải dựa trên nền tảng nào?",
-     "options": {
-      "A": "Khối đoàn kết nhất trí trong Đảng",
-      "B": "Khối đại đoàn kết toàn dân tộc, nòng cốt là liên minh công - nông - trí thức",
-      "C": "Hệ thống pháp luật",
-      "D": "Chủ nghĩa Mác - Lênin"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-133",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10732
-    },
-    {
-     "q": "Dân chủ ở nước ta được thể hiện qua những hình thức nào?",
-     "options": {
-      "A": "Dân chủ trực tiếp",
-      "B": "Dân chủ gián tiếp",
-      "C": "Dân chủ trực tiếp và dân chủ gián tiếp",
-      "D": "Cả a và b sai"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-134",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10733
-    },
-    {
-     "q": "Trong xây dựng Nhà nước của dân, Hồ Chí Minh nhắc nhở những người lãnh đạo điều gì?",
-     "options": {
-      "A": "Làm đúng chức trách và vị thế của mình",
-      "B": "Làm đúng “chi dân phụ mẫu”",
-      "C": "Mọi việc phải nhất nhất nghe theo dân",
-      "D": "Cả a, b và c"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-135",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10734
-    },
-    {
-     "q": "Nhà nước vì dân là một nhà nước như thế nào theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Lấy lợi ích chính đáng của nhân dân làm mục tiêu.",
-      "B": "Tất cả đều vì lợi ích của nhân dân. Nhà nước trong sạch không có đặc quyền, đặc lợi.",
-      "C": "Mọi đường lối chính sách đều nhằm mang lại lợi ích cho dân.",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-136",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10735
-    },
-    {
-     "q": "Bản chất giai cấp công nhân của nhà nước thể hiện ở nguyên tắc tổ chức, hoạt động cơ bản nào?",
-     "options": {
-      "A": "Tập thể lãnh đạo, cá nhân phụ trách",
-      "B": "Tập trung dân chủ",
-      "C": "Tự phê bình và phê bình",
-      "D": "Đoàn kết thống nhất"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-137",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10736
-    },
-    {
-     "q": "Vì sao nói Nhà nước Việt Nam mang bản chất giai cấp công nhân?",
-     "options": {
-      "A": "Nhà nước do Đảng Cộng sản lãnh đạo.",
-      "B": "Thể hiện ở tính định hướng xã hội chủ nghĩa của sự phát triển đất nước.",
-      "C": "Thể hiện ở nguyên tắc tổ chức, hoạt động cơ bản của nó là tập trung dân chủ.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-138",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10737
-    },
-    {
-     "q": "Trong lời nói đầu của Hiến pháp sửa đổi năm 1959 đã khẳng định: “Nhà nước của ta là nhà nước dân chủ nhân dân, dựa trên nền tảng …, do giai cấp công nhân lãnh đạo”. Hãy điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Liên minh công nông",
-      "B": "Liên minh công - nông - trí thức",
-      "C": "Chủ nghĩa Mác - Lênin"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-139",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10738
-    },
-    {
-     "q": "Thế nào là Nhà nước của dân theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Tất cả quyền lực trong nhà nước và trong xã hội đều thuộc về nhân dân.",
-      "B": "Nhân dân có quyền kiểm soát nhà nước, có quyền bầu và bãi miễn các đại biểu Quốc hội và Hội đồng nhân dân.",
-      "C": "Nhà nước có trách nhiệm bảo đảm quyền làm chủ của nhân dân. Dân là chủ, dân làm chủ; quyền lực của dân đặt ở vị trí tối thượng.",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-140",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10739
-    },
-    {
-     "q": "Để thực thi được pháp luật trong cuộc sống theo Hồ Chí Minh điều quan trọng nhất là gì?",
-     "options": {
-      "A": "Phải có đội ngũ cán bộ công tâm.",
-      "B": "Phải nâng cao trình độ dân trí.",
-      "C": "Luật pháp phải nghiêm minh, nghiêm khắc trong xử phạt.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-141",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10740
-    },
-    {
-     "q": "Yêu cầu đầu tiên cần có của đội ngũ cán bộ, công chức theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Hăng hái, thành thạo công việc, giỏi chuyên môn, nghiệp vụ.",
-      "B": "Tuyệt đối trung thành với cách mạng.",
-      "C": "Phải thường xuyên tự phê bình và phê bình.",
-      "D": "Phải có mối liên hệ mật thiết với nhân dân."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-142",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10741
-    },
-    {
-     "q": "Trong quá trình lãnh đạo xây dựng Nhà nước Việt Nam Dân chủ Cộng hòa, Hồ Chí Minh nhắc nhở mọi người cần đề phòng và khắc phục những căn bệnh nào?",
-     "options": {
-      "A": "Đặc quyền, đặc lợi.",
-      "B": "Tham ô, lãng phí, quan liêu.",
-      "C": "Tư túng, chia rẽ, kiêu ngạo.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-143",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10742
-    },
-    {
-     "q": "Muốn tiêu trừ bệnh tham ô, lãng phí trước tiên chúng ta phải làm gì?",
-     "options": {
-      "A": "Tẩy sạch quan liêu.",
-      "B": "Tẩy sạch tư túng.",
-      "C": "Tẩy sạch chia rẽ, kiêu ngạo.",
-      "D": "Tẩy sạch đặc quyền, đặc lợi."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-144",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10743
-    },
-    {
-     "q": "Một nhà nước trong sạch, vững mạnh theo tư tưởng Hồ Chí Minh là nhà nước như thế nào?",
-     "options": {
-      "A": "Đề phòng và khắc phục những tiêu cực trong hoạt động nhà nước.",
-      "B": "Tăng cường pháp luật đi đôi với đẩy mạnh giáo dục đạo đức.",
-      "C": "Dưới sự lãnh đạo của Đảng Cộng sản.",
-      "D": "Cả a và b."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-145",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10744
-    },
-    {
-     "q": "Nền văn hóa mới được xây dựng sau cách mạng Tháng Tám ở Việt Nam mang những tính chất nào?",
-     "options": {
-      "A": "Tính dân tộc, khoa học, đại chúng",
-      "B": "Tính dân tộc về nội dung, nhân văn về văn hóa",
-      "C": "Tiên tiến, đậm đà bản sắc dân tộc",
-      "D": "Cả a, b và c"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-146",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10745
-    },
-    {
-     "q": "Theo Hồ Chí Minh, văn hóa có những chức năng gì?",
-     "options": {
-      "A": "Bồi dưỡng tư tưởng đúng đắn và những tình cảm cao đẹp.",
-      "B": "Mở rộng hiểu biết, nâng cao dân trí.",
-      "C": "Bồi dưỡng những phẩm chất phong cách và lối sống tốt đẹp, lành mạnh; hướng con người tới chân, thiện, mỹ để hoàn thiện bản thân.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-147",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10746
-    },
-    {
-     "q": "Quan điểm nào của Hồ Chí Minh mang tính chất định hướng cho việc xây dựng một nền văn hóa mới ở Việt Nam?",
-     "options": {
-      "A": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
-      "B": "Văn hóa phải tham gia thực hiện những nhiệm vụ chính trị, thúc đẩy xây dựng và phát triển kinh tế.",
-      "C": "Văn hóa phải mang bản chất của giai cấp công nhân.",
-      "D": "Văn hóa soi đường cho quốc dân đi."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-148",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10747
-    },
-    {
-     "q": "Chính trị có vai trò như thế nào trong mối quan hệ với văn hóa?",
-     "options": {
-      "A": "Chính trị đi sau hỗ trợ cho văn hóa.",
-      "B": "Chính trị giải phóng sẽ mở đường cho văn hóa phát triển.",
-      "C": "Chính trị quyết định sự phát triển của kinh tế và văn hóa."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-149",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10748
-    },
-    {
-     "q": "Văn hoá đời sống theo tư tưởng Hồ Chí Minh bao gồm những nội dung nào?",
-     "options": {
-      "A": "Đạo đức mới",
-      "B": "Lối sống mới",
-      "C": "Nếp sống mới",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
-     "id": "tthcm-TONGHOP-150",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
-     "question_id": 10749
-    },
-    {
-     "q": "Lúc sinh thời, Chủ tịch Hồ Chí Minh rất quan tâm đến “Đoàn kết thống nhất trong Đảng”. Vì vậy, Hồ Chí Minh luôn luôn nhắc nhở: “Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân ta. Các đồng chí từ Trung ương đến các chi bộ, cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình”. Nội dung trên được Hồ Chí Minh ghi trong văn kiện nào?",
-     "options": {
-      "A": "Sách lược vắn tắt",
-      "B": "Di chúc",
-      "C": "Chánh cương vắn tắt",
-      "D": "Điều lệ vắn tắt"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-151",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10700
-    },
-    {
-     "q": "Hồ Chí Minh gọi tập trung dân chủ là nguyên tắc gì?",
-     "options": {
-      "A": "Lãnh đạo của Đảng",
-      "B": "Tổ chức của Đảng",
-      "C": "Sinh hoạt của Đảng",
-      "D": "Cả a và b"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-152",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10701
-    },
-    {
-     "q": "Thế nào là Đảng cầm quyền?",
-     "options": {
-      "A": "Đảng trực tiếp lãnh đạo chính quyền, lãnh đạo nhà nước, xây dựng Nhà nước của dân, do dân, vì dân, hoàn thành sự nghiệp độc lập dân tộc và chủ nghĩa xã hội.",
-      "B": "Đảng cầm quyền nhưng dân là chủ.",
-      "C": "Dựa trên cơ sở liên minh công - nông - trí.",
-      "D": "Cả a và b."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-153",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10702
-    },
-    {
-     "q": "Mặt trận Việt Minh đầu tiên được Hồ Chí Minh xây dựng thí điểm ở đâu?",
-     "options": {
-      "A": "Thái Nguyên",
-      "B": "Cao Bằng",
-      "C": "Tuyên Quang",
-      "D": "Lạng Sơn"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-154",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10703
-    },
-    {
-     "q": "Ban Thường vụ được Nguyễn Ái Quốc đề nghị trong Hội nghị Ban chấp hành Trung ương tháng 8 năm 1941 gồm những ai?",
-     "options": {
-      "A": "Nguyễn Văn Cừ, Phan Đăng Lưu, Hoàng Quốc Việt.",
-      "B": "Lê Hồng Phong, Hồ Tùng Mậu, Trường Chinh.",
-      "C": "Lê Hồng Sơn, Nguyễn Lương Bằng, Hoàng Văn Thụ.",
-      "D": "Trường Chinh, Hoàng Văn Thụ, Hoàng Quốc Việt."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-155",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10704
-    },
-    {
-     "q": "“Đoàn kết là sức mạnh của cách mạng” được Hồ Chí Minh phổ thành thơ, bài thơ đó tên gì và viết vào năm nào?",
-     "options": {
-      "A": "Lịch sử nước ta, năm 1942",
-      "B": "Ca sợi chỉ, năm 1942",
-      "C": "Hòn đá, năm 1942",
-      "D": "a, b và c sai"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-156",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10705
-    },
-    {
-     "q": "“Nam Bắc đoàn kết chặt chẽ”. “Quân, dân đoàn kết chặt chẽ”. “Cán bộ và chiến sĩ đoàn kết chặt chẽ”. Các câu nói trên ra đời trong hoàn cảnh và thời gian nào?",
-     "options": {
-      "A": "Đại hội liên hoan thanh niên, năm 1955.",
-      "B": "Hội nghị cán bộ cải cách miền biển, năm 1956.",
-      "C": "Hội nghị cán bộ trung, cao cấp quân đội, năm 1956.",
-      "D": "Cả a và b."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-157",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10706
-    },
-    {
-     "q": "“Tôi khuyên đồng bào đoàn kết chặt chẽ và rộng rãi. Năm ngón tay có ngón ngắn ngón dài. Nhưng ngắn hay dài đều hợp nhau lại nơi bàn tay. Trong mấy triệu người cũng có người thế này, thế khác, nhưng thế này hay thế khác đều dòng dõi tổ tiên ta”. Câu nói trên của Hồ Chí Minh được viết trong bức thư nào?",
-     "options": {
-      "A": "Thư gửi đồng bào Bắc bô",
-      "B": "Thư gửi Bắc kỳ, Trung kỳ, Nam kỳ",
-      "C": "Thư gửi đồng bào Nam bộ",
-      "D": "Cả a và c"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-158",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10707
-    },
-    {
-     "q": "“Hỡi ai con cháu Rồng tiên! Mau mau đoàn kết vững bền cùng nhau, Bất kỳ nam, nữ, nghèo, giàu, Bất kỳ già, trẻ cùng nhau kết đoàn. ……………………………… Mai sau sự nghiệp hoàn thành, Rõ tên Nam Việt, rạng danh Lạc Hồng…” Đoạn thơ trên được Hồ Chí Minh viết trong bài thơ nào? Năm nào?",
-     "options": {
-      "A": "Lịch sử nước ta, năm 1942",
-      "B": "Quốc tế ca, năm 1945",
-      "C": "Ca sợi chỉ, năm 1942",
-      "D": "Thư Kính cáo đồng bào"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-159",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10708
-    },
-    {
-     "q": "“Trong lúc này quyền lợi dân tộc giải phóng cao hơn hết thảy”. Câu nói trên được ra đời trong hoàn cảnh nào? Năm nào?",
-     "options": {
-      "A": "Hội nghị Trung ương 8, năm 1941",
-      "B": "Hội nghị Trung ương 6, năm 1939",
-      "C": "Hội nghị Trung ương 7, năm 1940",
-      "D": "Cả a, b, c đều sai"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-160",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10709
-    },
-    {
-     "q": "Theo đề nghị của Nguyễn Ái Quốc, Mặt trận Dân tộc thống nhất Việt Nam được lấy tên là “Việt Nam độc lập đồng minh”, gọi tắt là gì?",
-     "options": {
-      "A": "Đồng minh",
-      "B": "Liên - Việt",
-      "C": "Việt Minh",
-      "D": "Cả a, b và c đều sai"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-161",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10710
-    },
-    {
-     "q": "Tháng 9/1955, một tổ chức của Mặt trận dân tộc thống nhất ra đời có tên gọi là gì?",
-     "options": {
-      "A": "Việt Nam độc lập đồng minh",
-      "B": "Mặt trận Tân Việt",
-      "C": "Mặt trận độc lập đồng minh",
-      "D": "Mặt trận Tổ quốc Việt Nam"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-162",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10711
-    },
-    {
-     "q": "“Đoàn kết, đoàn kết, đại đoàn kết Thành công, thành công, đại thành công”. Hai câu trên được Chủ tịch Hồ Chí Minh nói tại Đại hội nào?",
-     "options": {
-      "A": "Đại hội đại biểu Mật trận Tổ quốc Việt Nam lần thứ II",
-      "B": "Đại hội đại biểu Mật trận Liên - Việt",
-      "C": "Đại hội đại biểu Mật trận Việt Minh",
-      "D": "Đại hội đại biểu Mật trận dân chủ"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-163",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10712
-    },
-    {
-     "q": "Theo Hồ Chí Minh động lực nào đóng vai trò chủ yếu trong sự phát triển đất nước?",
-     "options": {
-      "A": "Đấu tranh giai cấp, cải tạo xã hội cũ",
-      "B": "Đại đoàn kết toàn dân mà nòng cốt là liên minh công - nông - trí thức",
-      "C": "Thực hiện công bằng xã hội",
-      "D": "Xóa đói giảm nghèo"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-164",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10713
-    },
-    {
-     "q": "Lực lượng chủ yếu của khối đại đoàn kết dân tộc trong tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Công nhân",
-      "B": "Công nhân, nông dân",
-      "C": "Học trò, nhà buôn",
-      "D": "Công nhân, nông dân và lao động trí óc"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-165",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10714
-    },
-    {
-     "q": "“… toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới”. Đoạn văn trên được trích trong văn kiện nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Đường Kách mệnh",
-      "B": "Lời kêu gọi ngày 17/7/1966",
-      "C": "Báo cáo Chính trị tại Đại hội III của Đảng năm 1960",
-      "D": "Di chúc"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-166",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10715
-    },
-    {
-     "q": "Chọn câu trả lời đúng nhất với tư tưởng đại đoàn kết của Hồ Chí Minh.",
-     "options": {
-      "A": "Đại đoàn kết dân tộc là vấn đề chiến lược, sách lược",
-      "B": "Đại đoàn kết dân tộc là vấn đề chiến lược",
-      "C": "Đại đoàn kết dân tộc là phương pháp chính trị",
-      "D": "Đại đoàn kết dân tộc là vấn đề sách lược"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-167",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10716
-    },
-    {
-     "q": "Trong cuộc kháng chiến chống Pháp và chống Mỹ, Hồ Chí Minh chủ trương xây dựng những mặt trận nào?",
-     "options": {
-      "A": "Mặt trận đại đoàn kết dân tộc; Mặt trận đoàn kết Việt - Miên - Lào",
-      "B": "Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam",
-      "C": "Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược",
-      "D": "Cả 3 đáp án a, b, c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-168",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10717
-    },
-    {
-     "q": "Tìm yếu tố không nằm trong Mặt trận dân tộc thống nhất.",
-     "options": {
-      "A": "Đảng Cộng sản",
-      "B": "Nhà nước xã hội chủ nghĩa",
-      "C": "Các tổ chức chính trị xã hội",
-      "D": "Cả a, b và c"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-169",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10718
-    },
-    {
-     "q": "“Thống nhất nước nhà là con đường sống của dân tộc ta. Đại đoàn kết là một lực lượng thống nhất”. Câu nói trên được trích trong bài viết nào của Hồ Chí Minh? Năm nào?",
-     "options": {
-      "A": "Thư gửi đồng bào cả nước, năm 1956",
-      "B": "Thư gửi đồng bào miền Nam, năm 1956",
-      "C": "Thư gửi đồng bào Tây Nguyên, năm 1956",
-      "D": "Thư gửi đồng bào các dân tộc thiểu số, năm 1956"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-170",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10719
-    },
-    {
-     "q": "Bạn hãy cho biết Hồ Chí Minh có bao nhiêu tên gọi, bút danh, bí danh?",
-     "options": {
-      "A": "150 tên gọi, bút danh, bí danh.",
-      "B": "151 tên gọi, bút danh, bí danh.",
-      "C": "152 tên gọi, bút danh, bí danh.",
-      "D": "153 tên gọi, bút danh, bí danh."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-171",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10720
-    },
-    {
-     "q": "Bạn hãy cho biết niềm tin tất thắng vào sự nghiệp chống Mỹ, cứu nước của nhân dân ta được thể hiện qua đoạn văn nào trong Di chúc của Chủ tịch Hồ Chí Minh?",
-     "options": {
-      "A": "Cuộc chống Mỹ, cứu nước của nhân dân ta",
-      "B": "Dù phải kinh qua gian khổ, hy sinh nhiều hơn nữa",
-      "C": "Song nhất định thắng lợi hoàn toàn",
-      "D": "Cả a, b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-172",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10721
-    },
-    {
-     "q": "Trong thư Kính cáo đồng bào, Nguyễn Ái Quốc kêu gọi: “Việc lớn chưa thành không phải vì đế quốc mạnh, nhưng một là vì cơ hội chưa chín, hai là vì dân ta chưa hiệp lực đồng tâm. Toàn dân đoàn kết. Hỡi đồng bào!... Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc và bọn Việt gian đặng cứu giống nòi ra khỏi nước sôi lửa bỏng. Toàn thể đồng bào tiến lên! Đoàn kết thống nhất đánh đuổi Pháp, Nhật”. Bài viết trên được ra đời vào năm nào?",
-     "options": {
-      "A": "Năm 1941",
-      "B": "Năm 1942",
-      "C": "Năm 1944",
-      "D": "Năm 1945"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-173",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10722
-    },
-    {
-     "q": "“Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc. Ai có súng dùng súng, ai có gươm dùng gươm, không có gươm thì dùng cuốc, thuổng, gậy, gộc. Ai cũng phải ra sức chống thực dân Pháp”. Lời kêu gọi trên của Chủ tịch Hồ Chí Minh được ra đời vào năm nào?",
-     "options": {
-      "A": "Năm 1944",
-      "B": "Năm 1945",
-      "C": "Năm 1946",
-      "D": "Năm 1947"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-174",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10723
-    },
-    {
-     "q": "Theo Hồ Chí Minh để lãnh đạo Mặt trận dân tộc thống nhất, Đảng phải làm gì?",
-     "options": {
-      "A": "Có năng lực lãnh đạo",
-      "B": "Có chính sách đúng",
-      "C": "a và b đúng",
-      "D": "a và b sai"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
-     "id": "tthcm-TONGHOP-175",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
-     "question_id": 10724
-    },
-    {
-     "q": "Theo Hồ Chí Minh, thực hiện chế độ làm khoán dưới chủ nghĩa xã hội ở Việt Nam nhằm mục đích gì?",
-     "options": {
-      "A": "Ích chung và lại lợi riêng.",
-      "B": "Có lợi cho nhà nước.",
-      "C": "Khắc phục khó khăn về kinh tế của đất nước.",
-      "D": "Phát huy tính sáng tạo của nhân dân."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-176",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10675
-    },
-    {
-     "q": "Mâu thuẫn của nước ta trong thời kỳ quá độ lên chủ nghĩa xã hội được Hồ Chí Minh đặt biệt lưu ý là gì?",
-     "options": {
-      "A": "Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta",
-      "B": "Mâu thuẫn giữa nhu cầu phát triển cao khoa học - kỹ thuật với trình độ yếu kém của nước ta",
-      "C": "Thực trạng kinh tế xã hội kém phát triển",
-      "D": "Cả a và b"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-177",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10676
-    },
-    {
-     "q": "Chủ trương “làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản” được nêu trong văn kiện nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Đường Kách mệnh.",
-      "B": "Chính cương vắn tắt.",
-      "C": "Sách lược vắn tắt.",
-      "D": "Cương lĩnh chính trị."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-178",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10677
-    },
-    {
-     "q": "“Chỉ có chủ nghĩa xã hội và chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Thường thức chính trị.",
-      "B": "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân.",
-      "C": "Con đường dẫn tôi đến Lênin.",
-      "D": "Sửa đổi lối làm việc."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-179",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10678
-    },
-    {
-     "q": "Theo Hồ Chí Minh để hoàn thành được những mục tiêu của chủ nghĩa xã hội cần phải làm gì?",
-     "options": {
-      "A": "Phát huy động lực, triệt tiêu trở lực.",
-      "B": "Phát huy sức mạnh đoàn kết của cả cộng đồng - dân tộc.",
-      "C": "Phát huy quyền làm chủ và ý thức làm chủ của người lao động.",
-      "D": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-180",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10679
-    },
-    {
-     "q": "Đảng Cộng sản Việt Nam lấy Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động. Quan điểm trên được đề ra tại Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
-     "options": {
-      "A": "Đại hội đại biểu toàn quốc lần thứ VI (12/1986)",
-      "B": "Đại hội đại biểu toàn quốc lần thứ VII (6/1991)",
-      "C": "Đại hội đại biểu toàn quốc lần thứ VIII (6/1996)",
-      "D": "Đại hội đại biểu toàn quốc lần thứ IX (4/2001)"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-181",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10680
-    },
-    {
-     "q": "Đảng Cộng sản Việt Nam đã vận dụng tư tưởng Hồ Chí Minh về xây dựng khối đại đoàn kết dân tộc trong công cuộc đổi mới hiện nay như thế nào?",
-     "options": {
-      "A": "Đại đoàn kết phải được củng cố và phát triển nhằm rửa được cái nhục đói nghèo, lạc hậu, cái nhục tụt hậu xa hơn về kinh tế, khoa học - công nghệ, so với các nước trong khu vực và trên thế giới.",
-      "B": "Chăm lo xây dựng khối đoàn kết, giải quyết tốt mối quan hệ giữa các dân tộc anh em và trong cộng đồng dân tộc Việt Nam.",
-      "C": "Khơi dậy sức mạnh đại đoàn kết dân tộc, tạo nên sức mạnh tổng hợp để chiến thắng nghèo nàn, lạc hậu.",
-      "D": "Cả a và b."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-182",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10681
-    },
-    {
-     "q": "Chủ tịch Hồ Chí Minh chỉ rõ: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước đã dẫn tới việc thành lập Đảng Cộng sản Đông Dương năm 1930 được thể hiện trong tác phẩm nào của Người?",
-     "options": {
-      "A": "Đường Kách mệnh.",
-      "B": "Thường thức chính trị.",
-      "C": "Nâng cao đạo đức cách mạng.",
-      "D": "Sửa đổi lối làm việc."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-183",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10682
-    },
-    {
-     "q": "Hồ Chí Minh được bầu làm Chủ tịch Đảng vào thời gian nào?",
-     "options": {
-      "A": "Tháng 8/1945.",
-      "B": "Tháng 2/1951.",
-      "C": "Tháng 9/1960.",
-      "D": "Tháng 7/1954."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-184",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10683
-    },
-    {
-     "q": "Phong trào công nhân kết hợp với phong trào yêu nước vì hai phong trào có mục tiêu chung. Mục tiêu đó là gì?",
-     "options": {
-      "A": "Độc lập dân tộc và chủ nghĩa xã hội.",
-      "B": "Giải phóng nhân dân lao động khỏi áp bức, bóc lột.",
-      "C": "Giải phóng dân tộc làm cho Việt Nam hoàn toàn độc lập, xây dựng đất nước hùng cường.",
-      "D": "Cả b và c."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-185",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10684
-    },
-    {
-     "q": "Đảng Cộng sản Việt Nam có vai trò gì?",
-     "options": {
-      "A": "Tổ chức và tập hợp quần chúng nhân dân làm cách mạng.",
-      "B": "Lãnh đạo giai cấp công nhân làm cách mạng, xóa bỏ chế độ tư bản chủ nghĩa.",
-      "C": "Nâng cao bản chất giai cấp công nhân.",
-      "D": "Lãnh đạo toàn dân tộc làm cách mạng bằng đường lối, chủ trương và chính sách nhất quán."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-186",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10685
-    },
-    {
-     "q": "“Đảng ta xứng đáng là đội tiên phong, là bộ tham mưu của giai cấp vô sản, của nhân dân lao động và của cả dân tộc”. Điều đó được Hồ Chí Minh khẳng định vào năm nào?",
-     "options": {
-      "A": "Năm 1930.",
-      "B": "Năm 1951.",
-      "C": "Năm 1960.",
-      "D": "Năm 1965."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-187",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10686
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, nhân tố nào đảm bảo thắng lợi của cách mạng Việt Nam?",
-     "options": {
-      "A": "Giữ vững và tăng cường vai trò lãnh đạo của Đảng.",
-      "B": "Nâng cao vai trò quản lý của Nhà nước.",
-      "C": "Phát huy tính tích cực chủ động của các tổ chức chính trị - xã hội.",
-      "D": "Đội ngũ cán bộ đủ đức, đủ tài, đáp ứng yêu cầu của sự nghiệp cách mạng xã hội chủ nghĩa."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-188",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10687
-    },
-    {
-     "q": "Khi nói đến phong trào yêu nước, Hồ Chí Minh đã đề cập đến lực lượng chủ yếu nào?",
-     "options": {
-      "A": "Công nhân",
-      "B": "Nông dân",
-      "C": "Các tầng lớp trí thức khác",
-      "D": "Cả a và b"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-189",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10688
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, giai cấp công nhân và giai cấp nông dân hợp thành đội quân nào của cách mạng?",
-     "options": {
-      "A": "Đội quân tiên phong của cách mạng",
-      "B": "Đội quân chủ lực của cách mạng",
-      "C": "Đội quân lãnh đạo cách mạng",
-      "D": "a, b và c sai"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-190",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10689
-    },
-    {
-     "q": "Vì sao Đảng Cộng sản Việt Nam là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đến thắng lợi?",
-     "options": {
-      "A": "Cách mạng là sự nghiệp của quần chúng, quần chúng là khối đoàn kết được dẫn dắt bởi một chính đảng vô sản.",
-      "B": "Đảng có trách nhiệm vận động, tổ chức quần chúng, liên hệ với phong trào cách mạng các nước.",
-      "C": "Đảng Cộng sản là người dẫn đường, có trách nhiệm hoạch định đường lối đúng đắn, tổ chức đấu tranh giải phóng dân tộc và xây dựng xã hội mới.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-191",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10690
-    },
-    {
-     "q": "Vì sao Đảng Cộng sản Việt Nam là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân?",
-     "options": {
-      "A": "Đảng ra đời nhằm mục đích phục vụ nhân dân.",
-      "B": "Lãnh đạo nhân dân, lấy sức dân, tài dân để làm những việc có lợi cho dân.",
-      "C": "Dựa vào dân, gắn bó máu thịt với dân là điều kiện tồn tại và phát triển của Đảng.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-192",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10691
-    },
-    {
-     "q": "Đảng ta trở thành Đảng cầm quyền từ năm nào?",
-     "options": {
-      "A": "Năm 1930",
-      "B": "Năm 1935",
-      "C": "Năm 1945",
-      "D": "Năm 1946"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-193",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10692
-    },
-    {
-     "q": "Năm 1930, Nguyễn Ái Quốc đã viết một tác phẩm được coi là: “Một vũ khí lợi hại của cộng sản”. Bạn hãy cho biết đó là tác phẩm nào?",
-     "options": {
-      "A": "Nhật ký chìm tàu; Bản án chế độ thực dân Pháp",
-      "B": "Con rồng tre",
-      "C": "Con đường dẫn tôi đến chủ nghĩa Lênin; Dân vậ",
-      "D": "Con đường giải phóng; Kách mệnh."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-194",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10693
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, công tác gốc của Đảng Cộng sản Việt Nam là gì?",
-     "options": {
-      "A": "Hoạch định đường lối đúng đắn.",
-      "B": "Xây dựng đội ngũ cán bộ vừa “hồng” vừa “chuyên”.",
-      "C": "Công tác cán bộ.",
-      "D": "Cả a và b"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-195",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10694
-    },
-    {
-     "q": "Nội dung công tác xây dựng Đảng theo tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Về tư tưởng, lý luận; chính trị; tổ chức, bộ máy, công tác cán bộ; đạo đức.",
-      "B": "Về công tác tổ chức cán bộ.",
-      "C": "Về lý luận và thực tiễn.",
-      "D": "Cả a và b."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-196",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10695
-    },
-    {
-     "q": "Có mấy nguyên tắc tổ chức, sinh hoạt Đảng theo tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "3 nguyên tắc.",
-      "B": "4 nguyên tắc.",
-      "C": "5 nguyên tắc.",
-      "D": "6 nguyên tắc."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-197",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10696
-    },
-    {
-     "q": "Chủ tịch Hồ Chí Minh đặt vấn đề: “Cách mệnh trước hết phải có cái gì? Trước hết phải có Đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi. Đảng có vững cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy”, trong tác phẩm nào?",
-     "options": {
-      "A": "Chánh cương vắn tắt.",
-      "B": "Cương lĩnh chính trị đầu tiên năm 1930 của Đảng Cộng sản Việt Nam.",
-      "C": "Thường thức chính trị.",
-      "D": "Đường Kách mệnh."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-198",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10697
-    },
-    {
-     "q": "Hồ Chí Minh đã nhắc nhở Đảng ta trong công tác tự phê bình và phê bình phải có tình đồng chí thương yêu lẫn nhau. Điều đó được ghi trong văn kiện nào?",
-     "options": {
-      "A": "Di chúc.",
-      "B": "Cương lĩnh chính trị của Đảng.",
-      "C": "Đạo đức cách mạng.",
-      "D": "Sách lược vắn tắt."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-199",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10698
-    },
-    {
-     "q": "Vì sao Chủ tịch Hồ Chí Minh xem tự phê bình và phê bình là vũ khí sắc bén nhất của Đảng ta?",
-     "options": {
-      "A": "Là công cụ để Đảng ta khắc phục sửa chữa khuyết điểm",
-      "B": "Giúp cho Đảng ta mạnh và ngày càng mạnh thêm",
-      "C": "Nhờ nó mà chúng ta sửa chữa khuyết điểm, phát triển ưu điểm, tiến bộ không ngừng",
-      "D": "Cả b và c"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
-     "id": "tthcm-TONGHOP-200",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
-     "question_id": 10699
-    },
-    {
-     "q": "Hồ Chí Minh khẳng định: “Yêu Tổ quốc, yêu nhân dân phải gắn liền với yêu …, vì có tiến lên chủ nghĩa xã hội thì nhân dân mình mỗi ngày một no ấm thêm, Tổ quốc mỗi ngày một giàu mạnh thêm”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Chủ nghĩa xã hội.",
-      "B": "Dân tộc.",
-      "C": "Cộng sản chủ nghĩa.",
-      "D": "Công nghiệp hóa, hiện đại hóa."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-201",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10650
-    },
-    {
-     "q": "Hồ Chí Minh nhận thấy sự phân hóa giai cấp ở các nước thuộc địa phương Đông như thế nào so với các nước tư bản phương Tây?",
-     "options": {
-      "A": "Khác nhau.",
-      "B": "Giống nhau.",
-      "C": "Vừa giống, vừa khác."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-202",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10651
-    },
-    {
-     "q": "Mâu thuẫn chủ yếu trong xã hội thuộc địa phương Đông là mâu thuẫn nào?",
-     "options": {
-      "A": "Giữa giai cấp tư sản và giai cấp vô sản.",
-      "B": "Giữa dân tộc bị áp bức với chủ nghĩa thực dân.",
-      "C": "Giữa các nước thuộc địa với nhau.",
-      "D": "Giữa xã hội chủ nghĩa và tư bản chủ nghĩa."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-203",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10652
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, đối tượng cần phải đánh đổ của cách mạng ở thuộc địa là gì?",
-     "options": {
-      "A": "Chủ nghĩa thực dân.",
-      "B": "Tay sai.",
-      "C": "Địa chủ.",
-      "D": "Chủ nghĩa thực dân và tay sai phản động."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-204",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10653
-    },
-    {
-     "q": "Hồ Chí Minh đến với học thuyết cách mạng của chủ nghĩa Mác - Lênin và Người khẳng định: “Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường …”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Cách mạng thuộc địa.",
-      "B": "Cách mạng tư sản.",
-      "C": "Cách mạng giải phóng dân tộc.",
-      "D": "Cách mạng vô sản."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-205",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10654
-    },
-    {
-     "q": "Vì sao Hồ Chí Minh hoàn toàn tin theo Lênin và Quốc tế III?",
-     "options": {
-      "A": "Vì thắng lợi của Cách mạng Tháng Mười Nga.",
-      "B": "Vì đây là phương hướng mới.",
-      "C": "Vì họ bênh vực cho các dân tộc bị áp bức.",
-      "D": "Vì họ chiếm số đông trên thế giới."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-206",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10655
-    },
-    {
-     "q": "Về lực lượng cách mạng giải phóng dân tộc, Hồ Chí Minh khẳng định: “Cách mệnh là việc chung cả dân chúng chứ không phải việc …”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Giai cấp tư sản",
-      "B": "Địa chủ",
-      "C": "Trí thức",
-      "D": "Một hai người"
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-207",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10656
-    },
-    {
-     "q": "Trong lực lượng toàn dân tộc, Hồ Chí Minh hết sức nhấn mạnh vai trò động lực cách mạng của công nhân và nông dân. Người khẳng định: “công nông là …”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Then chốt",
-      "B": "Gốc cách mệnh",
-      "C": "Nòng cốt",
-      "D": "Yếu tố quyết định"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-208",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10657
-    },
-    {
-     "q": "Nguyễn Ái Quốc khẳng định: “Tất cả các đồng chí đều biết rằng hiện nay nọc độc và sức sống của con rắn độc… đang tập trung ở các nước thuộc địa”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Đế quốc.",
-      "B": "Xâm lược.",
-      "C": "Thực dân.",
-      "D": "Tư bản chủ nghĩa."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-209",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10658
-    },
-    {
-     "q": "Theo Hồ Chí Minh: “Làm cho các dân tộc thuộc địa, từ trước đến nay vẫn tách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của …”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Cách mạng thế giới.",
-      "B": "Cách mạng vô sản.",
-      "C": "Cách mạng thuộc địa.",
-      "D": "Cách mạng giải phóng dân tộc."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-210",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10659
-    },
-    {
-     "q": "Đánh giá cao sức mạnh của dân tộc, Người nói: “Một dân tộc không … mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Tự lực cánh sinh.",
-      "B": "Tự giải phóng.",
-      "C": "Tự lực tự cường."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-211",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10660
-    },
-    {
-     "q": "Theo Hồ Chí Minh, trong sự nghiệp kháng chiến, kiến quốc “lực lượng chính là ở dân”. Người khẳng định: “Không dùng toàn lực của … về đủ mọi mặt để ứng phó, không thể nào thắng lợi được”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Nhân dân.",
-      "B": "Cách mạng.",
-      "C": "Dân tộc.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-212",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10661
-    },
-    {
-     "q": "Theo quan điểm của Hồ Chí Minh: tiến lên … là bước phát triển tất yếu ở Việt Nam sau khi nước nhà đã giành độc lập theo con đường cách mạng vô sản. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Chủ nghĩa xã hội.",
-      "B": "Chủ nghĩa xã hội, chủ nghĩa cộng sản.",
-      "C": "Chủ nghĩa cộng sản.",
-      "D": "Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-213",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10662
-    },
-    {
-     "q": "Hồ Chí Minh khẳng định: “Chỉ có … mới cứu nhân loại, đem lại cho mọi người không phân biệt chủng tộc và nguồn gốc sự tự do, bình đẳng, bác ái, đoàn kết, ấm no”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Cách mạng vô sản.",
-      "B": "Giải phóng giai cấp.",
-      "C": "Chủ nghĩa cộng sản.",
-      "D": "Giải phóng dân tộc."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-214",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10663
-    },
-    {
-     "q": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ những phương diện nào?",
-     "options": {
-      "A": "Khát vọng giải phóng dân tộc Việt Nam.",
-      "B": "Đạo đức.",
-      "C": "Văn hóa.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-215",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10664
-    },
-    {
-     "q": "Hồ Chí Minh nói: “Mục đích của chủ nghĩa xã hội là không ngừng nâng cao… của nhân dân”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Lối sống.",
-      "B": "Nếp sống.",
-      "C": "Mức sống.",
-      "D": "Đời sống."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-216",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10665
-    },
-    {
-     "q": "Trong lý luận xây dựng con người xã hội chủ nghĩa, Hồ Chí Minh cho rằng: “Muốn có con người xã hội chủ nghĩa, phải có…”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Lý luận chủ nghĩa Mác - Lênin.",
-      "B": "Lý luận cách mạng xã hội chủ nghĩa.",
-      "C": "Độc lập dân tộc.",
-      "D": "Tư tưởng xã hội chủ nghĩa."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-217",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10666
-    },
-    {
-     "q": "Nội dung xây dựng chủ nghĩa xã hội ở nước ta trong thời kỳ quá độ được Hồ Chí Minh xác định cụ thể trên các lĩnh vực nào?",
-     "options": {
-      "A": "Lĩnh vực chính trị.",
-      "B": "Lĩnh vực kinh kế.",
-      "C": "Lĩnh vực văn hóa - xã hội.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-218",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10667
-    },
-    {
-     "q": "Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
-     "options": {
-      "A": "Làm theo năng lực, hưởng theo nhu cầu.",
-      "B": "Làm theo năng lực, hưởng theo lao động.",
-      "C": "Phân phối bình quân cho tất cả mọi người.",
-      "D": "Phân phối ưu tiên lao động trí óc."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-219",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10668
-    },
-    {
-     "q": "Theo Hồ Chí Minh, nguồn lực quan trọng nhất để xây dựng chủ nghĩa xã hội là gì?",
-     "options": {
-      "A": "Khoa học - kỹ thuật",
-      "B": "Kinh tế",
-      "C": "Con người",
-      "D": "Văn hóa"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-220",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10669
-    },
-    {
-     "q": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được thông qua tại Đại hội đại biểu toàn quốc của Đảng Cộng sản Việt Nam lần thứ mấy? Năm nào?",
-     "options": {
-      "A": "Đại hội biểu toàn quốc lần thứ V, năm 1982",
-      "B": "Đại hội biểu toàn quốc lần thứ VI, năm 1986",
-      "C": "Đại hội biểu toàn quốc lần thứ VII, năm 1991",
-      "D": "Đại hội biểu toàn quốc lần thứ VII, năm 1992"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-221",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10670
-    },
-    {
-     "q": "Hồ Chí Minh khẳng định thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là một thời kỳ lịch sử như thế nào?",
-     "options": {
-      "A": "Lâu dài",
-      "B": "Lâu dài, đầy khó khăn",
-      "C": "Gian khổ",
-      "D": "Gay go"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-222",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10671
-    },
-    {
-     "q": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
-     "options": {
-      "A": "Xây dựng nền tảng vật chất và kỹ thuật cho chủ nghĩa xã hội.",
-      "B": "Cải tạo xã hội cũ, xây dựng xã hội mới, kết hợp cải tạo và xây dựng, trong đó lấy xây dựng làm trọng tâm.",
-      "C": "a và b đúng.",
-      "D": "a và b sai."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-223",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10672
-    },
-    {
-     "q": "Trong xây dựng chủ nghĩa xã hội ở Việt Nam, Hồ Chí Minh đã đề ra hai nguyên tắc có tính chất phương pháp luận nhằm mục đích gì?",
-     "options": {
-      "A": "Xác định bước đi và tìm cách làm phù hợp với Việt Nam.",
-      "B": "Phát huy tính sáng tạo của nhân dân.",
-      "C": "Nâng cao đời sống của nhân nhân.",
-      "D": "Xây dựng nước Việt Nam giàu mạnh, góp phần vào sự nghiệp cách mạng thế giới."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-224",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10673
-    },
-    {
-     "q": "Hồ Chí Minh đặt lên hàng đầu nhiệm vụ của cách mạng xã hội chủ nghĩa ở Việt Nam là gì?",
-     "options": {
-      "A": "Đào tạo con người.",
-      "B": "Nâng cao đời sống nhân dân.",
-      "C": "Phát triển kinh tế.",
-      "D": "Phát triển khoa học - kỹ thuật."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
-     "id": "tthcm-TONGHOP-225",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
-     "question_id": 10674
-    },
-    {
-     "q": "Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Hệ thống các quan điểm, quan niệm, lý luận về cách mạng Việt Nam trong dòng chảy của thời đại mới mà cốt lõi là tư tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
-      "B": "Mục tiêu độc lập dân tộc, dân chủ, chủ nghĩa xã hội.",
-      "C": "Cuộc đời hoạt động của Hồ Chí Minh.",
-      "D": "Di sản của Hồ Chí Minh."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-226",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10625
-    },
-    {
-     "q": "Từ năm 1905 đến năm 1910, Nguyễn Tất Thành học tại trường nào?",
-     "options": {
-      "A": "Quốc Tử giám, Hà Nội.",
-      "B": "Trường làng, Nghệ An.",
-      "C": "Trường Quốc học, Huế.",
-      "D": "Trường Dục Thanh, Phan Thiết."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-227",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10626
-    },
-    {
-     "q": "Lăng Chủ tịch Hồ Chí Minh được khởi công xây dựng và khánh thành vào thời gian nào, tại đâu?",
-     "options": {
-      "A": "29/8/1973 và 23/7/1975, Ba Đình - Hà Nội.",
-      "B": "2/9/1973 và 29/8/1975, Ba Đình - Hà Nội.",
-      "C": "29/8/1973 và 19/5/1975, Ba Đình - Hà Nội.",
-      "D": "29/8/1973 và 22/12/1976, Ba Đình - Hà Nội."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-228",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10627
-    },
-    {
-     "q": "Tên gọi Hồ Chí Minh có từ năm nào?",
-     "options": {
-      "A": "Năm 1930.",
-      "B": "Năm 1942.",
-      "C": "Năm 1945.",
-      "D": "Năm 1960."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-229",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10628
-    },
-    {
-     "q": "Cây vú sữa trong Phủ Chủ tịch do chính tay Hồ Chí Minh trồng được đồng bào tỉnh nào tặng?",
-     "options": {
-      "A": "Tỉnh Bến Tre.",
-      "B": "Tỉnh Đồng Tháp.",
-      "C": "Tỉnh Cà Mau.",
-      "D": "Tỉnh Kiên Giang."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-230",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10629
-    },
-    {
-     "q": "Hai câu thơ: “Dân ta phải biết sử ta Cho tường gốc tích nước nhà Việt Nam”. Được Hồ Chí Minh viết vào năm nào?",
-     "options": {
-      "A": "Năm 1941.",
-      "B": "Năm 1942.",
-      "C": "Năm 1969.",
-      "D": "Năm 1968."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-231",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10630
-    },
-    {
-     "q": "“Nước Việt Nam có quyền hưởng tự do và độc lập và sự thật đã trở thành một nước tự do và độc lập…”. Câu trên được trích trong văn kiện nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Lời kêu gọi toàn quốc kháng chiến",
-      "B": "Chính cương vắn tắt",
-      "C": "Tuyên ngôn độc lập",
-      "D": "Đường Kách mệnh"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-232",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10631
-    },
-    {
-     "q": "Hồ Chí Minh bắt đầu viết Di chúc lần đầu tiên vào thời gian nào?",
-     "options": {
-      "A": "9 giờ, ngày 10/5/1965.",
-      "B": "16 giờ, ngày 15/5/1965.",
-      "C": "10 giờ, ngày 19/5/1965.",
-      "D": "9 giờ, ngày 19/5/1967."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-233",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10632
-    },
-    {
-     "q": "Trong các thời kỳ hình thành và phát triển tư tưởng Hồ Chí Minh, thời kỳ nào Hồ Chí Minh vượt qua thử thách, kiên trì và giữ vững lập trường cách mạng?",
-     "options": {
-      "A": "Thời kỳ 1890 - 1911.",
-      "B": "Thời kỳ 1911 - 1920.",
-      "C": "Thời kỳ 1921 - 1930.",
-      "D": "Thời kỳ 1930 - 1945."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-234",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10633
-    },
-    {
-     "q": "Nguyễn Ái Quốc đến Liên Xô lần đầu tiên vào thời gian nào, tại đâu?",
-     "options": {
-      "A": "Ngày 19/8/1920, Xanh Petecbua.",
-      "B": "Ngày 20/5/1917, Matxcova.",
-      "C": "Ngày 30/6/1923, Petrograt.",
-      "D": "Ngày 30/12/1923, Matxcova."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-235",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10634
-    },
-    {
-     "q": "Tác phẩm nào của Hồ Chí Minh là sự tập hợp những bài giảng của Hồ Chí Minh cho đội ngũ cán bộ cốt cán đầu tiên của Việt Nam nhằm tuyên truyền chủ nghĩa Mác - Lênin để chuẩn bị cho sự ra đời một chính đảng vô sản kiểu mới ở Việt Nam?",
-     "options": {
-      "A": "Người cùng khổ",
-      "B": "Đường Kách mệnh",
-      "C": "Vấn đề dân bản xứ",
-      "D": "Bản án chế độ thực dân Pháp"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-236",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10635
-    },
-    {
-     "q": "“Toàn Đảng, toàn dân ta đoàn kết phấn đấu xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới”. Câu nói trên trích trong văn kiện nào của Hồ Chí Minh?",
-     "options": {
-      "A": "Chính cương vắn tắt",
-      "B": "Tuyên ngôn độc lập",
-      "C": "Di chúc",
-      "D": "Lời kêu gọi toàn quốc kháng chiến"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-237",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10636
-    },
-    {
-     "q": "Hồ Chí Minh đã chịu ảnh hưởng sâu sắc tư tưởng thương dân, thân dân của ai trong gia đình của Người?",
-     "options": {
-      "A": "Nguyễn Sinh Sắc",
-      "B": "Hoàng Thị Loan",
-      "C": "Nguyễn Thị Thanh",
-      "D": "Nguyễn Sinh Khiêm"
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-238",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10637
-    },
-    {
-     "q": "Trong thời đại ngày nay, nghiên cứu tư tưởng Hồ Chí Minh giúp chúng ta nhận thức về những vấn đề cơ bản gì?",
-     "options": {
-      "A": "Nhận thức về kẻ thù nội xâm và ngoại xâm.",
-      "B": "Nhận thức đúng những vấn đề lớn có liên quan đến việc bảo vệ nền độc lập dân tộc, phát triển xã hội và bảo đảm quyền con người.",
-      "C": "Nhận thức về xã hội cộng sản của tương lai.",
-      "D": "a, b và c."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-239",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10638
-    },
-    {
-     "q": "Quốc tế Cộng sản được thành lập vào thời gian nào?",
-     "options": {
-      "A": "Tháng 2/1919.",
-      "B": "Tháng 3/1919.",
-      "C": "Tháng 4/1919.",
-      "D": "Tháng 5/1919."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-240",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10639
-    },
-    {
-     "q": "Yếu tố nào được xem là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh?",
-     "options": {
-      "A": "Chủ nghĩa yêu nước",
-      "B": "Chủ nghĩa Mác - Lênin",
-      "C": "Chủ nghĩa Tam dân",
-      "D": "Chủ nghĩa Mao Trạch Đông"
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-241",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10640
-    },
-    {
-     "q": "Hồ Chí Minh tiếp thu chủ nghĩa Mác - Lênin như thế nào?",
-     "options": {
-      "A": "Theo phương pháp mácxit.",
-      "B": "Nắm lấy cái tinh thần, cái bản chất của chủ nghĩa Mác - Lênin.",
-      "C": "Vận dụng lập trường, quan điểm, phương pháp biện chứng của chủ nghĩa Mác - Lênin để giải quyết những vấn đề thực tiễn của cách mạng Việt Nam.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-242",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10641
-    },
-    {
-     "q": "Tư tưởng Hồ Chí Minh có giá trị như thế nào đối với sự phát triển của thế giới?",
-     "options": {
-      "A": "Phản ánh khát vọng thời đại.",
-      "B": "Tìm ra các giải pháp đấu tranh giải phóng loài người.",
-      "C": "Cổ vũ các dân tộc đấu tranh vì những mục tiêu cao cả.",
-      "D": "Cả a, b và c."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-243",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10642
-    },
-    {
-     "q": "Tư tưởng cốt lõi, xuyên suốt quá trình hoạt động cách mạng của Hồ Chí Minh là gì?",
-     "options": {
-      "A": "Độc lập dân tộc, dân chủ, chủ nghĩa xã hội.",
-      "B": "Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người.",
-      "C": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
-      "D": "Nâng cao đời sống của nhân dân."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-244",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10643
-    },
-    {
-     "q": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh thực chất là gì?",
-     "options": {
-      "A": "Vấn đề dân tộc thuộc địa.",
-      "B": "Kết hợp vấn đề dân tộc với giai cấp.",
-      "C": "Vấn đề giải phóng nhân dân toàn thế giới.",
-      "D": "Mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-245",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10644
-    },
-    {
-     "q": "Hồ Chí Minh viết: “Để che đậy sự xấu xa của chế độ bóc lột giết người, … luôn luôn điểm trang cho cái huy chương mục nát của nó bằng những câu châm ngôn lý tưởng: bác ái, bình đẳng, .v.v.”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Chủ nghĩa dân tộc.",
-      "B": "Chủ nghĩa tư bản.",
-      "C": "Chủ nghĩa đế quốc.",
-      "D": "Chủ nghĩa tư bản thực dân."
-     },
-     "answer": "D",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-246",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10645
-    },
-    {
-     "q": "Lần đầu tiên Hồ Chí Minh tiếp xúc khẩu hiệu: “Tự do - Bình đẳng - Bác ái” của Pháp ở đâu?",
-     "options": {
-      "A": "Trường Quốc học - Huế.",
-      "B": "Trường tiểu học Pháp - Việt.",
-      "C": "Quốc Tử Giám - Hà Nội.",
-      "D": "Trường Dục Thanh - Phan Thiết."
-     },
-     "answer": "B",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-247",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10646
-    },
-    {
-     "q": "C. Mác bàn nhiều về cuộc đấu tranh chống chủ nghĩa tư bản, Lênin bàn nhiều về cuộc đấu tranh chống chủ nghĩa đế quốc, Hồ Chí Minh tập trung bàn nhiều về cuộc đấu tranh chống .… Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Chống chủ nghĩa tư bản",
-      "B": "Chống chủ nghĩa dân tộc",
-      "C": "Chống chủ nghĩa thực dân",
-      "D": "Chống chủ nghĩa đế quốc"
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-248",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10647
-    },
-    {
-     "q": "Kiến nghị về Cương lĩnh hành động của Quốc tế Cộng sản, Hồ Chí Minh viết: “Phát động chủ nghĩa dân tộc nhân danh Quốc tế Cộng sản… Khi chủ nghĩa dân tộc của họ giành thắng lợi… nhất định chủ nghĩa dân tộc ấy sẽ biến thành …(A)…”. Điền vào chỗ trống (A) những từ còn thiếu.",
-     "options": {
-      "A": "Chủ nghĩa quốc tế.",
-      "B": "Chủ nghĩa thực dân.",
-      "C": "Chủ nghĩa xã hội.",
-      "D": "Chủ nghĩa dân tộc."
-     },
-     "answer": "A",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-249",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10648
-    },
-    {
-     "q": "Con đường cứu nước của Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội. Năm 1960, Hồ Chí Minh nói: “Chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng các dân tộc bị áp bức và … trên thế giới khỏi ách nô lệ”. Điền vào chỗ trống những từ còn thiếu.",
-     "options": {
-      "A": "Nhân dân.",
-      "B": "Giai cấp.",
-      "C": "Những người lao động.",
-      "D": "Dân tộc."
-     },
-     "answer": "C",
-     "explain": "",
-     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
-     "id": "tthcm-TONGHOP-250",
-     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
-     "question_id": 10649
-    },
     {
      "q": "Ba thứ giặc nội xâm theo tư tưởng Hồ Chí Minh là gì?",
      "options": {
@@ -8285,7 +4565,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-251",
+     "id": "tthcm-TH1-1",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10600
     },
@@ -8300,7 +4580,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-252",
+     "id": "tthcm-TH1-2",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10601
     },
@@ -8315,7 +4595,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-253",
+     "id": "tthcm-TH1-3",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10602
     },
@@ -8330,7 +4610,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-254",
+     "id": "tthcm-TH1-4",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10603
     },
@@ -8345,7 +4625,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-255",
+     "id": "tthcm-TH1-5",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10604
     },
@@ -8360,7 +4640,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-256",
+     "id": "tthcm-TH1-6",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10605
     },
@@ -8375,7 +4655,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-257",
+     "id": "tthcm-TH1-7",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10606
     },
@@ -8390,7 +4670,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-258",
+     "id": "tthcm-TH1-8",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10607
     },
@@ -8405,7 +4685,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-259",
+     "id": "tthcm-TH1-9",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10608
     },
@@ -8420,7 +4700,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-260",
+     "id": "tthcm-TH1-10",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10609
     },
@@ -8435,7 +4715,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-261",
+     "id": "tthcm-TH1-11",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10610
     },
@@ -8450,7 +4730,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-262",
+     "id": "tthcm-TH1-12",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10611
     },
@@ -8465,7 +4745,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-263",
+     "id": "tthcm-TH1-13",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10612
     },
@@ -8480,7 +4760,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-264",
+     "id": "tthcm-TH1-14",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10613
     },
@@ -8495,7 +4775,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-265",
+     "id": "tthcm-TH1-15",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10614
     },
@@ -8510,7 +4790,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-266",
+     "id": "tthcm-TH1-16",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10615
     },
@@ -8525,7 +4805,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-267",
+     "id": "tthcm-TH1-17",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10616
     },
@@ -8540,7 +4820,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-268",
+     "id": "tthcm-TH1-18",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10617
     },
@@ -8555,7 +4835,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-269",
+     "id": "tthcm-TH1-19",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10618
     },
@@ -8570,7 +4850,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-270",
+     "id": "tthcm-TH1-20",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10619
     },
@@ -8585,7 +4865,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-271",
+     "id": "tthcm-TH1-21",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10620
     },
@@ -8600,7 +4880,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-272",
+     "id": "tthcm-TH1-22",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10621
     },
@@ -8615,7 +4895,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-273",
+     "id": "tthcm-TH1-23",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10622
     },
@@ -8630,7 +4910,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-274",
+     "id": "tthcm-TH1-24",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10623
     },
@@ -8644,7 +4924,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
-     "id": "tthcm-TONGHOP-275",
+     "id": "tthcm-TH1-25",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-33",
      "question_id": 10624
     },
@@ -8659,7 +4939,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-276",
+     "id": "tthcm-TH1-26",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10575
     },
@@ -8674,7 +4954,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-277",
+     "id": "tthcm-TH1-27",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10576
     },
@@ -8689,7 +4969,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-278",
+     "id": "tthcm-TH1-28",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10577
     },
@@ -8704,7 +4984,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-279",
+     "id": "tthcm-TH1-29",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10578
     },
@@ -8719,7 +4999,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-280",
+     "id": "tthcm-TH1-30",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10579
     },
@@ -8734,7 +5014,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-281",
+     "id": "tthcm-TH1-31",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10580
     },
@@ -8749,7 +5029,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-282",
+     "id": "tthcm-TH1-32",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10581
     },
@@ -8764,7 +5044,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-283",
+     "id": "tthcm-TH1-33",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10582
     },
@@ -8779,7 +5059,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-284",
+     "id": "tthcm-TH1-34",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10583
     },
@@ -8794,7 +5074,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-285",
+     "id": "tthcm-TH1-35",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10584
     },
@@ -8809,7 +5089,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-286",
+     "id": "tthcm-TH1-36",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10585
     },
@@ -8824,7 +5104,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-287",
+     "id": "tthcm-TH1-37",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10586
     },
@@ -8839,7 +5119,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-288",
+     "id": "tthcm-TH1-38",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10587
     },
@@ -8854,7 +5134,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-289",
+     "id": "tthcm-TH1-39",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10588
     },
@@ -8869,7 +5149,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-290",
+     "id": "tthcm-TH1-40",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10589
     },
@@ -8884,7 +5164,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-291",
+     "id": "tthcm-TH1-41",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10590
     },
@@ -8899,7 +5179,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-292",
+     "id": "tthcm-TH1-42",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10591
     },
@@ -8914,7 +5194,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-293",
+     "id": "tthcm-TH1-43",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10592
     },
@@ -8929,7 +5209,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-294",
+     "id": "tthcm-TH1-44",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10593
     },
@@ -8944,7 +5224,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-295",
+     "id": "tthcm-TH1-45",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10594
     },
@@ -8959,7 +5239,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-296",
+     "id": "tthcm-TH1-46",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10595
     },
@@ -8974,7 +5254,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-297",
+     "id": "tthcm-TH1-47",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10596
     },
@@ -8989,7 +5269,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-298",
+     "id": "tthcm-TH1-48",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10597
     },
@@ -9004,7 +5284,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-299",
+     "id": "tthcm-TH1-49",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10598
     },
@@ -9019,7 +5299,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #32",
-     "id": "tthcm-TONGHOP-300",
+     "id": "tthcm-TH1-50",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-32",
      "question_id": 10599
     },
@@ -9034,7 +5314,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-301",
+     "id": "tthcm-TH1-51",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10550
     },
@@ -9049,7 +5329,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-302",
+     "id": "tthcm-TH1-52",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10551
     },
@@ -9064,7 +5344,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-303",
+     "id": "tthcm-TH1-53",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10552
     },
@@ -9079,7 +5359,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-304",
+     "id": "tthcm-TH1-54",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10553
     },
@@ -9094,7 +5374,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-305",
+     "id": "tthcm-TH1-55",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10554
     },
@@ -9109,7 +5389,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-306",
+     "id": "tthcm-TH1-56",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10555
     },
@@ -9124,7 +5404,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-307",
+     "id": "tthcm-TH1-57",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10556
     },
@@ -9139,7 +5419,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-308",
+     "id": "tthcm-TH1-58",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10557
     },
@@ -9154,7 +5434,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-309",
+     "id": "tthcm-TH1-59",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10558
     },
@@ -9169,7 +5449,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-310",
+     "id": "tthcm-TH1-60",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10559
     },
@@ -9184,7 +5464,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-311",
+     "id": "tthcm-TH1-61",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10560
     },
@@ -9199,7 +5479,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-312",
+     "id": "tthcm-TH1-62",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10561
     },
@@ -9214,7 +5494,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-313",
+     "id": "tthcm-TH1-63",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10562
     },
@@ -9229,7 +5509,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-314",
+     "id": "tthcm-TH1-64",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10563
     },
@@ -9244,7 +5524,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-315",
+     "id": "tthcm-TH1-65",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10564
     },
@@ -9259,7 +5539,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-316",
+     "id": "tthcm-TH1-66",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10565
     },
@@ -9274,7 +5554,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-317",
+     "id": "tthcm-TH1-67",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10566
     },
@@ -9289,7 +5569,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-318",
+     "id": "tthcm-TH1-68",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10567
     },
@@ -9304,7 +5584,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-319",
+     "id": "tthcm-TH1-69",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10568
     },
@@ -9319,7 +5599,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-320",
+     "id": "tthcm-TH1-70",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10569
     },
@@ -9334,7 +5614,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-321",
+     "id": "tthcm-TH1-71",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10570
     },
@@ -9349,7 +5629,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-322",
+     "id": "tthcm-TH1-72",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10571
     },
@@ -9364,7 +5644,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-323",
+     "id": "tthcm-TH1-73",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10572
     },
@@ -9379,7 +5659,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-324",
+     "id": "tthcm-TH1-74",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10573
     },
@@ -9394,7 +5674,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
-     "id": "tthcm-TONGHOP-325",
+     "id": "tthcm-TH1-75",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-31",
      "question_id": 10574
     },
@@ -9408,7 +5688,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-326",
+     "id": "tthcm-TH1-76",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10525
     },
@@ -9423,7 +5703,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-327",
+     "id": "tthcm-TH1-77",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10526
     },
@@ -9438,7 +5718,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-328",
+     "id": "tthcm-TH1-78",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10527
     },
@@ -9453,7 +5733,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-329",
+     "id": "tthcm-TH1-79",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10528
     },
@@ -9468,7 +5748,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-330",
+     "id": "tthcm-TH1-80",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10529
     },
@@ -9482,7 +5762,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-331",
+     "id": "tthcm-TH1-81",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10530
     },
@@ -9496,7 +5776,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-332",
+     "id": "tthcm-TH1-82",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10531
     },
@@ -9511,7 +5791,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-333",
+     "id": "tthcm-TH1-83",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10532
     },
@@ -9526,7 +5806,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-334",
+     "id": "tthcm-TH1-84",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10533
     },
@@ -9541,7 +5821,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-335",
+     "id": "tthcm-TH1-85",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10534
     },
@@ -9556,7 +5836,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-336",
+     "id": "tthcm-TH1-86",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10535
     },
@@ -9571,7 +5851,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-337",
+     "id": "tthcm-TH1-87",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10536
     },
@@ -9586,7 +5866,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-338",
+     "id": "tthcm-TH1-88",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10537
     },
@@ -9601,7 +5881,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-339",
+     "id": "tthcm-TH1-89",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10538
     },
@@ -9616,7 +5896,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-340",
+     "id": "tthcm-TH1-90",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10539
     },
@@ -9631,7 +5911,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-341",
+     "id": "tthcm-TH1-91",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10540
     },
@@ -9646,7 +5926,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-342",
+     "id": "tthcm-TH1-92",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10541
     },
@@ -9661,7 +5941,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-343",
+     "id": "tthcm-TH1-93",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10542
     },
@@ -9676,7 +5956,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-344",
+     "id": "tthcm-TH1-94",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10543
     },
@@ -9691,7 +5971,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-345",
+     "id": "tthcm-TH1-95",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10544
     },
@@ -9706,7 +5986,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-346",
+     "id": "tthcm-TH1-96",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10545
     },
@@ -9721,7 +6001,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-347",
+     "id": "tthcm-TH1-97",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10546
     },
@@ -9736,7 +6016,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-348",
+     "id": "tthcm-TH1-98",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10547
     },
@@ -9751,7 +6031,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-349",
+     "id": "tthcm-TH1-99",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10548
     },
@@ -9766,7 +6046,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
-     "id": "tthcm-TONGHOP-350",
+     "id": "tthcm-TH1-100",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-30",
      "question_id": 10549
     },
@@ -9781,7 +6061,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-351",
+     "id": "tthcm-TH1-101",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10500
     },
@@ -9796,7 +6076,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-352",
+     "id": "tthcm-TH1-102",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10501
     },
@@ -9810,7 +6090,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-353",
+     "id": "tthcm-TH1-103",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10502
     },
@@ -9825,7 +6105,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-354",
+     "id": "tthcm-TH1-104",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10503
     },
@@ -9840,7 +6120,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-355",
+     "id": "tthcm-TH1-105",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10504
     },
@@ -9855,7 +6135,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-356",
+     "id": "tthcm-TH1-106",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10505
     },
@@ -9870,7 +6150,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-357",
+     "id": "tthcm-TH1-107",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10506
     },
@@ -9884,7 +6164,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-358",
+     "id": "tthcm-TH1-108",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10507
     },
@@ -9898,7 +6178,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-359",
+     "id": "tthcm-TH1-109",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10508
     },
@@ -9912,7 +6192,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-360",
+     "id": "tthcm-TH1-110",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10509
     },
@@ -9926,7 +6206,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-361",
+     "id": "tthcm-TH1-111",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10510
     },
@@ -9940,7 +6220,7 @@ window.TTHCM_DATA = {
      "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-362",
+     "id": "tthcm-TH1-112",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10511
     },
@@ -9954,7 +6234,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-363",
+     "id": "tthcm-TH1-113",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10512
     },
@@ -9969,7 +6249,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-364",
+     "id": "tthcm-TH1-114",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10513
     },
@@ -9983,7 +6263,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-365",
+     "id": "tthcm-TH1-115",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10514
     },
@@ -9998,7 +6278,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-366",
+     "id": "tthcm-TH1-116",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10515
     },
@@ -10013,7 +6293,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-367",
+     "id": "tthcm-TH1-117",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10516
     },
@@ -10028,7 +6308,7 @@ window.TTHCM_DATA = {
      "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-368",
+     "id": "tthcm-TH1-118",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10517
     },
@@ -10042,7 +6322,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-369",
+     "id": "tthcm-TH1-119",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10518
     },
@@ -10056,7 +6336,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-370",
+     "id": "tthcm-TH1-120",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10519
     },
@@ -10071,7 +6351,7 @@ window.TTHCM_DATA = {
      "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-371",
+     "id": "tthcm-TH1-121",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10520
     },
@@ -10085,7 +6365,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-372",
+     "id": "tthcm-TH1-122",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10521
     },
@@ -10100,7 +6380,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-373",
+     "id": "tthcm-TH1-123",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10522
     },
@@ -10114,7 +6394,7 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-374",
+     "id": "tthcm-TH1-124",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10523
     },
@@ -10129,9 +6409,3739 @@ window.TTHCM_DATA = {
      "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #29",
-     "id": "tthcm-TONGHOP-375",
+     "id": "tthcm-TH1-125",
      "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-29",
      "question_id": 10524
+    }
+   ]
+  },
+  {
+   "title": "TTHCM - Đề Tổng hợp 2 (Đề 34-38) (125 câu)",
+   "questions": [
+    {
+     "q": "“Một dân tộc dốt là một dân tộc yếu”. Câu trên được trích từ bài viết nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Chống nạn thất học.",
+      "B": "Thư gửi các học sinh.",
+      "C": "Những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng hòa.",
+      "D": "Cả a và b."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-1",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10725
+    },
+    {
+     "q": "“Làm cách mạng rồi thì quyền trao cho …, chớ để trong tay một bọn ít người”. Hãy điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Giai cấp nông dân",
+      "C": "Dân chúng số nhiều",
+      "D": "Cả a và b"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-2",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10726
+    },
+    {
+     "q": "Hồ Chí Minh quan niệm thế nào về dân chủ?",
+     "options": {
+      "A": "Dân là chủ; dân làm chủ",
+      "B": "Dân luôn phải có trách nhiệm đối với nhà nước",
+      "C": "Dân có quyền làm bất cứ việc gì mà nhà nước không cấm",
+      "D": "Cả a, b và c"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-3",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10727
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, dân chủ trong lĩnh vực nào là quan trọng nhất?",
+     "options": {
+      "A": "Kinh tế",
+      "B": "Văn hóa",
+      "C": "Chính trị",
+      "D": "Xã hội"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-4",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10728
+    },
+    {
+     "q": "Thế nào là Nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Là một Nhà nước hợp pháp, hợp hiến",
+      "B": "Hoạt động quản lý nhà nước bằng hiến pháp, pháp luật và chú trọng đưa pháp luật vào cuộc sống",
+      "C": "Xây dựng đội ngũ cán bộ, công chức đủ đức và tài",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-5",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10729
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, dân chủ được thể hiện và bảo đảm trong đạo luật cơ bản nào?",
+     "options": {
+      "A": "Hiến pháp",
+      "B": "Luật dân sự và tố tụng dân sự",
+      "C": "Luật kinh doanh",
+      "D": "Luật hôn nhân và gia đình"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-6",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10730
+    },
+    {
+     "q": "Phát huy dân chủ trong cơ quan, tổ chức nào là quan trọng nhất để từ đó có thể phát huy dân chủ trong toàn xã hội?",
+     "options": {
+      "A": "Phát huy dân chủ trong Đảng",
+      "B": "Phát huy dân chủ trong Nhà nước",
+      "C": "Phát huy dân chủ trong Mặt trận Tổ quốc và các đoàn thể chính trị",
+      "D": "Cả a, b và c"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-7",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10731
+    },
+    {
+     "q": "Để thực hành dân chủ rộng rãi, theo Hồ Chí Minh cần phải dựa trên nền tảng nào?",
+     "options": {
+      "A": "Khối đoàn kết nhất trí trong Đảng",
+      "B": "Khối đại đoàn kết toàn dân tộc, nòng cốt là liên minh công - nông - trí thức",
+      "C": "Hệ thống pháp luật",
+      "D": "Chủ nghĩa Mác - Lênin"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-8",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10732
+    },
+    {
+     "q": "Dân chủ ở nước ta được thể hiện qua những hình thức nào?",
+     "options": {
+      "A": "Dân chủ trực tiếp",
+      "B": "Dân chủ gián tiếp",
+      "C": "Dân chủ trực tiếp và dân chủ gián tiếp",
+      "D": "Cả a và b sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-9",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10733
+    },
+    {
+     "q": "Trong xây dựng Nhà nước của dân, Hồ Chí Minh nhắc nhở những người lãnh đạo điều gì?",
+     "options": {
+      "A": "Làm đúng chức trách và vị thế của mình",
+      "B": "Làm đúng “chi dân phụ mẫu”",
+      "C": "Mọi việc phải nhất nhất nghe theo dân",
+      "D": "Cả a, b và c"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-10",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10734
+    },
+    {
+     "q": "Nhà nước vì dân là một nhà nước như thế nào theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Lấy lợi ích chính đáng của nhân dân làm mục tiêu.",
+      "B": "Tất cả đều vì lợi ích của nhân dân. Nhà nước trong sạch không có đặc quyền, đặc lợi.",
+      "C": "Mọi đường lối chính sách đều nhằm mang lại lợi ích cho dân.",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-11",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10735
+    },
+    {
+     "q": "Bản chất giai cấp công nhân của nhà nước thể hiện ở nguyên tắc tổ chức, hoạt động cơ bản nào?",
+     "options": {
+      "A": "Tập thể lãnh đạo, cá nhân phụ trách",
+      "B": "Tập trung dân chủ",
+      "C": "Tự phê bình và phê bình",
+      "D": "Đoàn kết thống nhất"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-12",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10736
+    },
+    {
+     "q": "Vì sao nói Nhà nước Việt Nam mang bản chất giai cấp công nhân?",
+     "options": {
+      "A": "Nhà nước do Đảng Cộng sản lãnh đạo.",
+      "B": "Thể hiện ở tính định hướng xã hội chủ nghĩa của sự phát triển đất nước.",
+      "C": "Thể hiện ở nguyên tắc tổ chức, hoạt động cơ bản của nó là tập trung dân chủ.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-13",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10737
+    },
+    {
+     "q": "Trong lời nói đầu của Hiến pháp sửa đổi năm 1959 đã khẳng định: “Nhà nước của ta là nhà nước dân chủ nhân dân, dựa trên nền tảng …, do giai cấp công nhân lãnh đạo”. Hãy điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Liên minh công nông",
+      "B": "Liên minh công - nông - trí thức",
+      "C": "Chủ nghĩa Mác - Lênin"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-14",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10738
+    },
+    {
+     "q": "Thế nào là Nhà nước của dân theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tất cả quyền lực trong nhà nước và trong xã hội đều thuộc về nhân dân.",
+      "B": "Nhân dân có quyền kiểm soát nhà nước, có quyền bầu và bãi miễn các đại biểu Quốc hội và Hội đồng nhân dân.",
+      "C": "Nhà nước có trách nhiệm bảo đảm quyền làm chủ của nhân dân. Dân là chủ, dân làm chủ; quyền lực của dân đặt ở vị trí tối thượng.",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-15",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10739
+    },
+    {
+     "q": "Để thực thi được pháp luật trong cuộc sống theo Hồ Chí Minh điều quan trọng nhất là gì?",
+     "options": {
+      "A": "Phải có đội ngũ cán bộ công tâm.",
+      "B": "Phải nâng cao trình độ dân trí.",
+      "C": "Luật pháp phải nghiêm minh, nghiêm khắc trong xử phạt.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-16",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10740
+    },
+    {
+     "q": "Yêu cầu đầu tiên cần có của đội ngũ cán bộ, công chức theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Hăng hái, thành thạo công việc, giỏi chuyên môn, nghiệp vụ.",
+      "B": "Tuyệt đối trung thành với cách mạng.",
+      "C": "Phải thường xuyên tự phê bình và phê bình.",
+      "D": "Phải có mối liên hệ mật thiết với nhân dân."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-17",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10741
+    },
+    {
+     "q": "Trong quá trình lãnh đạo xây dựng Nhà nước Việt Nam Dân chủ Cộng hòa, Hồ Chí Minh nhắc nhở mọi người cần đề phòng và khắc phục những căn bệnh nào?",
+     "options": {
+      "A": "Đặc quyền, đặc lợi.",
+      "B": "Tham ô, lãng phí, quan liêu.",
+      "C": "Tư túng, chia rẽ, kiêu ngạo.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-18",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10742
+    },
+    {
+     "q": "Muốn tiêu trừ bệnh tham ô, lãng phí trước tiên chúng ta phải làm gì?",
+     "options": {
+      "A": "Tẩy sạch quan liêu.",
+      "B": "Tẩy sạch tư túng.",
+      "C": "Tẩy sạch chia rẽ, kiêu ngạo.",
+      "D": "Tẩy sạch đặc quyền, đặc lợi."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-19",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10743
+    },
+    {
+     "q": "Một nhà nước trong sạch, vững mạnh theo tư tưởng Hồ Chí Minh là nhà nước như thế nào?",
+     "options": {
+      "A": "Đề phòng và khắc phục những tiêu cực trong hoạt động nhà nước.",
+      "B": "Tăng cường pháp luật đi đôi với đẩy mạnh giáo dục đạo đức.",
+      "C": "Dưới sự lãnh đạo của Đảng Cộng sản.",
+      "D": "Cả a và b."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-20",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10744
+    },
+    {
+     "q": "Nền văn hóa mới được xây dựng sau cách mạng Tháng Tám ở Việt Nam mang những tính chất nào?",
+     "options": {
+      "A": "Tính dân tộc, khoa học, đại chúng",
+      "B": "Tính dân tộc về nội dung, nhân văn về văn hóa",
+      "C": "Tiên tiến, đậm đà bản sắc dân tộc",
+      "D": "Cả a, b và c"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-21",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10745
+    },
+    {
+     "q": "Theo Hồ Chí Minh, văn hóa có những chức năng gì?",
+     "options": {
+      "A": "Bồi dưỡng tư tưởng đúng đắn và những tình cảm cao đẹp.",
+      "B": "Mở rộng hiểu biết, nâng cao dân trí.",
+      "C": "Bồi dưỡng những phẩm chất phong cách và lối sống tốt đẹp, lành mạnh; hướng con người tới chân, thiện, mỹ để hoàn thiện bản thân.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-22",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10746
+    },
+    {
+     "q": "Quan điểm nào của Hồ Chí Minh mang tính chất định hướng cho việc xây dựng một nền văn hóa mới ở Việt Nam?",
+     "options": {
+      "A": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+      "B": "Văn hóa phải tham gia thực hiện những nhiệm vụ chính trị, thúc đẩy xây dựng và phát triển kinh tế.",
+      "C": "Văn hóa phải mang bản chất của giai cấp công nhân.",
+      "D": "Văn hóa soi đường cho quốc dân đi."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-23",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10747
+    },
+    {
+     "q": "Chính trị có vai trò như thế nào trong mối quan hệ với văn hóa?",
+     "options": {
+      "A": "Chính trị đi sau hỗ trợ cho văn hóa.",
+      "B": "Chính trị giải phóng sẽ mở đường cho văn hóa phát triển.",
+      "C": "Chính trị quyết định sự phát triển của kinh tế và văn hóa."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-24",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10748
+    },
+    {
+     "q": "Văn hoá đời sống theo tư tưởng Hồ Chí Minh bao gồm những nội dung nào?",
+     "options": {
+      "A": "Đạo đức mới",
+      "B": "Lối sống mới",
+      "C": "Nếp sống mới",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
+     "id": "tthcm-TH2-25",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-38",
+     "question_id": 10749
+    },
+    {
+     "q": "Lúc sinh thời, Chủ tịch Hồ Chí Minh rất quan tâm đến “Đoàn kết thống nhất trong Đảng”. Vì vậy, Hồ Chí Minh luôn luôn nhắc nhở: “Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân ta. Các đồng chí từ Trung ương đến các chi bộ, cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình”. Nội dung trên được Hồ Chí Minh ghi trong văn kiện nào?",
+     "options": {
+      "A": "Sách lược vắn tắt",
+      "B": "Di chúc",
+      "C": "Chánh cương vắn tắt",
+      "D": "Điều lệ vắn tắt"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-26",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10700
+    },
+    {
+     "q": "Hồ Chí Minh gọi tập trung dân chủ là nguyên tắc gì?",
+     "options": {
+      "A": "Lãnh đạo của Đảng",
+      "B": "Tổ chức của Đảng",
+      "C": "Sinh hoạt của Đảng",
+      "D": "Cả a và b"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-27",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10701
+    },
+    {
+     "q": "Thế nào là Đảng cầm quyền?",
+     "options": {
+      "A": "Đảng trực tiếp lãnh đạo chính quyền, lãnh đạo nhà nước, xây dựng Nhà nước của dân, do dân, vì dân, hoàn thành sự nghiệp độc lập dân tộc và chủ nghĩa xã hội.",
+      "B": "Đảng cầm quyền nhưng dân là chủ.",
+      "C": "Dựa trên cơ sở liên minh công - nông - trí.",
+      "D": "Cả a và b."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-28",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10702
+    },
+    {
+     "q": "Mặt trận Việt Minh đầu tiên được Hồ Chí Minh xây dựng thí điểm ở đâu?",
+     "options": {
+      "A": "Thái Nguyên",
+      "B": "Cao Bằng",
+      "C": "Tuyên Quang",
+      "D": "Lạng Sơn"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-29",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10703
+    },
+    {
+     "q": "Ban Thường vụ được Nguyễn Ái Quốc đề nghị trong Hội nghị Ban chấp hành Trung ương tháng 8 năm 1941 gồm những ai?",
+     "options": {
+      "A": "Nguyễn Văn Cừ, Phan Đăng Lưu, Hoàng Quốc Việt.",
+      "B": "Lê Hồng Phong, Hồ Tùng Mậu, Trường Chinh.",
+      "C": "Lê Hồng Sơn, Nguyễn Lương Bằng, Hoàng Văn Thụ.",
+      "D": "Trường Chinh, Hoàng Văn Thụ, Hoàng Quốc Việt."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-30",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10704
+    },
+    {
+     "q": "“Đoàn kết là sức mạnh của cách mạng” được Hồ Chí Minh phổ thành thơ, bài thơ đó tên gì và viết vào năm nào?",
+     "options": {
+      "A": "Lịch sử nước ta, năm 1942",
+      "B": "Ca sợi chỉ, năm 1942",
+      "C": "Hòn đá, năm 1942",
+      "D": "a, b và c sai"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-31",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10705
+    },
+    {
+     "q": "“Nam Bắc đoàn kết chặt chẽ”. “Quân, dân đoàn kết chặt chẽ”. “Cán bộ và chiến sĩ đoàn kết chặt chẽ”. Các câu nói trên ra đời trong hoàn cảnh và thời gian nào?",
+     "options": {
+      "A": "Đại hội liên hoan thanh niên, năm 1955.",
+      "B": "Hội nghị cán bộ cải cách miền biển, năm 1956.",
+      "C": "Hội nghị cán bộ trung, cao cấp quân đội, năm 1956.",
+      "D": "Cả a và b."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-32",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10706
+    },
+    {
+     "q": "“Tôi khuyên đồng bào đoàn kết chặt chẽ và rộng rãi. Năm ngón tay có ngón ngắn ngón dài. Nhưng ngắn hay dài đều hợp nhau lại nơi bàn tay. Trong mấy triệu người cũng có người thế này, thế khác, nhưng thế này hay thế khác đều dòng dõi tổ tiên ta”. Câu nói trên của Hồ Chí Minh được viết trong bức thư nào?",
+     "options": {
+      "A": "Thư gửi đồng bào Bắc bô",
+      "B": "Thư gửi Bắc kỳ, Trung kỳ, Nam kỳ",
+      "C": "Thư gửi đồng bào Nam bộ",
+      "D": "Cả a và c"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-33",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10707
+    },
+    {
+     "q": "“Hỡi ai con cháu Rồng tiên! Mau mau đoàn kết vững bền cùng nhau, Bất kỳ nam, nữ, nghèo, giàu, Bất kỳ già, trẻ cùng nhau kết đoàn. ……………………………… Mai sau sự nghiệp hoàn thành, Rõ tên Nam Việt, rạng danh Lạc Hồng…” Đoạn thơ trên được Hồ Chí Minh viết trong bài thơ nào? Năm nào?",
+     "options": {
+      "A": "Lịch sử nước ta, năm 1942",
+      "B": "Quốc tế ca, năm 1945",
+      "C": "Ca sợi chỉ, năm 1942",
+      "D": "Thư Kính cáo đồng bào"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-34",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10708
+    },
+    {
+     "q": "“Trong lúc này quyền lợi dân tộc giải phóng cao hơn hết thảy”. Câu nói trên được ra đời trong hoàn cảnh nào? Năm nào?",
+     "options": {
+      "A": "Hội nghị Trung ương 8, năm 1941",
+      "B": "Hội nghị Trung ương 6, năm 1939",
+      "C": "Hội nghị Trung ương 7, năm 1940",
+      "D": "Cả a, b, c đều sai"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-35",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10709
+    },
+    {
+     "q": "Theo đề nghị của Nguyễn Ái Quốc, Mặt trận Dân tộc thống nhất Việt Nam được lấy tên là “Việt Nam độc lập đồng minh”, gọi tắt là gì?",
+     "options": {
+      "A": "Đồng minh",
+      "B": "Liên - Việt",
+      "C": "Việt Minh",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-36",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10710
+    },
+    {
+     "q": "Tháng 9/1955, một tổ chức của Mặt trận dân tộc thống nhất ra đời có tên gọi là gì?",
+     "options": {
+      "A": "Việt Nam độc lập đồng minh",
+      "B": "Mặt trận Tân Việt",
+      "C": "Mặt trận độc lập đồng minh",
+      "D": "Mặt trận Tổ quốc Việt Nam"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-37",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10711
+    },
+    {
+     "q": "“Đoàn kết, đoàn kết, đại đoàn kết Thành công, thành công, đại thành công”. Hai câu trên được Chủ tịch Hồ Chí Minh nói tại Đại hội nào?",
+     "options": {
+      "A": "Đại hội đại biểu Mật trận Tổ quốc Việt Nam lần thứ II",
+      "B": "Đại hội đại biểu Mật trận Liên - Việt",
+      "C": "Đại hội đại biểu Mật trận Việt Minh",
+      "D": "Đại hội đại biểu Mật trận dân chủ"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-38",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10712
+    },
+    {
+     "q": "Theo Hồ Chí Minh động lực nào đóng vai trò chủ yếu trong sự phát triển đất nước?",
+     "options": {
+      "A": "Đấu tranh giai cấp, cải tạo xã hội cũ",
+      "B": "Đại đoàn kết toàn dân mà nòng cốt là liên minh công - nông - trí thức",
+      "C": "Thực hiện công bằng xã hội",
+      "D": "Xóa đói giảm nghèo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-39",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10713
+    },
+    {
+     "q": "Lực lượng chủ yếu của khối đại đoàn kết dân tộc trong tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Công nhân",
+      "B": "Công nhân, nông dân",
+      "C": "Học trò, nhà buôn",
+      "D": "Công nhân, nông dân và lao động trí óc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-40",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10714
+    },
+    {
+     "q": "“… toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới”. Đoạn văn trên được trích trong văn kiện nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Đường Kách mệnh",
+      "B": "Lời kêu gọi ngày 17/7/1966",
+      "C": "Báo cáo Chính trị tại Đại hội III của Đảng năm 1960",
+      "D": "Di chúc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-41",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10715
+    },
+    {
+     "q": "Chọn câu trả lời đúng nhất với tư tưởng đại đoàn kết của Hồ Chí Minh.",
+     "options": {
+      "A": "Đại đoàn kết dân tộc là vấn đề chiến lược, sách lược",
+      "B": "Đại đoàn kết dân tộc là vấn đề chiến lược",
+      "C": "Đại đoàn kết dân tộc là phương pháp chính trị",
+      "D": "Đại đoàn kết dân tộc là vấn đề sách lược"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-42",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10716
+    },
+    {
+     "q": "Trong cuộc kháng chiến chống Pháp và chống Mỹ, Hồ Chí Minh chủ trương xây dựng những mặt trận nào?",
+     "options": {
+      "A": "Mặt trận đại đoàn kết dân tộc; Mặt trận đoàn kết Việt - Miên - Lào",
+      "B": "Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam",
+      "C": "Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược",
+      "D": "Cả 3 đáp án a, b, c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-43",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10717
+    },
+    {
+     "q": "Tìm yếu tố không nằm trong Mặt trận dân tộc thống nhất.",
+     "options": {
+      "A": "Đảng Cộng sản",
+      "B": "Nhà nước xã hội chủ nghĩa",
+      "C": "Các tổ chức chính trị xã hội",
+      "D": "Cả a, b và c"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-44",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10718
+    },
+    {
+     "q": "“Thống nhất nước nhà là con đường sống của dân tộc ta. Đại đoàn kết là một lực lượng thống nhất”. Câu nói trên được trích trong bài viết nào của Hồ Chí Minh? Năm nào?",
+     "options": {
+      "A": "Thư gửi đồng bào cả nước, năm 1956",
+      "B": "Thư gửi đồng bào miền Nam, năm 1956",
+      "C": "Thư gửi đồng bào Tây Nguyên, năm 1956",
+      "D": "Thư gửi đồng bào các dân tộc thiểu số, năm 1956"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-45",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10719
+    },
+    {
+     "q": "Bạn hãy cho biết Hồ Chí Minh có bao nhiêu tên gọi, bút danh, bí danh?",
+     "options": {
+      "A": "150 tên gọi, bút danh, bí danh.",
+      "B": "151 tên gọi, bút danh, bí danh.",
+      "C": "152 tên gọi, bút danh, bí danh.",
+      "D": "153 tên gọi, bút danh, bí danh."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-46",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10720
+    },
+    {
+     "q": "Bạn hãy cho biết niềm tin tất thắng vào sự nghiệp chống Mỹ, cứu nước của nhân dân ta được thể hiện qua đoạn văn nào trong Di chúc của Chủ tịch Hồ Chí Minh?",
+     "options": {
+      "A": "Cuộc chống Mỹ, cứu nước của nhân dân ta",
+      "B": "Dù phải kinh qua gian khổ, hy sinh nhiều hơn nữa",
+      "C": "Song nhất định thắng lợi hoàn toàn",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-47",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10721
+    },
+    {
+     "q": "Trong thư Kính cáo đồng bào, Nguyễn Ái Quốc kêu gọi: “Việc lớn chưa thành không phải vì đế quốc mạnh, nhưng một là vì cơ hội chưa chín, hai là vì dân ta chưa hiệp lực đồng tâm. Toàn dân đoàn kết. Hỡi đồng bào!... Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc và bọn Việt gian đặng cứu giống nòi ra khỏi nước sôi lửa bỏng. Toàn thể đồng bào tiến lên! Đoàn kết thống nhất đánh đuổi Pháp, Nhật”. Bài viết trên được ra đời vào năm nào?",
+     "options": {
+      "A": "Năm 1941",
+      "B": "Năm 1942",
+      "C": "Năm 1944",
+      "D": "Năm 1945"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-48",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10722
+    },
+    {
+     "q": "“Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc. Ai có súng dùng súng, ai có gươm dùng gươm, không có gươm thì dùng cuốc, thuổng, gậy, gộc. Ai cũng phải ra sức chống thực dân Pháp”. Lời kêu gọi trên của Chủ tịch Hồ Chí Minh được ra đời vào năm nào?",
+     "options": {
+      "A": "Năm 1944",
+      "B": "Năm 1945",
+      "C": "Năm 1946",
+      "D": "Năm 1947"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-49",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10723
+    },
+    {
+     "q": "Theo Hồ Chí Minh để lãnh đạo Mặt trận dân tộc thống nhất, Đảng phải làm gì?",
+     "options": {
+      "A": "Có năng lực lãnh đạo",
+      "B": "Có chính sách đúng",
+      "C": "a và b đúng",
+      "D": "a và b sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #37",
+     "id": "tthcm-TH2-50",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-37",
+     "question_id": 10724
+    },
+    {
+     "q": "Theo Hồ Chí Minh, thực hiện chế độ làm khoán dưới chủ nghĩa xã hội ở Việt Nam nhằm mục đích gì?",
+     "options": {
+      "A": "Ích chung và lại lợi riêng.",
+      "B": "Có lợi cho nhà nước.",
+      "C": "Khắc phục khó khăn về kinh tế của đất nước.",
+      "D": "Phát huy tính sáng tạo của nhân dân."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-51",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10675
+    },
+    {
+     "q": "Mâu thuẫn của nước ta trong thời kỳ quá độ lên chủ nghĩa xã hội được Hồ Chí Minh đặt biệt lưu ý là gì?",
+     "options": {
+      "A": "Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta",
+      "B": "Mâu thuẫn giữa nhu cầu phát triển cao khoa học - kỹ thuật với trình độ yếu kém của nước ta",
+      "C": "Thực trạng kinh tế xã hội kém phát triển",
+      "D": "Cả a và b"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-52",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10676
+    },
+    {
+     "q": "Chủ trương “làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản” được nêu trong văn kiện nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Đường Kách mệnh.",
+      "B": "Chính cương vắn tắt.",
+      "C": "Sách lược vắn tắt.",
+      "D": "Cương lĩnh chính trị."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-53",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10677
+    },
+    {
+     "q": "“Chỉ có chủ nghĩa xã hội và chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Thường thức chính trị.",
+      "B": "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân.",
+      "C": "Con đường dẫn tôi đến Lênin.",
+      "D": "Sửa đổi lối làm việc."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-54",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10678
+    },
+    {
+     "q": "Theo Hồ Chí Minh để hoàn thành được những mục tiêu của chủ nghĩa xã hội cần phải làm gì?",
+     "options": {
+      "A": "Phát huy động lực, triệt tiêu trở lực.",
+      "B": "Phát huy sức mạnh đoàn kết của cả cộng đồng - dân tộc.",
+      "C": "Phát huy quyền làm chủ và ý thức làm chủ của người lao động.",
+      "D": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-55",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10679
+    },
+    {
+     "q": "Đảng Cộng sản Việt Nam lấy Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động. Quan điểm trên được đề ra tại Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
+     "options": {
+      "A": "Đại hội đại biểu toàn quốc lần thứ VI (12/1986)",
+      "B": "Đại hội đại biểu toàn quốc lần thứ VII (6/1991)",
+      "C": "Đại hội đại biểu toàn quốc lần thứ VIII (6/1996)",
+      "D": "Đại hội đại biểu toàn quốc lần thứ IX (4/2001)"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-56",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10680
+    },
+    {
+     "q": "Đảng Cộng sản Việt Nam đã vận dụng tư tưởng Hồ Chí Minh về xây dựng khối đại đoàn kết dân tộc trong công cuộc đổi mới hiện nay như thế nào?",
+     "options": {
+      "A": "Đại đoàn kết phải được củng cố và phát triển nhằm rửa được cái nhục đói nghèo, lạc hậu, cái nhục tụt hậu xa hơn về kinh tế, khoa học - công nghệ, so với các nước trong khu vực và trên thế giới.",
+      "B": "Chăm lo xây dựng khối đoàn kết, giải quyết tốt mối quan hệ giữa các dân tộc anh em và trong cộng đồng dân tộc Việt Nam.",
+      "C": "Khơi dậy sức mạnh đại đoàn kết dân tộc, tạo nên sức mạnh tổng hợp để chiến thắng nghèo nàn, lạc hậu.",
+      "D": "Cả a và b."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-57",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10681
+    },
+    {
+     "q": "Chủ tịch Hồ Chí Minh chỉ rõ: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước đã dẫn tới việc thành lập Đảng Cộng sản Đông Dương năm 1930 được thể hiện trong tác phẩm nào của Người?",
+     "options": {
+      "A": "Đường Kách mệnh.",
+      "B": "Thường thức chính trị.",
+      "C": "Nâng cao đạo đức cách mạng.",
+      "D": "Sửa đổi lối làm việc."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-58",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10682
+    },
+    {
+     "q": "Hồ Chí Minh được bầu làm Chủ tịch Đảng vào thời gian nào?",
+     "options": {
+      "A": "Tháng 8/1945.",
+      "B": "Tháng 2/1951.",
+      "C": "Tháng 9/1960.",
+      "D": "Tháng 7/1954."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-59",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10683
+    },
+    {
+     "q": "Phong trào công nhân kết hợp với phong trào yêu nước vì hai phong trào có mục tiêu chung. Mục tiêu đó là gì?",
+     "options": {
+      "A": "Độc lập dân tộc và chủ nghĩa xã hội.",
+      "B": "Giải phóng nhân dân lao động khỏi áp bức, bóc lột.",
+      "C": "Giải phóng dân tộc làm cho Việt Nam hoàn toàn độc lập, xây dựng đất nước hùng cường.",
+      "D": "Cả b và c."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-60",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10684
+    },
+    {
+     "q": "Đảng Cộng sản Việt Nam có vai trò gì?",
+     "options": {
+      "A": "Tổ chức và tập hợp quần chúng nhân dân làm cách mạng.",
+      "B": "Lãnh đạo giai cấp công nhân làm cách mạng, xóa bỏ chế độ tư bản chủ nghĩa.",
+      "C": "Nâng cao bản chất giai cấp công nhân.",
+      "D": "Lãnh đạo toàn dân tộc làm cách mạng bằng đường lối, chủ trương và chính sách nhất quán."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-61",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10685
+    },
+    {
+     "q": "“Đảng ta xứng đáng là đội tiên phong, là bộ tham mưu của giai cấp vô sản, của nhân dân lao động và của cả dân tộc”. Điều đó được Hồ Chí Minh khẳng định vào năm nào?",
+     "options": {
+      "A": "Năm 1930.",
+      "B": "Năm 1951.",
+      "C": "Năm 1960.",
+      "D": "Năm 1965."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-62",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10686
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, nhân tố nào đảm bảo thắng lợi của cách mạng Việt Nam?",
+     "options": {
+      "A": "Giữ vững và tăng cường vai trò lãnh đạo của Đảng.",
+      "B": "Nâng cao vai trò quản lý của Nhà nước.",
+      "C": "Phát huy tính tích cực chủ động của các tổ chức chính trị - xã hội.",
+      "D": "Đội ngũ cán bộ đủ đức, đủ tài, đáp ứng yêu cầu của sự nghiệp cách mạng xã hội chủ nghĩa."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-63",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10687
+    },
+    {
+     "q": "Khi nói đến phong trào yêu nước, Hồ Chí Minh đã đề cập đến lực lượng chủ yếu nào?",
+     "options": {
+      "A": "Công nhân",
+      "B": "Nông dân",
+      "C": "Các tầng lớp trí thức khác",
+      "D": "Cả a và b"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-64",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10688
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, giai cấp công nhân và giai cấp nông dân hợp thành đội quân nào của cách mạng?",
+     "options": {
+      "A": "Đội quân tiên phong của cách mạng",
+      "B": "Đội quân chủ lực của cách mạng",
+      "C": "Đội quân lãnh đạo cách mạng",
+      "D": "a, b và c sai"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-65",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10689
+    },
+    {
+     "q": "Vì sao Đảng Cộng sản Việt Nam là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đến thắng lợi?",
+     "options": {
+      "A": "Cách mạng là sự nghiệp của quần chúng, quần chúng là khối đoàn kết được dẫn dắt bởi một chính đảng vô sản.",
+      "B": "Đảng có trách nhiệm vận động, tổ chức quần chúng, liên hệ với phong trào cách mạng các nước.",
+      "C": "Đảng Cộng sản là người dẫn đường, có trách nhiệm hoạch định đường lối đúng đắn, tổ chức đấu tranh giải phóng dân tộc và xây dựng xã hội mới.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-66",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10690
+    },
+    {
+     "q": "Vì sao Đảng Cộng sản Việt Nam là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân?",
+     "options": {
+      "A": "Đảng ra đời nhằm mục đích phục vụ nhân dân.",
+      "B": "Lãnh đạo nhân dân, lấy sức dân, tài dân để làm những việc có lợi cho dân.",
+      "C": "Dựa vào dân, gắn bó máu thịt với dân là điều kiện tồn tại và phát triển của Đảng.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-67",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10691
+    },
+    {
+     "q": "Đảng ta trở thành Đảng cầm quyền từ năm nào?",
+     "options": {
+      "A": "Năm 1930",
+      "B": "Năm 1935",
+      "C": "Năm 1945",
+      "D": "Năm 1946"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-68",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10692
+    },
+    {
+     "q": "Năm 1930, Nguyễn Ái Quốc đã viết một tác phẩm được coi là: “Một vũ khí lợi hại của cộng sản”. Bạn hãy cho biết đó là tác phẩm nào?",
+     "options": {
+      "A": "Nhật ký chìm tàu; Bản án chế độ thực dân Pháp",
+      "B": "Con rồng tre",
+      "C": "Con đường dẫn tôi đến chủ nghĩa Lênin; Dân vậ",
+      "D": "Con đường giải phóng; Kách mệnh."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-69",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10693
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, công tác gốc của Đảng Cộng sản Việt Nam là gì?",
+     "options": {
+      "A": "Hoạch định đường lối đúng đắn.",
+      "B": "Xây dựng đội ngũ cán bộ vừa “hồng” vừa “chuyên”.",
+      "C": "Công tác cán bộ.",
+      "D": "Cả a và b"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-70",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10694
+    },
+    {
+     "q": "Nội dung công tác xây dựng Đảng theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Về tư tưởng, lý luận; chính trị; tổ chức, bộ máy, công tác cán bộ; đạo đức.",
+      "B": "Về công tác tổ chức cán bộ.",
+      "C": "Về lý luận và thực tiễn.",
+      "D": "Cả a và b."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-71",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10695
+    },
+    {
+     "q": "Có mấy nguyên tắc tổ chức, sinh hoạt Đảng theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "3 nguyên tắc.",
+      "B": "4 nguyên tắc.",
+      "C": "5 nguyên tắc.",
+      "D": "6 nguyên tắc."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-72",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10696
+    },
+    {
+     "q": "Chủ tịch Hồ Chí Minh đặt vấn đề: “Cách mệnh trước hết phải có cái gì? Trước hết phải có Đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi. Đảng có vững cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy”, trong tác phẩm nào?",
+     "options": {
+      "A": "Chánh cương vắn tắt.",
+      "B": "Cương lĩnh chính trị đầu tiên năm 1930 của Đảng Cộng sản Việt Nam.",
+      "C": "Thường thức chính trị.",
+      "D": "Đường Kách mệnh."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-73",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10697
+    },
+    {
+     "q": "Hồ Chí Minh đã nhắc nhở Đảng ta trong công tác tự phê bình và phê bình phải có tình đồng chí thương yêu lẫn nhau. Điều đó được ghi trong văn kiện nào?",
+     "options": {
+      "A": "Di chúc.",
+      "B": "Cương lĩnh chính trị của Đảng.",
+      "C": "Đạo đức cách mạng.",
+      "D": "Sách lược vắn tắt."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-74",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10698
+    },
+    {
+     "q": "Vì sao Chủ tịch Hồ Chí Minh xem tự phê bình và phê bình là vũ khí sắc bén nhất của Đảng ta?",
+     "options": {
+      "A": "Là công cụ để Đảng ta khắc phục sửa chữa khuyết điểm",
+      "B": "Giúp cho Đảng ta mạnh và ngày càng mạnh thêm",
+      "C": "Nhờ nó mà chúng ta sửa chữa khuyết điểm, phát triển ưu điểm, tiến bộ không ngừng",
+      "D": "Cả b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #36",
+     "id": "tthcm-TH2-75",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-36",
+     "question_id": 10699
+    },
+    {
+     "q": "Hồ Chí Minh khẳng định: “Yêu Tổ quốc, yêu nhân dân phải gắn liền với yêu …, vì có tiến lên chủ nghĩa xã hội thì nhân dân mình mỗi ngày một no ấm thêm, Tổ quốc mỗi ngày một giàu mạnh thêm”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Chủ nghĩa xã hội.",
+      "B": "Dân tộc.",
+      "C": "Cộng sản chủ nghĩa.",
+      "D": "Công nghiệp hóa, hiện đại hóa."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-76",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10650
+    },
+    {
+     "q": "Hồ Chí Minh nhận thấy sự phân hóa giai cấp ở các nước thuộc địa phương Đông như thế nào so với các nước tư bản phương Tây?",
+     "options": {
+      "A": "Khác nhau.",
+      "B": "Giống nhau.",
+      "C": "Vừa giống, vừa khác."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-77",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10651
+    },
+    {
+     "q": "Mâu thuẫn chủ yếu trong xã hội thuộc địa phương Đông là mâu thuẫn nào?",
+     "options": {
+      "A": "Giữa giai cấp tư sản và giai cấp vô sản.",
+      "B": "Giữa dân tộc bị áp bức với chủ nghĩa thực dân.",
+      "C": "Giữa các nước thuộc địa với nhau.",
+      "D": "Giữa xã hội chủ nghĩa và tư bản chủ nghĩa."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-78",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10652
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, đối tượng cần phải đánh đổ của cách mạng ở thuộc địa là gì?",
+     "options": {
+      "A": "Chủ nghĩa thực dân.",
+      "B": "Tay sai.",
+      "C": "Địa chủ.",
+      "D": "Chủ nghĩa thực dân và tay sai phản động."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-79",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10653
+    },
+    {
+     "q": "Hồ Chí Minh đến với học thuyết cách mạng của chủ nghĩa Mác - Lênin và Người khẳng định: “Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường …”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Cách mạng thuộc địa.",
+      "B": "Cách mạng tư sản.",
+      "C": "Cách mạng giải phóng dân tộc.",
+      "D": "Cách mạng vô sản."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-80",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10654
+    },
+    {
+     "q": "Vì sao Hồ Chí Minh hoàn toàn tin theo Lênin và Quốc tế III?",
+     "options": {
+      "A": "Vì thắng lợi của Cách mạng Tháng Mười Nga.",
+      "B": "Vì đây là phương hướng mới.",
+      "C": "Vì họ bênh vực cho các dân tộc bị áp bức.",
+      "D": "Vì họ chiếm số đông trên thế giới."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-81",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10655
+    },
+    {
+     "q": "Về lực lượng cách mạng giải phóng dân tộc, Hồ Chí Minh khẳng định: “Cách mệnh là việc chung cả dân chúng chứ không phải việc …”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Giai cấp tư sản",
+      "B": "Địa chủ",
+      "C": "Trí thức",
+      "D": "Một hai người"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-82",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10656
+    },
+    {
+     "q": "Trong lực lượng toàn dân tộc, Hồ Chí Minh hết sức nhấn mạnh vai trò động lực cách mạng của công nhân và nông dân. Người khẳng định: “công nông là …”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Then chốt",
+      "B": "Gốc cách mệnh",
+      "C": "Nòng cốt",
+      "D": "Yếu tố quyết định"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-83",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10657
+    },
+    {
+     "q": "Nguyễn Ái Quốc khẳng định: “Tất cả các đồng chí đều biết rằng hiện nay nọc độc và sức sống của con rắn độc… đang tập trung ở các nước thuộc địa”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Đế quốc.",
+      "B": "Xâm lược.",
+      "C": "Thực dân.",
+      "D": "Tư bản chủ nghĩa."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-84",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10658
+    },
+    {
+     "q": "Theo Hồ Chí Minh: “Làm cho các dân tộc thuộc địa, từ trước đến nay vẫn tách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của …”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Cách mạng thế giới.",
+      "B": "Cách mạng vô sản.",
+      "C": "Cách mạng thuộc địa.",
+      "D": "Cách mạng giải phóng dân tộc."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-85",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10659
+    },
+    {
+     "q": "Đánh giá cao sức mạnh của dân tộc, Người nói: “Một dân tộc không … mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Tự lực cánh sinh.",
+      "B": "Tự giải phóng.",
+      "C": "Tự lực tự cường."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-86",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10660
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong sự nghiệp kháng chiến, kiến quốc “lực lượng chính là ở dân”. Người khẳng định: “Không dùng toàn lực của … về đủ mọi mặt để ứng phó, không thể nào thắng lợi được”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Nhân dân.",
+      "B": "Cách mạng.",
+      "C": "Dân tộc.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-87",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10661
+    },
+    {
+     "q": "Theo quan điểm của Hồ Chí Minh: tiến lên … là bước phát triển tất yếu ở Việt Nam sau khi nước nhà đã giành độc lập theo con đường cách mạng vô sản. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Chủ nghĩa xã hội.",
+      "B": "Chủ nghĩa xã hội, chủ nghĩa cộng sản.",
+      "C": "Chủ nghĩa cộng sản.",
+      "D": "Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-88",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10662
+    },
+    {
+     "q": "Hồ Chí Minh khẳng định: “Chỉ có … mới cứu nhân loại, đem lại cho mọi người không phân biệt chủng tộc và nguồn gốc sự tự do, bình đẳng, bác ái, đoàn kết, ấm no”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Cách mạng vô sản.",
+      "B": "Giải phóng giai cấp.",
+      "C": "Chủ nghĩa cộng sản.",
+      "D": "Giải phóng dân tộc."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-89",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10663
+    },
+    {
+     "q": "Hồ Chí Minh tiếp cận chủ nghĩa xã hội từ những phương diện nào?",
+     "options": {
+      "A": "Khát vọng giải phóng dân tộc Việt Nam.",
+      "B": "Đạo đức.",
+      "C": "Văn hóa.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-90",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10664
+    },
+    {
+     "q": "Hồ Chí Minh nói: “Mục đích của chủ nghĩa xã hội là không ngừng nâng cao… của nhân dân”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Lối sống.",
+      "B": "Nếp sống.",
+      "C": "Mức sống.",
+      "D": "Đời sống."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-91",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10665
+    },
+    {
+     "q": "Trong lý luận xây dựng con người xã hội chủ nghĩa, Hồ Chí Minh cho rằng: “Muốn có con người xã hội chủ nghĩa, phải có…”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Lý luận chủ nghĩa Mác - Lênin.",
+      "B": "Lý luận cách mạng xã hội chủ nghĩa.",
+      "C": "Độc lập dân tộc.",
+      "D": "Tư tưởng xã hội chủ nghĩa."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-92",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10666
+    },
+    {
+     "q": "Nội dung xây dựng chủ nghĩa xã hội ở nước ta trong thời kỳ quá độ được Hồ Chí Minh xác định cụ thể trên các lĩnh vực nào?",
+     "options": {
+      "A": "Lĩnh vực chính trị.",
+      "B": "Lĩnh vực kinh kế.",
+      "C": "Lĩnh vực văn hóa - xã hội.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-93",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10667
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Làm theo năng lực, hưởng theo nhu cầu.",
+      "B": "Làm theo năng lực, hưởng theo lao động.",
+      "C": "Phân phối bình quân cho tất cả mọi người.",
+      "D": "Phân phối ưu tiên lao động trí óc."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-94",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10668
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nguồn lực quan trọng nhất để xây dựng chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Khoa học - kỹ thuật",
+      "B": "Kinh tế",
+      "C": "Con người",
+      "D": "Văn hóa"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-95",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10669
+    },
+    {
+     "q": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được thông qua tại Đại hội đại biểu toàn quốc của Đảng Cộng sản Việt Nam lần thứ mấy? Năm nào?",
+     "options": {
+      "A": "Đại hội biểu toàn quốc lần thứ V, năm 1982",
+      "B": "Đại hội biểu toàn quốc lần thứ VI, năm 1986",
+      "C": "Đại hội biểu toàn quốc lần thứ VII, năm 1991",
+      "D": "Đại hội biểu toàn quốc lần thứ VII, năm 1992"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-96",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10670
+    },
+    {
+     "q": "Hồ Chí Minh khẳng định thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là một thời kỳ lịch sử như thế nào?",
+     "options": {
+      "A": "Lâu dài",
+      "B": "Lâu dài, đầy khó khăn",
+      "C": "Gian khổ",
+      "D": "Gay go"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-97",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10671
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+     "options": {
+      "A": "Xây dựng nền tảng vật chất và kỹ thuật cho chủ nghĩa xã hội.",
+      "B": "Cải tạo xã hội cũ, xây dựng xã hội mới, kết hợp cải tạo và xây dựng, trong đó lấy xây dựng làm trọng tâm.",
+      "C": "a và b đúng.",
+      "D": "a và b sai."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-98",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10672
+    },
+    {
+     "q": "Trong xây dựng chủ nghĩa xã hội ở Việt Nam, Hồ Chí Minh đã đề ra hai nguyên tắc có tính chất phương pháp luận nhằm mục đích gì?",
+     "options": {
+      "A": "Xác định bước đi và tìm cách làm phù hợp với Việt Nam.",
+      "B": "Phát huy tính sáng tạo của nhân dân.",
+      "C": "Nâng cao đời sống của nhân nhân.",
+      "D": "Xây dựng nước Việt Nam giàu mạnh, góp phần vào sự nghiệp cách mạng thế giới."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-99",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10673
+    },
+    {
+     "q": "Hồ Chí Minh đặt lên hàng đầu nhiệm vụ của cách mạng xã hội chủ nghĩa ở Việt Nam là gì?",
+     "options": {
+      "A": "Đào tạo con người.",
+      "B": "Nâng cao đời sống nhân dân.",
+      "C": "Phát triển kinh tế.",
+      "D": "Phát triển khoa học - kỹ thuật."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #35",
+     "id": "tthcm-TH2-100",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-35",
+     "question_id": 10674
+    },
+    {
+     "q": "Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Hệ thống các quan điểm, quan niệm, lý luận về cách mạng Việt Nam trong dòng chảy của thời đại mới mà cốt lõi là tư tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+      "B": "Mục tiêu độc lập dân tộc, dân chủ, chủ nghĩa xã hội.",
+      "C": "Cuộc đời hoạt động của Hồ Chí Minh.",
+      "D": "Di sản của Hồ Chí Minh."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-101",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10625
+    },
+    {
+     "q": "Từ năm 1905 đến năm 1910, Nguyễn Tất Thành học tại trường nào?",
+     "options": {
+      "A": "Quốc Tử giám, Hà Nội.",
+      "B": "Trường làng, Nghệ An.",
+      "C": "Trường Quốc học, Huế.",
+      "D": "Trường Dục Thanh, Phan Thiết."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-102",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10626
+    },
+    {
+     "q": "Lăng Chủ tịch Hồ Chí Minh được khởi công xây dựng và khánh thành vào thời gian nào, tại đâu?",
+     "options": {
+      "A": "29/8/1973 và 23/7/1975, Ba Đình - Hà Nội.",
+      "B": "2/9/1973 và 29/8/1975, Ba Đình - Hà Nội.",
+      "C": "29/8/1973 và 19/5/1975, Ba Đình - Hà Nội.",
+      "D": "29/8/1973 và 22/12/1976, Ba Đình - Hà Nội."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-103",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10627
+    },
+    {
+     "q": "Tên gọi Hồ Chí Minh có từ năm nào?",
+     "options": {
+      "A": "Năm 1930.",
+      "B": "Năm 1942.",
+      "C": "Năm 1945.",
+      "D": "Năm 1960."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-104",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10628
+    },
+    {
+     "q": "Cây vú sữa trong Phủ Chủ tịch do chính tay Hồ Chí Minh trồng được đồng bào tỉnh nào tặng?",
+     "options": {
+      "A": "Tỉnh Bến Tre.",
+      "B": "Tỉnh Đồng Tháp.",
+      "C": "Tỉnh Cà Mau.",
+      "D": "Tỉnh Kiên Giang."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-105",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10629
+    },
+    {
+     "q": "Hai câu thơ: “Dân ta phải biết sử ta Cho tường gốc tích nước nhà Việt Nam”. Được Hồ Chí Minh viết vào năm nào?",
+     "options": {
+      "A": "Năm 1941.",
+      "B": "Năm 1942.",
+      "C": "Năm 1969.",
+      "D": "Năm 1968."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-106",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10630
+    },
+    {
+     "q": "“Nước Việt Nam có quyền hưởng tự do và độc lập và sự thật đã trở thành một nước tự do và độc lập…”. Câu trên được trích trong văn kiện nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Lời kêu gọi toàn quốc kháng chiến",
+      "B": "Chính cương vắn tắt",
+      "C": "Tuyên ngôn độc lập",
+      "D": "Đường Kách mệnh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-107",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10631
+    },
+    {
+     "q": "Hồ Chí Minh bắt đầu viết Di chúc lần đầu tiên vào thời gian nào?",
+     "options": {
+      "A": "9 giờ, ngày 10/5/1965.",
+      "B": "16 giờ, ngày 15/5/1965.",
+      "C": "10 giờ, ngày 19/5/1965.",
+      "D": "9 giờ, ngày 19/5/1967."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-108",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10632
+    },
+    {
+     "q": "Trong các thời kỳ hình thành và phát triển tư tưởng Hồ Chí Minh, thời kỳ nào Hồ Chí Minh vượt qua thử thách, kiên trì và giữ vững lập trường cách mạng?",
+     "options": {
+      "A": "Thời kỳ 1890 - 1911.",
+      "B": "Thời kỳ 1911 - 1920.",
+      "C": "Thời kỳ 1921 - 1930.",
+      "D": "Thời kỳ 1930 - 1945."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-109",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10633
+    },
+    {
+     "q": "Nguyễn Ái Quốc đến Liên Xô lần đầu tiên vào thời gian nào, tại đâu?",
+     "options": {
+      "A": "Ngày 19/8/1920, Xanh Petecbua.",
+      "B": "Ngày 20/5/1917, Matxcova.",
+      "C": "Ngày 30/6/1923, Petrograt.",
+      "D": "Ngày 30/12/1923, Matxcova."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-110",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10634
+    },
+    {
+     "q": "Tác phẩm nào của Hồ Chí Minh là sự tập hợp những bài giảng của Hồ Chí Minh cho đội ngũ cán bộ cốt cán đầu tiên của Việt Nam nhằm tuyên truyền chủ nghĩa Mác - Lênin để chuẩn bị cho sự ra đời một chính đảng vô sản kiểu mới ở Việt Nam?",
+     "options": {
+      "A": "Người cùng khổ",
+      "B": "Đường Kách mệnh",
+      "C": "Vấn đề dân bản xứ",
+      "D": "Bản án chế độ thực dân Pháp"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-111",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10635
+    },
+    {
+     "q": "“Toàn Đảng, toàn dân ta đoàn kết phấn đấu xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới”. Câu nói trên trích trong văn kiện nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Chính cương vắn tắt",
+      "B": "Tuyên ngôn độc lập",
+      "C": "Di chúc",
+      "D": "Lời kêu gọi toàn quốc kháng chiến"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-112",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10636
+    },
+    {
+     "q": "Hồ Chí Minh đã chịu ảnh hưởng sâu sắc tư tưởng thương dân, thân dân của ai trong gia đình của Người?",
+     "options": {
+      "A": "Nguyễn Sinh Sắc",
+      "B": "Hoàng Thị Loan",
+      "C": "Nguyễn Thị Thanh",
+      "D": "Nguyễn Sinh Khiêm"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-113",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10637
+    },
+    {
+     "q": "Trong thời đại ngày nay, nghiên cứu tư tưởng Hồ Chí Minh giúp chúng ta nhận thức về những vấn đề cơ bản gì?",
+     "options": {
+      "A": "Nhận thức về kẻ thù nội xâm và ngoại xâm.",
+      "B": "Nhận thức đúng những vấn đề lớn có liên quan đến việc bảo vệ nền độc lập dân tộc, phát triển xã hội và bảo đảm quyền con người.",
+      "C": "Nhận thức về xã hội cộng sản của tương lai.",
+      "D": "a, b và c."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-114",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10638
+    },
+    {
+     "q": "Quốc tế Cộng sản được thành lập vào thời gian nào?",
+     "options": {
+      "A": "Tháng 2/1919.",
+      "B": "Tháng 3/1919.",
+      "C": "Tháng 4/1919.",
+      "D": "Tháng 5/1919."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-115",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10639
+    },
+    {
+     "q": "Yếu tố nào được xem là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Chủ nghĩa yêu nước",
+      "B": "Chủ nghĩa Mác - Lênin",
+      "C": "Chủ nghĩa Tam dân",
+      "D": "Chủ nghĩa Mao Trạch Đông"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-116",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10640
+    },
+    {
+     "q": "Hồ Chí Minh tiếp thu chủ nghĩa Mác - Lênin như thế nào?",
+     "options": {
+      "A": "Theo phương pháp mácxit.",
+      "B": "Nắm lấy cái tinh thần, cái bản chất của chủ nghĩa Mác - Lênin.",
+      "C": "Vận dụng lập trường, quan điểm, phương pháp biện chứng của chủ nghĩa Mác - Lênin để giải quyết những vấn đề thực tiễn của cách mạng Việt Nam.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-117",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10641
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh có giá trị như thế nào đối với sự phát triển của thế giới?",
+     "options": {
+      "A": "Phản ánh khát vọng thời đại.",
+      "B": "Tìm ra các giải pháp đấu tranh giải phóng loài người.",
+      "C": "Cổ vũ các dân tộc đấu tranh vì những mục tiêu cao cả.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-118",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10642
+    },
+    {
+     "q": "Tư tưởng cốt lõi, xuyên suốt quá trình hoạt động cách mạng của Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Độc lập dân tộc, dân chủ, chủ nghĩa xã hội.",
+      "B": "Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người.",
+      "C": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+      "D": "Nâng cao đời sống của nhân dân."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-119",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10643
+    },
+    {
+     "q": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh thực chất là gì?",
+     "options": {
+      "A": "Vấn đề dân tộc thuộc địa.",
+      "B": "Kết hợp vấn đề dân tộc với giai cấp.",
+      "C": "Vấn đề giải phóng nhân dân toàn thế giới.",
+      "D": "Mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-120",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10644
+    },
+    {
+     "q": "Hồ Chí Minh viết: “Để che đậy sự xấu xa của chế độ bóc lột giết người, … luôn luôn điểm trang cho cái huy chương mục nát của nó bằng những câu châm ngôn lý tưởng: bác ái, bình đẳng, .v.v.”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Chủ nghĩa dân tộc.",
+      "B": "Chủ nghĩa tư bản.",
+      "C": "Chủ nghĩa đế quốc.",
+      "D": "Chủ nghĩa tư bản thực dân."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-121",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10645
+    },
+    {
+     "q": "Lần đầu tiên Hồ Chí Minh tiếp xúc khẩu hiệu: “Tự do - Bình đẳng - Bác ái” của Pháp ở đâu?",
+     "options": {
+      "A": "Trường Quốc học - Huế.",
+      "B": "Trường tiểu học Pháp - Việt.",
+      "C": "Quốc Tử Giám - Hà Nội.",
+      "D": "Trường Dục Thanh - Phan Thiết."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-122",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10646
+    },
+    {
+     "q": "C. Mác bàn nhiều về cuộc đấu tranh chống chủ nghĩa tư bản, Lênin bàn nhiều về cuộc đấu tranh chống chủ nghĩa đế quốc, Hồ Chí Minh tập trung bàn nhiều về cuộc đấu tranh chống .… Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Chống chủ nghĩa tư bản",
+      "B": "Chống chủ nghĩa dân tộc",
+      "C": "Chống chủ nghĩa thực dân",
+      "D": "Chống chủ nghĩa đế quốc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-123",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10647
+    },
+    {
+     "q": "Kiến nghị về Cương lĩnh hành động của Quốc tế Cộng sản, Hồ Chí Minh viết: “Phát động chủ nghĩa dân tộc nhân danh Quốc tế Cộng sản… Khi chủ nghĩa dân tộc của họ giành thắng lợi… nhất định chủ nghĩa dân tộc ấy sẽ biến thành …(A)…”. Điền vào chỗ trống (A) những từ còn thiếu.",
+     "options": {
+      "A": "Chủ nghĩa quốc tế.",
+      "B": "Chủ nghĩa thực dân.",
+      "C": "Chủ nghĩa xã hội.",
+      "D": "Chủ nghĩa dân tộc."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-124",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10648
+    },
+    {
+     "q": "Con đường cứu nước của Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội. Năm 1960, Hồ Chí Minh nói: “Chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng các dân tộc bị áp bức và … trên thế giới khỏi ách nô lệ”. Điền vào chỗ trống những từ còn thiếu.",
+     "options": {
+      "A": "Nhân dân.",
+      "B": "Giai cấp.",
+      "C": "Những người lao động.",
+      "D": "Dân tộc."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #34",
+     "id": "tthcm-TH2-125",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-34",
+     "question_id": 10649
+    }
+   ]
+  },
+  {
+   "title": "TTHCM - Đề Tổng hợp 3 (Đề 39-43) (125 câu)",
+   "questions": [
+    {
+     "q": "Hãy tìm đáp án nhấn mạnh tư tưởng pháp trị nhân văn Hồ Chí Minh?",
+     "options": {
+      "A": "Pháp luật phải thẳng tay trừng trị những kẻ bất liêm, bất kỳ kẻ ấy ở địa vị nào, làm nghề nghiệp gì",
+      "B": "Nhục hình là lối dã man, là cách của đế quốc tư bản phong kiến, nó dùng để trị quần chúng, trị cách mạng. Chúng ta có chính sách đúng, có lý lẽ đúng, có lực lượng mạnh, sao còn dùng cách dã man",
+      "C": "Chính phủ tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu",
+      "D": "Chúng ta phải có một Hiến pháp dân chủ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-1",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10850
+    },
+    {
+     "q": "Tìm đáp án xác định tầm quan trọng của văn hóa kiến thức đối với mạnh yếu của dân tộc?",
+     "options": {
+      "A": "Đề nghị mở một chiến dịch để chống nạn mù chữ.",
+      "B": "Một dân tộc dốt là một dân tộc yếu.",
+      "C": "Mở một chiến dịch giáo dục lại tinh thần nhân dân bằng cách thực hiện : cần, kiệm, liêm, chính.",
+      "D": "Chúng ta phải làm cho dân tộc chúng ta trở nên một dân tộc dũng cảm, yêu nước, yêu lao động, một dân tộc xứng đáng với nước Việt Nam độc lập."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-2",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10851
+    },
+    {
+     "q": "Tìm đáp án thể hiện tư tưởng giáo dục nhân văn của Hồ Chí Minh?",
+     "options": {
+      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành.",
+      "B": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh, nước biếc câu cá, trồng hoa, sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi.",
+      "C": "Đối với cha mẹ, vợ con (của thương binh và liệt sĩ) mà thiếu sức lao động và túng thiếu, thì chính quyền địa phương (nếu ở nông thôn thì chính quyền xã cùng hợp tác xã nông nghiệp) phải giúp đỡ họ có công ăn việc làm thích hợp, quyết không để họ bị đói",
+      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân, ta cũng phải giúp họ tiến bộ bằng cách làm cho cái phần thiện nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-3",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10852
+    },
+    {
+     "q": "Tìm đáp án không đúng về chữ Chính trong tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tự mình phải Chính trước, mới giúp được người khác Chính.",
+      "B": "Chính là gốc rễ của Cần, Kiệm, Liêm.",
+      "C": "Làm việc Chính, là người Thiện.",
+      "D": "Chính nghĩa là không tà, nghĩa là thẳng thắn, đúng đắn."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-4",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10853
+    },
+    {
+     "q": "Tìm đáp án thể hiện biện pháp thực hiện chữ Cần theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Cần là siêng năng, chăm chỉ, cố gắng, dẻo dai.",
+      "B": "Cần là làm việc phải đặt ra mục tiêu, lập kế hoạch và phân công công việc rõ ràng, Cần phải đi với Chuyên.",
+      "C": "Cần là mọi người đều phải Cần, cả nước đều phải Cần.",
+      "D": "Cả nước siêng năng thì nước mạnh giàu."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-5",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10854
+    },
+    {
+     "q": "Tìm đáp án xác định quan hệ đúng đắn với mọi người?",
+     "options": {
+      "A": "Phải thực hành chữ Bác - ái.",
+      "B": "Chớ nịnh hót người trên. Chớ xem thường người dưới.",
+      "C": "Phải để việc nước lên trên việc tư, việc nhà.",
+      "D": "Thái độ phải chân thành, khiêm tốn, phải thật thà đoàn kết."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-6",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10855
+    },
+    {
+     "q": "Tìm đáp án thể hiện biện pháp thực hiện chữ Liêm trong tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Liêm là phải trong sạch, không tham lam.",
+      "B": "Liêm là mọi người đều phải Liêm.",
+      "C": "Quan tham vì dân dại.",
+      "D": "Liêm là phải tuyên truyền và kiểm soát, giáo dục và pháp luật, từ trên xuống dưới, từ dưới lên trên."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-7",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10856
+    },
+    {
+     "q": "Tìm đáp án xác định các lĩnh vực cần thực hiện chữ Kiệm?",
+     "options": {
+      "A": "Kiệm là tiết kiệm, không xa xỉ, không hoang phí, không bừa bãi.",
+      "B": "Kiệm không phải là bủn xỉn.",
+      "C": "Kiệm là khéo tổ chức, sắp xếp.",
+      "D": "Kiệm là tiết kiệm thời gian, tiền của, sức lao động."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-8",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10857
+    },
+    {
+     "q": "Tìm đáp án xác định nội dung của chữ Cần trong tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Cần là siêng năng, chăm chỉ, cố gắng, dẻo dai.",
+      "B": "Cần là phải có kế hoạch, có phân công.",
+      "C": "Cần phải đi với Chuyên. Cần là chống lại sự lười biếng.",
+      "D": "Lười biếng là kẻ địch của chữ Cần, lười biếng là kẻ địch của dân tộc."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-9",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10858
+    },
+    {
+     "q": "Tìm đáp án thể hiện sai tư tưởng Hồ Chí Minh về đạo đức?",
+     "options": {
+      "A": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân.",
+      "B": "Đạo đức cũ và đạo đức mới căn bản là không khác nhau.",
+      "C": "Người đảng viên, người cán bộ tốt muốn trở nên người cách mạng chân chính, không có gì là khó cả. Điều đó hoàn toàn do lòng mình mà ra.",
+      "D": "Cần, Kiệm, Liêm, Chính là nền tảng của đời sống mới."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-10",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10859
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh trong các luận điểm sau?",
+     "options": {
+      "A": "Hãy xoá bỏ tình trạng người bóc lột người thì tình trạng dân tộc này bóc lột dân tộc khác sẽ bị xoá bỏ",
+      "B": "Khi mà sự đối kháng giữa các giai cấp trong nội bộ dân tộc không còn nữa thì sự thù địch giữa các dân tộc cũng đồng thời mất theo",
+      "C": "Giải phóng giai cấp là nhiệm vụ trung tâm, là điều kiện để giải phóng dân tộc",
+      "D": "Trong điều kiện các nước thuộc địa thì giải phóng dân tộc là cơ sở để giải phóng giai cấp, giải phóng con người"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-11",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10860
+    },
+    {
+     "q": "Xác định luận điểm viết thiếu nội dung quan trọng về đại đoàn kết dân tộc trong tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, gồm công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "B": "Tính chất của đại đoàn kết là rộng rãi, chặt chẽ và lâu dài",
+      "C": "Trong công tác đoàn kết phải chống khuynh hướng cô độc hẹp hòi và đoàn kết vô nguyên tắc",
+      "D": "Trong mấy triệu người cũng có người thế này thế khác. Vậy nên ta phải khoan hồng đại độ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-12",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10861
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh xác định đoàn kết là một chính sách cơ bản có tính chiến lược, nhất quán lâu dài?",
+     "options": {
+      "A": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
+      "B": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "C": "Đoàn kết là một chính sách dân tộc, không phải là một thủ đoạn chính trị",
+      "D": "Đoàn kết của ta không những rộng rãi mà còn lâu dài."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-13",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10862
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh thể hiện rõ nhất giá trị nhân văn trong đạo đức mới?",
+     "options": {
+      "A": "Đối với mọi người phải thực hành chữ Bác ái",
+      "B": "Người siêng năng thì mau tiến bộ. Cả nước siêng năng thì nước mạnh giàu",
+      "C": "Để thực hiện chữ Liêm, cần có tuyên truyền và kiểm soát, giáo dục và pháp luật, từ trên xuống, từ dưới lên",
+      "D": "Người có 4 đức: cần, kiệm, liêm, chính.Thiếu một đức thì không thành người"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-14",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10863
+    },
+    {
+     "q": "Tìm luận điểm mà Hồ Chí Minh đã nhấn mạnh giá trị nhân văn trong trọng trách lãnh đạo đất nước của Chính phủ?",
+     "options": {
+      "A": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước hoàn toàn thắng lợi thì công việc đầu tiên của Chính phủ là công việc đối với con người",
+      "B": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân tộc ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành",
+      "C": "Đoàn kết là môt truyền thống cưc kỳ quý báu của Đảng và nhân dân ta. Cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
+      "D": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-15",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10864
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh xác định đại đoàn kết là nhiệm vụ có ý nghĩa chiến lược, lâu dài?",
+     "options": {
+      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
+      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc; ta còn phải đoàn kết để xây dựng nước nhà",
+      "D": "Đoàn kết là một chính sách dân tộc, không phải là một thủ đoạn chính trị"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-16",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10865
+    },
+    {
+     "q": "Phát hiện một điểm viết sai tư tưởng Hồ Chí Minh về ba kẻ địch của chủ nghĩa xã hội?",
+     "options": {
+      "A": "Chủ nghĩa tư bản và bọn đế quốc là kẻ địch rất nguy hiểm",
+      "B": "Thói quen và truyền thống lạc hậu cũng là kẻ địch to, nhưng chúng ta có thể trấn áp nó",
+      "C": "Loại kẻ địch thứ ba là chủ nghĩa cá nhân",
+      "D": "Chủ nghĩa cá nhân là bạn đồng minh của hai kẻ địch trên"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-17",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10866
+    },
+    {
+     "q": "Tìm câu thể hiện sai tư tưởng Hồ Chí Minh về vai trò của Chủ nghĩa dân tộc?",
+     "options": {
+      "A": "Chủ nghĩa dân tộc đã gây nên cuộc nổi dậy chống thuế năm 1908",
+      "B": "Chủ nghĩa dân tộc thúc giục thanh niên bãi khóa",
+      "C": "Chủ nghĩa dân tộc làm nhà vua mưu tính khởi nghĩa 1917",
+      "D": "Chủ nghĩa dân tộc thức tỉnh ý thức đấu tranh giai cấp của toàn dân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-18",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10867
+    },
+    {
+     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã xuất phát từ thực tiễn, không giáo điều khi tiếp nhận chủ nghĩa Mác?",
+     "options": {
+      "A": "Cuộc đấu tranh giai cấp không diễn ra giống như ở phương Tây",
+      "B": "Xem xét lại chủ nghĩa Mác về cơ sở lịch sử của nó, củng cố nó bằng dân tộc phương Đông",
+      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
+      "D": "Mác đã xây dựng học thuyết của mình trên một triết lý nhất định của lịch sử, nhưng lịch sử nào ? Lịch sử châu Âu. Mà châu Âu là gì ? Đó chưa phải là toàn thể nhân loại"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-19",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10868
+    },
+    {
+     "q": "Tìm nội dung thể hiện tư tưởng Hồ Chí Minh về chủ trương đại đoàn kết rộng rãi trong cách mạng Việt Nam?",
+     "options": {
+      "A": "Chiến tranh đã làm thay đổi chủ nghĩa dân tộc",
+      "B": "Chủ nghĩa dân tộc là động lực lớn của đất nước.",
+      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
+      "D": "Đảng phải hết sức liên lạc với tiểu tư sản trí thức, trung nông, thanh niên, Tân Việt để kéo họ đi vào phe vô sản giai cấp. Còn đối với bọn phú nông, trung, tiểu địa chủ và tư bản An Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng, ít lâu mới làm c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-20",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10869
+    },
+    {
+     "q": "Tìm nội dung trong \"Di chúc\" của Hồ Chí Minh thể hiện sự mẫn cảm và tầm nhìn xa của Người đối với việc ngăn ngừa nguy cơ suy thoái trong Đảng?",
+     "options": {
+      "A": "Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
+      "B": "Trong Đảng thực hành dân chủ rộng rãi để củng cố và phát triển sự đoàn kết và thống nhất của Đảng. Phải có tình đồng chí thương yêu lẫn nhau",
+      "C": "Ngay sau khi cuộc kháng chiến chống Mỹ cứu nước hoàn toàn thắng lợi, việc cần làm trước tiên là chỉnh đốn lại Đảng",
+      "D": "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-21",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10870
+    },
+    {
+     "q": "Phát hiện một ý kiến còn thiếu nội dung quan trọng trong quan niệm của Hồ Chí Minh về con người?",
+     "options": {
+      "A": "Chữ người, nghĩa hẹp là gia đình, anh em, họ hàng, bạn bè. Nghĩa rộng là đồng bào cả nước",
+      "B": "Dù màu da có khác nhau, trên đời này chỉ có hai giống người: giống người bóc lột và giống người bị bóc lột",
+      "C": "Trên quả đất có hàng muôn triệu người. Song số người ấy có thể chia làm hai hạng: người thiện và người ác",
+      "D": "Và cũng chỉ có một mối tình hữu ái là thật mà thôi: tình hữu ái vô sản"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-22",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10871
+    },
+    {
+     "q": "Chỉ ra luận điểm bao quát nhất của Hồ Chí Minh về tác phong cần có trong học tập lý luận?",
+     "options": {
+      "A": "Phải nêu cao tác phong độc lập suy nghĩ và tự do tư tưởng",
+      "B": "Đọc tài liệu thì phải đào sâu hiểu kỹ",
+      "C": "Không tin một cách mù quáng từng câu một trong sách",
+      "D": "Có vấn đề chưa thật thông suốt thì mạnh dạn đề ra và thảo luận cho vỡ lẽ"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-23",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10872
+    },
+    {
+     "q": "Tìm đáp án thể hiện sai nội dung Nghị Quyết TW 8 (tháng 5-1941) của Hồ Chí Minh?",
+     "options": {
+      "A": "Chiến thuật hiện tại của Đảng là phải vận dụng một phương pháp hiệu triệu hết sức thống thiết",
+      "B": "Mặt trận hiệu triệu của Đảng hiện nay không thể gọi như trước mà phải đổi ra cái tên khác cho có tính chất giai cấp hơn",
+      "C": "Đánh thức được tinh thần dân tộc xưa nay trong nhân dân",
+      "D": "Cốt yếu của cuộc vận động hiện thời là làm thế nào đánh đuổi được giặc Pháp- Nhật"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-24",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10873
+    },
+    {
+     "q": "Tìm luận điểm đúng theo Tư tưởng Hồ Chí Minh về mâu thuẫn cơ bản của xã hội Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX?",
+     "options": {
+      "A": "Mâu thuẫn giữa giai cấp nông dân với giai cấp địa chủ",
+      "B": "Mâu thuẫn giữa giai cấp công nhân với giai cấp tư sản",
+      "C": "Mâu thuẫn giữa triều đình phong kiến lỗi thời với nhu cầu phát triển",
+      "D": "Mâu thuẫn giữa toàn thể dân tộc với đế quốc thực dân Pháp"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
+     "id": "tthcm-TH3-25",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-43",
+     "question_id": 10874
+    },
+    {
+     "q": "Tìm đáp án thể hiện tư tưởng giáo dục nhân văn Hồ Chí Minh?",
+     "options": {
+      "A": "Tôi hiến cả đời tôi cho dân tộc tôi",
+      "B": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng và gộp cả những đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi",
+      "C": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh nước biếc để câu cá, trồng hoa sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi",
+      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân ta phải giúp họ tiến bộ bằng cách làm cho cái phần thiện trong con người nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-26",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10825
+    },
+    {
+     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã đánh giá đúng vai trò của chủ nghĩa dân tộc đối với cách mạng Việt Nam?",
+     "options": {
+      "A": "Cuộc đấu tranh giai cấp không diễn ra giống như ở phương Tây",
+      "B": "Chủ nghĩa dân tộc là động lực lớn của đất nước",
+      "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
+      "D": "Nếu nông dân gần như chẳng có gì thì địa chủ cũng không có vốn liếng gì lớn"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-27",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10826
+    },
+    {
+     "q": "Tìm nội dung xác định vai trò quyết định của đại đoàn kết dân tộc đối với sự tồn vong và phát triển của đất nước Việt Nam?",
+     "options": {
+      "A": "Lúc nào nhân dân ta đoàn kết muôn người như một t.hì nước ta độc lập tự do. Trái lại lúc nào dân ta không đoàn kết thì bị nước ngoài xâm lấn",
+      "B": "Bất kỳ ai mà thật thà tán thành hòa bình, thống nhất, độc lập, dân chủ thì dù người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
+      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc, ta còn phải đòan kết xây dựng nước nhà",
+      "D": "Ai có tài, có đức, có sức,có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-28",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10827
+    },
+    {
+     "q": "Tìm nội dung trong tư tưởng Hồ Chí Minh xác định mức độ rộng rãi của khối đại đoàn kết dân tộc?",
+     "options": {
+      "A": "Lúc nào nhân dân ta đoàn kết muôn người như một thì nước ta độc lập tự do. Trái lại lúc nào dân ta không đoàn kết thì bị nước ngoài xâm lấn",
+      "B": "Bất kỳ ai mà thật thà tán thành hòa bình thống nhất độc lập dân chủ thì dù người đó trước đây chống đối chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
+      "C": "Ta đoàn kết để đấu tranh cho thống nhất và độc lập của Tổ quốc, ta còn phải đoàn kết xây dựng nước nhà",
+      "D": "Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và phục vụ nhân dân thì ta đoàn kết với họ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-29",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10828
+    },
+    {
+     "q": "Tìm nội dung nhấn mạnh yếu tố tình cảm nhân văn để củng cố sự đoàn kết của Đảng trong ‘‘Di Chúc’’ của Hồ Chí Minh?",
+     "options": {
+      "A": "Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
+      "B": "Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ trung thành của nhân dân",
+      "C": "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư",
+      "D": "Trong Đảng thực hành dân chủ rộng rãi để củng cố và phát triển sự đoàn kết và thống nhất của Đảng. Phải có tình đồng chí thương yêu lẫn nhau"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-30",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10829
+    },
+    {
+     "q": "Tìm nội dung chứng tỏ Hồ Chí Minh đã nhấn mạnh giá trị nhân văn trong việc học tập chủ nghĩa Mác – Lênin?",
+     "options": {
+      "A": "Hiểu chủ nghĩa Mác Lênin tức là cách mạng phân công cho việc gì đều phải làm tròn nhiệm vụ",
+      "B": "Không nên đào tạo ra những con người thuộc sách làu làu, cụ Mác nói thế này, cụ Lênin nói thế kia, nhưng quét nhà lại để cho nhà đầy rác",
+      "C": "Hiểu chủ nghĩa Mác Lênin là phải sống với nhau có tình có nghĩa",
+      "D": "Học tập những chân lý tuyệt đối của chủ nghĩa Mác - Lênin để áp dụng một cách sáng tạo vào hoàn cảnh thực tế của nước ta"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-31",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10830
+    },
+    {
+     "q": "Tìm một ý kiến viết sai nội dung tư tưởng Hồ Chí Minh về Cần, Kiệm, Liêm, Chính?",
+     "options": {
+      "A": "Cần là lao động cần cù, siêng năng, lao động có kế hoạch, sáng tạo, có năng suất lao động cao",
+      "B": "Kiệm là không xa xỉ, không hoang phí, không bừa bãi",
+      "C": "Liêm là không tham địa vị, không tham tiền tài, không tham sung sướng, không ham người tâng bốc mình",
+      "D": "Chính là trong sạch, không tham lam đồng xu, hạt thóc của Nhà nước, của dân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-32",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10831
+    },
+    {
+     "q": "Chỉ ra luận điểm chứng tỏ Hồ Chí Minh có tầm nhìn xa về sự cần thiết phải phát triển kinh tế nhiều thành phần?",
+     "options": {
+      "A": "Trong chế độ dân chủ mới, có năm loại kinh tế khác nhau (1953)",
+      "B": "Chúng tôi chủ trương làm cho tư bản Việt Nam phát triển. Mà chỉ có độc lập thì tư bản Việt Nam mới phát triển (1947)",
+      "C": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng",
+      "D": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-33",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10832
+    },
+    {
+     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về xây dựng kinh tế cũng đồng thời là xây dựng văn hoá?",
+     "options": {
+      "A": "Đảng ta là một đảng cầm quyền",
+      "B": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
+      "C": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc ‘‘Đầu tiên là công việc đối với con người’’",
+      "D": "Công việc xây dựng và khôi phục đất nước sau thắng Mỹ rất to lớn, nặng nề, phức tạp mà cũng rất vẻ vang. Đây là cuộc chiến đấu chống lại những gì đã cũ kỹ, hư hỏng, để tạo ra những cái mới mẻ, tốt tươi"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-34",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10833
+    },
+    {
+     "q": "Tìm câu thể hiện đức tính tiết kiệm vì dân của Hồ Chí Minh trong các câu dưới đây?",
+     "options": {
+      "A": "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết. Đảng phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội “vừa hồng vừa chuyên”",
+      "B": "Đảng ta là một đảng cầm quyền",
+      "C": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
+      "D": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc ‘‘Đầu tiên là công việc đối với con người’"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-35",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10834
+    },
+    {
+     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về sự thống nhất giữa đức và tài trong sự nghiệp giáo dục con người?",
+     "options": {
+      "A": "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết. Đảng phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội “vừa hồng vừa chuyên”",
+      "B": "Đảng ta là một đảng cầm quyền",
+      "C": "Sau khi tôi qua đời, chớ nên tổ chức điều phúng linh đình để khỏi lãng phí thì giờ, tiền bạc của nhân dân",
+      "D": "Ngay sau khi cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta hoàn toàn thắng lợi thì công việc đầu tiên là công việc đối với con người"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-36",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10835
+    },
+    {
+     "q": "Tìm câu Hồ Chí Minh nhấn mạnh yếu tố nhân văn trong thực hiện việc xây dựng khối đại đoàn kết dân tộc?",
+     "options": {
+      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ",
+      "C": "Đoàn kết của ta không những rộng rãi mà còn lâu dài",
+      "D": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-37",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10836
+    },
+    {
+     "q": "Tìm câu thể hiện tư tưởng Hồ Chí Minh về mục tiêu cao cả của Chính phủ đối với dân?",
+     "options": {
+      "A": "Nếu nước độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có nghĩa lí gì",
+      "B": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
+      "C": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân",
+      "D": "Việc gì có lợi cho dân, ta phải hết sức làm. Việc gì có hại đến dân, ta phải hết sức tránh"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-38",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10837
+    },
+    {
+     "q": "Tìm luận điểm thể hiện tư tưởng cốt lõi trong “Chiến thuật vận động” của Nghị Quyết TW 8 (tháng 5.1941)?",
+     "options": {
+      "A": "Những khẩu hiệu cao chưa thực hiện được trong tình thế hiện tại thì không để vào",
+      "B": "Chiến thuật hiện tại của Đảng là phải vận dụng một phương pháp hiệu triệu hết sức thống thiết",
+      "C": "Đánh thức được tinh thần dân tộc xưa nay trong nhân dân",
+      "D": "Cốt yếu của cuộc vận động hiện thời là làm thế nào đánh đuổi được giặc Pháp- Nhật"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-39",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10838
+    },
+    {
+     "q": "Chỉ ra luận điểm thể hiện lý tưởng nhân văn Hồ Chí Minh?",
+     "options": {
+      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành",
+      "B": "Sau khi tôi qua đời, chớ nên tổ chức điếu phúng linh đình, để khỏi lãng phí thì giờ và tiền bạc của nhân dân",
+      "C": "Lúc chúng ta nâng bát cơm mà ăn, nghĩ đến kẻ đói khổ, chúng ta không khỏi động lòng. Vậy tôi xin đề nghị với đồng bào cả nước, tôi xin thực hành trước: cứ 10 ngày nhịn ăn một bữa, mỗi tháng nhịn 3 bữa. Đem gạo đó (mỗi bữa một bơ) để cứu dân nghèo",
+      "D": "Tôi tuyệt nhiên không ham muốn công danh phú quý chút nào. Bây giờ phải gánh chức Chủ tịch là vì đồng bào ủy thác thì tôi phải gánh sức làm, cũng như một người lính vâng mệnh lệnh của quốc dân ra trước mặt trận. Bao giờ đồng bào cho tôi lui, thì tôi rấ"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-40",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10839
+    },
+    {
+     "q": "Tìm đáp án đúng về các tiền đề tư tưởng - lý luận hình thành Tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Truyền thống văn hóa dân tộc",
+      "B": "Chủ nghĩa Mác - Lênin",
+      "C": "Tinh hoa văn hóa nhân loại",
+      "D": "Cả a, b, c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-41",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10840
+    },
+    {
+     "q": "Tìm một nhân tố không thuộc về phẩm chất cá nhân của Nguyễn Ái Quốc?",
+     "options": {
+      "A": "Là người có tư duy độc lập, tự chủ, sáng tạo và đầu óc phê phán, nhạy bén với cái mới",
+      "B": "Là người khổ công học tập, bản lĩnh kiên cường",
+      "C": "Là người dân của một dân tộc bị áp bức",
+      "D": "Là một người yêu nước, thương dân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-42",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10841
+    },
+    {
+     "q": "Các đáp án sau đây viết về xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX. Tìm đáp án nhầm lẫn?",
+     "options": {
+      "A": "Xã hội Việt Nam có nhiều biến động: chính quyền triều Nguyễn đã từng bước khuất phục trước sự xâm lược của thực dân Pháp",
+      "B": "Nhiều quốc gia độc lập đã trở thành thuộc địa của thực dân Pháp",
+      "C": "Tư tưởng mang ý thức hệ phong kiến của những người lãnh đạo phong trào cách mạng đã lỗi thời",
+      "D": "Cách mạng Việt Nam khủng hoảng về đường lối cứu nước"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-43",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10842
+    },
+    {
+     "q": "Trong bài “Con đường dẫn tôi đến với chủ nghĩa Lênin” điều Nguyễn Ái Quốc muốn nghe thảo luận hơn cả là điều gì?",
+     "options": {
+      "A": "Thảo luận về chiến tranh thế giới thứ nhất",
+      "B": "Thảo luận Cách mạng vô sản",
+      "C": "Thảo luận quốc tế nào bênh vực nhân dân các nước thuộc địa",
+      "D": "Thảo luận vận mệnh của giai cấp công nhân."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-44",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10843
+    },
+    {
+     "q": "Theo bạn thì học chủ nghĩa Mác theo cách nào là đúng?",
+     "options": {
+      "A": "Học chủ nghĩa Mác là học tập cái tinh thần xử trí mọi việc, đối với mọi người và đối với bản thân mình",
+      "B": "Học thuộc lòng một số sách vở của chủ nghĩa Mác - Lênin",
+      "C": "Học lý luận của Mác về đấu tranh giai cấp thì mình cũng phải ra khẩu hiệu giai cấp tranh đấu",
+      "D": "Học chủ nghĩa Mác - Lênin để tìm ra những kết luận có sẵn cho con đường giải phóng dân tộc"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-45",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10844
+    },
+    {
+     "q": "Nguyễn Ái Quốc đã tiếp nhận được giá trị tinh thần từ nền văn hóa phương Tây? Tìm đáp án không đúng?",
+     "options": {
+      "A": "Tư tưởng về xây dựng Nhà nước Pháp quyền của dân, do dân và vì dân",
+      "B": "Tư tưởng tự do, bình đẳng, bác ái trong bản Tuyên ngôn Nhân quyền và Dân quyền của cách mạng Pháp 1791",
+      "C": "Tiếp thu giá trị của tưởng nhân quyền được ghi trong Tuyên ngôn độc lập của nước Mỹ 1776",
+      "D": "Học thuyết “Tam dân” của Tôn Trung Sơn"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-46",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10845
+    },
+    {
+     "q": "Phát hiện một luận điểm nhầm lẫn trong các câu viết sau đây?",
+     "options": {
+      "A": "Nguyễn ái Quốc đến với chủ nghĩa Mác - Lênin theo phương pháp nhận thức mác xít, đồng thời theo lối “đắc ý, vong ngôn'ơ",
+      "B": "Nguyễn Ái Quốc đến với chủ nghĩa Mác - Lênin để đáp ứng nhu cầu nhận thức của mình",
+      "C": "Trong 10 năm (1911-1920) của quá trình tìm đường cứu nước, Nguyễn Ái Quốc đã hoàn thiện cho bản thân mình bản lĩnh tư duy độc lập, tự chủ, sáng tạo, nhờ đó khi tiếp thu chủ nghĩa Mác và vận dụng chủ nghĩa Mác - Lênin không rơi vào giáo điều sao chép",
+      "D": "Khi đến với Chủ nghĩa Mác- Lênin, Nguyễn Ái Quốc đã có một học vấn chắc chắn, năng lực trí tuệ sắc sảo"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-47",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10846
+    },
+    {
+     "q": "Nhân tố nào sau đây thuộc về phẩm chất trí tuệ đặc sắc nhất làm tiền đề cho Nguyễn ái Quốc trở thành nhà tư tưởng?",
+     "options": {
+      "A": "Sự khổ công học tập, tinh thần nhẫn nại quyết tâm theo đuổi mục tiêu",
+      "B": "Tư duy độc lập, tự chủ sáng tạo, với đầu óc phê phán tinh tường, sáng suốt trong nghiên cứu lý luận và tổng kết lý luận, thực tiễn",
+      "C": "Tình cảm mãnh liệt của một con người suốt đời yêu nước thương dân",
+      "D": "Ý chí rất cao của một chiến sĩ cộng sản nhiệt thành cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-48",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10847
+    },
+    {
+     "q": "Nhân tố nào sau đây là phẩm chất căn bản xuyên suốt cuộc đời hoạt động của Nguyễn Tất Thành- Nguyễn Ái Quốc- Hồ Chí Minh?",
+     "options": {
+      "A": "Sự khổ công học tập, tinh thần nhẫn nại quyết tâm theo đuổi mục tiêu",
+      "B": "Tư duy độc lập, tự chủ sáng tạo, với đầu óc phê phán tinh tường, sáng suốt trong nghiên cứu lý luận và tổng kết lý luận, thực tiễn",
+      "C": "Tình cảm mãnh liệt của một con người suốt đời yêu nước thương dân",
+      "D": "Ý chí rất cao của một chiến sĩ cộng sản nhiệt thành cách mạng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-49",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10848
+    },
+    {
+     "q": "“Một trong những nguồn gốc của tư tưởng Hồ Chí Minh là tiếp thu văn hóa phương Đông”. Tìm luận điểm viết nhầm?",
+     "options": {
+      "A": "Tiếp thu những mặt tích cực của Nho giáo",
+      "B": "Kế thừa các giá trị văn hóa tiến bộ của thời kỳ Phục hưng",
+      "C": "Tiếp thu chủ nghĩa Tam dân của Tôn Trung Sơn",
+      "D": "Tiếp thu tư tưởng vị tha của Phật Giáo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
+     "id": "tthcm-TH3-50",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-42",
+     "question_id": 10849
+    },
+    {
+     "q": "Phát hiện một đáp án viết sai về con đường đến với chủ nghĩa Mác - Lênin của Hồ Chí Minh?",
+     "options": {
+      "A": "Trên hành trình tìm đường cứu nước ở lứa tuổi 20, điều mà Nguyễn ái Quốc muốn biết hơn cả khi tham gia các cuộc thảo luận là Quốc tế nào bênh vực nhân dân các nước thuộc địa",
+      "B": "Trong quá trình bôn ba tìm đường cứu nước, Nguyễn ái Quốc đã hoàn thiện cho mình bản lĩnh tư duy độc lập, tự chủ, sáng tạo, nhờ đó khi tiếp thu và vận dụng chủ nghĩa Mác - Lênin không rơi vào giáo điều, sao chép",
+      "C": "Ngay từ đầu, chủ nghĩa cộng sản đã đưa Nguyễn ái Quốc tin theo chủ nghĩa Lênin, tin theo Quốc tế thứ ba",
+      "D": "Nguyễn ái Quốc tiếp thu lý luận Mác - Lênin theo phương pháp nhận thức macxít, đồng thời theo lối “đắc ý, vong ngôn” của văn hóa phương Đông."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-51",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10800
+    },
+    {
+     "q": "Tìm luận điểm viết sai tư tưởng Hồ Chí Minh trong tài liệu ‘‘Báo cáo về Bắc kỳ, Trung Kỳ và Nam kỳ’’?",
+     "options": {
+      "A": "Đấu tranh giai cấp không diễn ra gay gắt và quyết liệt giống như ở phương Tây",
+      "B": "Xung đột quyền lợi của họ giảm thiểu",
+      "C": "Chiến tranh đã làm thay đổi chủ nghĩa dân tộc",
+      "D": "Đối với phương Đông, trong đó có Việt Nam, giải phóng giai cấp là nhiệm vụ trên hết, trước hết"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-52",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10801
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh trong các đáp án sau?",
+     "options": {
+      "A": "Mỗi một người phải nhớ rằng có độc lập mới tự lập, có tự cường mới tự do",
+      "B": "Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hoàn bình, độc lập và phát triển",
+      "C": "Việt Nam chủ động hội nhập kinh tế quốc tế và khu vực",
+      "D": "Phát huy tối đa nội lực, nâng cao hiệu quả hợp tác quốc tế"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-53",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10802
+    },
+    {
+     "q": "Tìm luận điểm thể hiện tư duy độc lập, sáng tạo của Nguyễn Ái Quốc khi tiếp nhận chủ nghĩa Mác- Lênin được thể hiện trong tài liệu “Báo cáo về Bắc kỳ, Trung kỳ và Nam kỳ”?",
+     "options": {
+      "A": "Nếu nông dân chỉ sống bằng cái tối thiểu cần thiết thì đời sống của địa chủ cũng chẳng có gì là xa hoa",
+      "B": "Xung đột về quyền lợi của họ được giảm thiểu. Điều đó không thể chối cãi được",
+      "C": "Mai đây, khi CNTB phương Tây làm thay đổi phương Đông thì đấu tranh giai cấp ở đó có trở nên quyết liệt hay không? Đại thể là có, nếu xét gương của Nhật Bản",
+      "D": "Dù sao thì cũng không thể cấm bổ sung \"cơ sở lịch sử\" của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời mình không thể có được"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-54",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10803
+    },
+    {
+     "q": "Chỉ ra luận điểm chứng tỏ Hồ Chí Minh có tầm nhìn xa về sự cần thiết phải phát triển kinh tế tư nhân?",
+     "options": {
+      "A": "Chủ nghĩa dân tộc là động lực lớn của đất nước (1924)",
+      "B": "Chúng tôi chủ trương làm cho tư bản Việt Nam phát triển. Mà chỉ có độc lập thì tư bản Việt Nam mới phát triển (1947)",
+      "C": "Đoàn kết của ta không những rộng rãi mà còn lâu dài",
+      "D": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-55",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10804
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh xác định cơ sở cơ bản để thực hiện đại đoàn kết dân tộc?",
+     "options": {
+      "A": "Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "B": "Bất kỳ là ai mà thật thà tán thành hoà bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ.",
+      "C": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hoá họ",
+      "D": "Trong mấy triệu người cũng có người thế này thế khác, nhưng thế này thế khác đều dòng dõi tổ tiên ta… nên ai cũng có ít hay nhiều lòng ái quốc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-56",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10805
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh về bản chất dân chủ của Chính phủ nước Việt Nam Dân chủ Cộng hoà?",
+     "options": {
+      "A": "Nếu không có nhân dân thì Chính phủ không đủ lực lượng. Nếu không có Chính phủ thì nhân dân không có ai dẫn đường",
+      "B": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
+      "C": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân",
+      "D": "Việc gì có lợi cho dân, ta phải hết sức làm. Việc gì có hại đến dân, ta phải hết sức tránh."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-57",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10806
+    },
+    {
+     "q": "Tìm luận điểm thể hiện tư tưởng Hồ Chí Minh về ‘‘độc lập dân tộc gắn liền với chủ nghĩa xã hội”?",
+     "options": {
+      "A": "Nếu không có nhân dân thì Chính phủ không đủ lực lượng. Nếu không có Chính phủ thì nhân dân không có ai dẫn đường",
+      "B": "Nếu nước độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có nghĩa lí gì",
+      "C": "Chính phủ đã hứa với dân, sẽ gắng sức làm cho ai nấy đều có phần hạnh phúc",
+      "D": "Các cơ quan của Chính phủ từ toàn quốc cho đến các làng đều là công bộc của dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-58",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10807
+    },
+    {
+     "q": "Tìm luận điểm thể hiện tình cảm nhân văn Hồ Chí Minh?",
+     "options": {
+      "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân tộc ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành",
+      "B": "Đoàn kết của ta không những rộng rãi mà còn đoàn kết lâu dài",
+      "C": "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân",
+      "D": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng, và gộp cả những nỗi đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-59",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10808
+    },
+    {
+     "q": "Tìm luận điểm của Hồ Chí Minh xác định vai trò của đạo đức đối với người cách mạng?",
+     "options": {
+      "A": "Đạo đức cũ là đạo đức thủ cựu, nó vì danh vọng của cá nhân",
+      "B": "Đạo đức mới là vĩ đại, nó vì sự nghiệp chung của dân tộc, của loài người",
+      "C": "Đạo đức là cái gốc của người cách mạng",
+      "D": "Người có 4 tính (cần, kiệm, liêm, chính). Thiếu một tính không thành người"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-60",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10809
+    },
+    {
+     "q": "Tìm luận điểm thể hiện quan niệm của Hồ Chí Minh về nghĩa rộng của chữ Cần?",
+     "options": {
+      "A": "Người siêng học tập thì mau biết",
+      "B": "Người siêng nghĩ ngợi thì hay có sáng kiến",
+      "C": "Người siêng làm thì nhất định thành công",
+      "D": "Cả nước siêng năng thì nước mạnh giàu"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-61",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10810
+    },
+    {
+     "q": "Tìm luận điểm thể hiện quan niệm mới của Hồ Chí Minh về chữ Liêm?",
+     "options": {
+      "A": "Liêm là trong sạch, không tham lam",
+      "B": "Ngày xưa, dưới chế độ phong kiến, những người làm quan không đục khoét dân, thì gọi là Liêm, chữ Liêm ấy chỉ có nghĩa hẹp",
+      "C": "Chữ Liêm phải đi đôi với chữ Kiệm",
+      "D": "Ngày nay, chữ Liêm có nghĩa rộng hơn, là mọi người đều phải Liêm"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-62",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10811
+    },
+    {
+     "q": "Chỉ ra ý kiến của Hồ Chí Minh về giáo dục con người?",
+     "options": {
+      "A": "Bản chất con người vốn thiện nên chủ trương đức trị, coi trọng biện pháp giáo dục",
+      "B": "Bản chất con người vốn tính ác nên chủ trương pháp trị",
+      "C": "Bản chất con người vốn thiện vì do Chúa sinh ra nên khuyến khích cuộc sống tâm linh hướng thiện",
+      "D": "Trong mỗi con người đều có cái thiện và cái ác ở trong lòng. Ta phải biết làm cho phần tốt ở trong mỗi con người nảy nở như hoa mùa xuân để phần xấu mất dần đi."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-63",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10812
+    },
+    {
+     "q": "Trong các biện pháp thực hiện chữ Liêm mà Hồ Chí Minh đã nêu, biện pháp nào là đòi hỏi bức xúc nhất của nhân dân và nhà nước ta hiện nay?",
+     "options": {
+      "A": "Tuyên truyền và kiểm soát. Giáo dục và phát luật từ trên xuống, từ dưới lên",
+      "B": "Pháp luật phải thẳng tay trừng trị những kẻ bất liêm, bất kỳ kẻ ấy ở địa vị nào, làm nghề nghiệp gì",
+      "C": "Dân phải biết quyền hạn của mình, biết kiểm soát cán bộ để giúp cán bộ thực hiện chữ Liêm",
+      "D": "Cán bộ phải thực hành chữ Liêm trước để làm kiểu mẫu cho dân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-64",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10813
+    },
+    {
+     "q": "Hãy chỉ ra nhận định chứng tỏ Hồ Chí Minh tiếp nhận giá trị tích cực của Nho giáo?",
+     "options": {
+      "A": "Trong học thuyết của Khổng Tử có nhiều điều không đúng",
+      "B": "Tư tưởng của Khổng Tử chỉ thích hợp với một xã hội bình yên không bao giờ thay đổi",
+      "C": "Tuy Khổng Tử là phong kiến song những điều hay trong học thuyết của ông thì ta nên học",
+      "D": "Khổng Tử là người phát ngôn bênh vực những người bóc lột chống lại những người bị áp bức"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-65",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10814
+    },
+    {
+     "q": "Tìm luận điểm Nhà nước do dân trong tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Chính phủ là công bộc của dân",
+      "B": "Bao nhiêu lợi ích đều vì dân",
+      "C": "Bao nhiêu quyền hạn đều của dân",
+      "D": "Chính quyền từ xã đến chính phủ trung ương do dân cử ra"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-66",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10815
+    },
+    {
+     "q": "Phẩm chất thật thà, thương yêu, hết lòng giúp đỡ đồng chí và đồng bào thể hiện đức tính nào?",
+     "options": {
+      "A": "Nhân",
+      "B": "Nghĩa",
+      "C": "Trí",
+      "D": "Dũng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-67",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10816
+    },
+    {
+     "q": "Phẩm chất ngay thẳng, không có tư tâm, không làm việc bậy, thấy việc phải thì làm, thấy việc phải thì nói thể hiện đức tính nào?",
+     "options": {
+      "A": "Nhân",
+      "B": "Nghĩa",
+      "C": "Trí",
+      "D": "Dũng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-68",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10817
+    },
+    {
+     "q": "Phẩm chất đầu óc trong sạch, sáng suốt, không mùa quáng, biết xem người, biết xét việc thuộc đức tính nào?",
+     "options": {
+      "A": "Nhân",
+      "B": "Nghĩa",
+      "C": "Trí",
+      "D": "Dũng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-69",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10818
+    },
+    {
+     "q": "Phẩm chất dũng cảm, gan góc, gặp việc phải có gan làm, thấy khuyết điểm có gan sửa chữa, cực khổ khó khăn có gan chịu đựng. Có gan chống lại vinh hoa, phú quý không chính đáng ; không bao giờ rụt rè, nhút nhát thuộc đức tính nào?",
+     "options": {
+      "A": "Nhân",
+      "B": "Nghĩa",
+      "C": "Trí",
+      "D": "Dũng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-70",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10819
+    },
+    {
+     "q": "Phẩm chất không tham địa vị. Không tham tiền tài. Không tham sung sướng. Không ham người tâng bốc mình thuộc đức tính nào?",
+     "options": {
+      "A": "Nghĩa",
+      "B": "Trí",
+      "C": "Dũng",
+      "D": "Liêm"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-71",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10820
+    },
+    {
+     "q": "Phẩm chất siêng năng, chăm chỉ, cố gắng dẻo dai : siêng học tập, siêng nghĩ ngợi, siêng làm, siêng hoạt động… thuộc đức tính nào?",
+     "options": {
+      "A": "Cần",
+      "B": "Kiệm",
+      "C": "Liêm",
+      "D": "Chính"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-72",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10821
+    },
+    {
+     "q": "Phẩm chất không xa xỉ, không hoang phí, không bừa bãi, không bủn xỉn. Khi không nên tiêu xài thì một đồng xu cũng không nên tiêu. Khi có việc đáng làm, thì dù bao nhiêu công, tốn bao nhiêu của, cũng vui lòng là thuộc đức tính nào?",
+     "options": {
+      "A": "Cần",
+      "B": "Kiệm",
+      "C": "Liêm",
+      "D": "Chính"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-73",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10822
+    },
+    {
+     "q": "Phẩm chất trong sạch, không tham lam, không đục khoét dân, không trộm của công làm của tư thể hiện đức tính nào?",
+     "options": {
+      "A": "Cần",
+      "B": "Kiệm",
+      "C": "Liêm.",
+      "D": "Chính"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-74",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10823
+    },
+    {
+     "q": "Tìm đáp án thể hiện lý tưởng nhân văn Hồ Chí Minh?",
+     "options": {
+      "A": "Tôi hiến cả đời tôi cho dân tộc tôi",
+      "B": "Mỗi người, mỗi gia đình đều có một nỗi đau khổ riêng và gộp cả những đau khổ riêng của mỗi người, mỗi gia đình lại thì thành nỗi đau khổ của tôi",
+      "C": "Riêng phần tôi thì làm một cái nhà nho nhỏ, nơi có non xanh nước biếc để câu cá, trồng hoa, sớm chiều làm bạn với các cụ già hái củi, em trẻ chăn trâu, không dính líu gì với vòng danh lợi",
+      "D": "Đối với những người có thói hư tật xấu, trừ hạng người phản lại Tổ quốc và nhân dân, ta phải giúp họ tiến bộ bằng cách làm cho cái phần thiện trong con người nảy nở để đẩy lùi cái ác, chứ không phải đập cho tơi bời"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #41",
+     "id": "tthcm-TH3-75",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-41",
+     "question_id": 10824
+    },
+    {
+     "q": "Giai đoạn hình thành tư tưởng yêu nước, thương nòi của Nguyễn Ái Quốc được tính từ:",
+     "options": {
+      "A": "Trước năm 1911",
+      "B": "Năm 1911 -1920",
+      "C": "Năm 1921 - 1930"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-76",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10775
+    },
+    {
+     "q": "Giai đoạn tìm tòi con đường cứu nước, giải phóng dân tộc được tính từ:",
+     "options": {
+      "A": "1890 → 1911",
+      "B": "1911 → 1920",
+      "C": "1921 → 1930"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-77",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10776
+    },
+    {
+     "q": "Giai đoạn hình thành cơ bản tư tưởng về cách mạng Việt Nam được tính từ:",
+     "options": {
+      "A": "1911 → 1920",
+      "B": "1921 → 1930",
+      "C": "1930 → 1941"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-78",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10777
+    },
+    {
+     "q": "Trong những luận điểm sau đây, luận điểm nào thể hiện Tư tưởng dựa vào sức mình là chính?",
+     "options": {
+      "A": "Công cuộc giải phóng anh em chỉ có thể thực hiện được bằng sự nổ lực của bản thân anh em",
+      "B": "Đem sức ta mà tự giải phóng cho ta",
+      "C": "Cả a & b"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-79",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10778
+    },
+    {
+     "q": "Vấn đề dân tộc trong Tư tưởng Hồ Chí Minh trong thời đại cách mạng vô sản là vấn đề:",
+     "options": {
+      "A": "Dân tộc nói chung",
+      "B": "Dân tộc học",
+      "C": "Dân tộc thuộc địa"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-80",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10779
+    },
+    {
+     "q": "Thực chất vấn đề dân tộc thuộc địa trong Tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đấu tranh giải phóng dân tộc khỏi sự áp bức,thống trị của nước ngoài, giành độc lập dân tộc, thành lập nhà nước dân tộc độc lập, và đưa đất nước phát triển theo xu thế thời đại",
+      "B": "Đòi quyền tự do dân chủ tối thiểu cho nhân dân",
+      "C": "Bình đẳng dân tộc"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-81",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10780
+    },
+    {
+     "q": "Nội dung cơ bản của Bản Yêu sách gồm 8 điểm do Nguyễn Ái Quốc gửi đến hội nghị Véc-xây (Pháp) đề cập vấn đề:",
+     "options": {
+      "A": "Đòi quyền tự do tối thiểu cho nhân dân",
+      "B": "Đòi quyền bình đẳng pháp lý cho nhân dân",
+      "C": "Cả a & b"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-82",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10781
+    },
+    {
+     "q": "Theo Hồ Chí Minh độc lập tự do là?",
+     "options": {
+      "A": "Quyền thiêng liêng của tất cả các dân tộc",
+      "B": "Quyền bất khả xâm phạm của tất cả các dân tộc",
+      "C": "Quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-83",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10782
+    },
+    {
+     "q": "Vấn đề dân tộc trong Tư tưởng Hồ Chí Minh là sự kết hợp nhuần nhuyễn:",
+     "options": {
+      "A": "Dân với giai cấp",
+      "B": "Độc lập dân tộc và CNXH",
+      "C": "Chủ nghĩa yêu nước với chủ nghĩa thực tế",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-84",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10783
+    },
+    {
+     "q": "Hồ Chí Minh là người đấu tranh đòi quyền độc lập cho:",
+     "options": {
+      "A": "Dân tộc Việt Nam",
+      "B": "Các dân tộc thuộc địa phương đông",
+      "C": "Dân tộc Việt Nam và tất cả các dân tộc bị áp bức trên thế giới"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-85",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10784
+    },
+    {
+     "q": "Theo Hồ Chí Minh Cách mạng giải phóng dân tộc phải:",
+     "options": {
+      "A": "Đi theo con đường của các bậc tiền bối Việt Nam",
+      "B": "Đi theo con đường cách mạng Pháp-Mỹ",
+      "C": "Đi theo con đường cách mạng vô sản"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-86",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10785
+    },
+    {
+     "q": "Cách mạng giải phóng dân tộc muốn thắng lợi phải:",
+     "options": {
+      "A": "Có tổ chức đoàn thể lãnh đạo",
+      "B": "Có Đảng của giai cấp công nhân lãnh đạo",
+      "C": "Có một cá nhân suất sắc lãnh đạo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-87",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10786
+    },
+    {
+     "q": "Cách mạng giải phóng dân tộc là sự nghiệp đoàn kết của:",
+     "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Giai cấp công nhân và nông dân",
+      "C": "Toàn dân trên cơ sở liên minh công nông"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-88",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10787
+    },
+    {
+     "q": "Cách mạng giải phóng dân tộc muốn giành được thắng lợi phải:",
+     "options": {
+      "A": "Tiến hành chủ động và sáng tạo",
+      "B": "Dựa vào sự thắng lợi của cách mạng ở các nước thuộc địa khác",
+      "C": "Dựa vào sự thắng lợi của cách mạng vô sản ở chính quốc"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-89",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10788
+    },
+    {
+     "q": "Trong Tư tưởng Hồ Chí Minh nhiệm vụ hàng đầu trên hết trước hết của cách mạng VN là:",
+     "options": {
+      "A": "Giải phóng dân tộc",
+      "B": "Giải phóng giai cấp",
+      "C": "Giải phóng con người"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-90",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10789
+    },
+    {
+     "q": "Thực chất của giải phóng giai cấp theo Tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Xóa hết các giai cấp bóc lột với tính cách giai cấp thống trị xã hội",
+      "B": "Tiêu diệt cá nhân những con người thuộc giai cấp bóc lột",
+      "C": "Cả a và b"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-91",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10790
+    },
+    {
+     "q": "Trong Tư tưởng Hồ Chí Minh, giải phóng con người trước hết là:",
+     "options": {
+      "A": "Giải phóng quần chúng lao động",
+      "B": "Giải phóng giai cấp công nhân",
+      "C": "Giải phóng giai cấp nông dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-92",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10791
+    },
+    {
+     "q": "Giải phóng dân tộc theo Tư tưởng Hồ Chí Minh, xét về thực chất là:",
+     "options": {
+      "A": "Đánh đổ ách áp bức, thống trị của đế quốc, thực dân giành độc lập dân tộc",
+      "B": "Giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập",
+      "C": "Đánh đổ ách áp bức thống trị của đế quốc, thực dân giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập và tự do lựa chọn con đường phát triển của dân tộc phù hợp với phát triển của xu thế thời đại"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-93",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10792
+    },
+    {
+     "q": "Các loại kẻ thù cần phải đánh đổ trong qua trình giải phóng dân tộc, giải phóng giai cấp, giải phóng con người theo Tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đế quốc, thực dân và tay sai của chúng",
+      "B": "Nghèo nàn dốt nát, lạc hậu và chủ nghĩa cá nhân với mọi hình thức",
+      "C": "Cả a và b"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-94",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10793
+    },
+    {
+     "q": "Các lực lưỡng thực hiện giải phóng dân tộc, giải phóng giai cấp, giải phóng con người theo Tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đảng Cộng sản",
+      "B": "Khối đại đoàn kết dân tộc, đoàn kết toàn dân mà nồng cốt là liên minh công – nông – chính thức",
+      "C": "Các lực lưỡng cách mạng thế giới",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-95",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10794
+    },
+    {
+     "q": "Nội dung cốt lõi của Tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Độc lập dân tộc",
+      "B": "Chủ nghĩa Xã Hội",
+      "C": "Độc lập dân tộc gắn liền với chủ nghĩa Xã hội"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-96",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10795
+    },
+    {
+     "q": "Theo Tư tưởng Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ:",
+     "options": {
+      "A": "Do giai công nhân làm chủ",
+      "B": "Giai cấp nông dân làm chủ",
+      "C": "Do nhân dân làm chủ"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-97",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10796
+    },
+    {
+     "q": "Theo Hồ Chí Minh nền kinh tế mà chúng ta xây dựng phải được tạo lập trên cơ sở:",
+     "options": {
+      "A": "Nền công nghiệp hiện đại",
+      "B": "Nền nông nghiệp hiện đại",
+      "C": "Chế độ công hữu và tư liệu sản xuất"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-98",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10797
+    },
+    {
+     "q": "Theo Hồ Chí Minh trong thời kì hóa độ, nền kinh tế phải đảm bảo cho phát triền ưu tiên là:",
+     "options": {
+      "A": "Kinh tế hợp tác xã",
+      "B": "Kinh tế tư bản tư nhân",
+      "C": "Kinh tế quốc doanh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-99",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10798
+    },
+    {
+     "q": "Theo Hồ Chí Minh muốn xây dựng chủ nghĩa xã hội, trước hết cần có:",
+     "options": {
+      "A": "Cơ sở vật chất vững chắc",
+      "B": "Con người năng động sáng tạo",
+      "C": "Con người Xã Hội Chủ Nghĩa"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #40",
+     "id": "tthcm-TH3-100",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-40",
+     "question_id": 10799
+    },
+    {
+     "q": "Các lĩnh vực chính của văn hoá theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Văn hóa giáo dục, văn hóa văn nghệ, văn hóa đời sống.",
+      "B": "Văn hoá nghệ thuật, văn hóa chính trị, văn hóa giao tiếp.",
+      "C": "Văn hoá đời sống mới, văn hóa văn nghệ, văn hóa chính trị.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-101",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10750
+    },
+    {
+     "q": "Bài hát “Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng” do nhạc sĩ nào sáng tác?",
+     "options": {
+      "A": "Phong Nhã",
+      "B": "Nguyễn Văn Hiên",
+      "C": "Trịnh Công Sơn",
+      "D": "Vũ Hoàng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-102",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10751
+    },
+    {
+     "q": "Đồng bào miền Nam được Hồ Chí Minh tặng danh hiệu: “Thành đồng Tổ quốc” vào năm nào?",
+     "options": {
+      "A": "Năm 1946",
+      "B": "Năm 1951",
+      "C": "Năm 1954",
+      "D": "Năm 1960"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-103",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10752
+    },
+    {
+     "q": "Hồ Chí Minh căn dặn: “Làm việc phải có công tâm, công đức. Mình có quyền dùng người thì phải dùng những người có tài năng, làm được việc. Chớ vì là con bầu bạn mà kéo vào chức nọ, chức kia. Chớ vì sợ mất địa vị mà dìm những kẻ có tài hơn mình, phải trung thành với Chính phủ, với đồng bào. Chớ lên mặt quan cách mạng”. Lời căn dặn trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Di chúc",
+      "B": "Đời sống mới",
+      "C": "Đường Kách mệnh",
+      "D": "Sửa đổi lối làm việc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-104",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10753
+    },
+    {
+     "q": "“Phê bình mình cũng như phê bình người phải ráo riết, triệt để, thật thà, không nể nang, không thêm bớt, phải vạch rõ ưu điểm và khuyết điểm. Đồng thời chớ dùng những lời mỉa mai, chua cay, đâm chọc. Phê bình việc làm, chứ không phê bình người”. Câu nói trên của Hồ Chí Minh chỉ cho chúng ta biết điều gì?",
+     "options": {
+      "A": "Cách thức tự phê bình và phê bình",
+      "B": "Mục đích tự phê bình và phê bình",
+      "C": "Điều kiện để đoàn kết thống nhất",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-105",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10754
+    },
+    {
+     "q": "“Đảng là trí tuệ, lương tâm, danh dự cả dân tộc và thời đại”. Hãy cho biết luận điểm trên là của ai?",
+     "options": {
+      "A": "C. Mác",
+      "B": "V.I. Lênin",
+      "C": "J. Stalin",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-106",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10755
+    },
+    {
+     "q": "Theo Hồ Chí Minh, bốn đức tính cần thiết nhất cho con người là gì?",
+     "options": {
+      "A": "Cần, kiệm, liêm, chính.",
+      "B": "Trung, trí, dũng, liêm.",
+      "C": "Lễ, trí, tín, dũng.",
+      "D": "Nhân, nghĩa, trí, tín."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-107",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10756
+    },
+    {
+     "q": "Chọn câu trả lời đúng với tư tưởng Hồ Chí Minh về vai trò của Đảng Cộng sản Việt Nam với Mặt trận dân tộc thống nhất.",
+     "options": {
+      "A": "Đảng Cộng sản Việt Nam là một thành viên của Mặt trận dân tộc thống nhất.",
+      "B": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Mặt trận dân tộc thống nhất.",
+      "C": "Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận dân tộc thống nhất."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-108",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10757
+    },
+    {
+     "q": "Hãy cho biết tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng.",
+     "options": {
+      "A": "Bản án chế độ thực dân Pháp",
+      "B": "Đường Kách mệnh",
+      "C": "Sửa đổi lối làm việc",
+      "D": "Đạo đức cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-109",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10758
+    },
+    {
+     "q": "“Không sợ thiếu, chỉ sợ không công bằng Không sợ nghèo, chỉ sợ lòng dân không yên” Câu nói trên của Hồ Chí Minh được ra đời năm nào?",
+     "options": {
+      "A": "Năm 1944",
+      "B": "Năm 1966",
+      "C": "Năm 1967",
+      "D": "Năm 1969"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-110",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10759
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh đạo đức có vai trò như thế nào trong đời sống xã hội?",
+     "options": {
+      "A": "Đạo đức là gốc, là nền tảng của người cách mạng, vũ khí sắc bén trong cuộc đấu tranh cách mạng.",
+      "B": "Đạo đức là thước đo lòng cao thượng của con người.",
+      "C": "Đạo đức là nhân tố tạo nên sức hấp dẫn của chủ nghĩa xã hội.",
+      "D": "Cả a, b và c."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-111",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10760
+    },
+    {
+     "q": "Vấn đề đạo đức được Hồ Chí Minh xem xét như thế nào?",
+     "options": {
+      "A": "Đối với mọi đối tượng",
+      "B": "Trên mọi lĩnh vực, mọi phạm vi",
+      "C": "Trong cả ba mối quan hệ chủ yếu của mỗi người - đối với mình, đối với người, đối với việc",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-112",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10761
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, phẩm chất đạo đức quan trọng nhất, bao trùm nhất của con người Việt Nam mới là gì?",
+     "options": {
+      "A": "Trung với nước, hiếu với dân",
+      "B": "Yêu thương con người",
+      "C": "Cần, kiệm, liêm, chính, chí công vô tư",
+      "D": "Tinh thần quốc tế trong sáng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-113",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10762
+    },
+    {
+     "q": "Thế nào là “Trung với nước” theo tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tuyệt đối trung thành với sự nghiệp dựng nước và giữ nước",
+      "B": "Trung thành với con đường đi lên chủ nghĩa xã hội của đất nước",
+      "C": "Suốt đời phấn đấu cho Đảng, cho cách mạng",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-114",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10763
+    },
+    {
+     "q": "Biểu hiện của “Hiếu với dân” theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Thương dân, tin dân, phục vụ nhân dân hết lòng",
+      "B": "Phải làm theo tất cả những điều dạy bảo của dân",
+      "C": "Trước tiên phải phụng dưỡng tốt cho cha mẹ",
+      "D": "Hiểu dân, lấy dân làm gốc, làm theo dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-115",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10764
+    },
+    {
+     "q": "Theo Hồ Chí Minh “Chính” được thể hiện qua những mối quan hệ nào?",
+     "options": {
+      "A": "Quan hệ gia đình, làng xã, quốc gia",
+      "B": "Quan hệ với mình, với người, với việc",
+      "C": "Quan hệ với đồng bào, đồng chí, anh em",
+      "D": "Quan hệ với mình, với việc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-116",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10765
+    },
+    {
+     "q": "Theo Hồ Chí Minh để xây dựng nền tảng đạo đức mới cần phải dựa trên những nguyên tắc?",
+     "options": {
+      "A": "Lập trường dân chủ tư sản",
+      "B": "Lập trường dân tộc chủ nghĩa",
+      "C": "Lập trường giai cấp công nhân",
+      "D": "Lập trường yêu nước"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-117",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10766
+    },
+    {
+     "q": "Nguyên tắc cơ bản để xây dựng nền đạo đức mới theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Nói đi đôi với làm, nêu gương về đạo đức",
+      "B": "Xây đi đôi với chống",
+      "C": "Tu dưỡng đạo đức suốt đời",
+      "D": "Cả a, b và c"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-118",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10767
+    },
+    {
+     "q": "Phong trào “Ba xây, ba chống” theo tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Xây dựng kinh tế, chính trị, xã hội; chống giặc đói, giặc dốt và giặc ngoại xâm.",
+      "B": "Xây dựng ý thức trách nhiệm, xây dựng đạo đức mới và nếp sống mới; chống tham ô, lãng phí, quan liêu.",
+      "C": "Nâng cao ý thức trách nhiệm, tăng cường quản lý kinh tế - tài chính, cải tiến kĩ thuật; chống tham ô, lãng phí, quan liêu."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-119",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10768
+    },
+    {
+     "q": "Hãy cho biết động lực bao trùm của chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh.",
+     "options": {
+      "A": "Con người",
+      "B": "Kinh tế",
+      "C": "Dân chủ",
+      "D": "Tiến bộ, công bằng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-120",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10769
+    },
+    {
+     "q": "“Tham ô, lãng phí và bệnh quan liêu, dù cố ý hay không cũng là bạn đồng minh của thực dân phong kiến. Nó làm hỏng tinh thần trong sạch và ý chí khắc khổ của cán bộ ta, nó phá hoại đạo đức cách mạng của ta là cần, kiệm, liêm, chính”. Câu nói trên của Hồ Chí Minh được ra đời trong hoàn cảnh nào?",
+     "options": {
+      "A": "Buổi ra mắt Đảng Lao động Việt Nam",
+      "B": "Lời kêu gọi toàn quốc kháng chiến",
+      "C": "Bài nói nhân dịp phát động phong trào tăng gia sản xuất và thực hành tiết kiệm",
+      "D": "Phát động chống nạn thất học"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-121",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10770
+    },
+    {
+     "q": "“Mục đích của Đảng Lao Động Việt Nam có thể gồm trong tám chữ là: Đoàn kết toàn dân, phụng sự Tổ quốc”.Câu nói trên của Hồ Chí Minh ra đời vào thời gian và hoàn cảnh nào?",
+     "options": {
+      "A": "Tháng 10/1950, tổng kết chiến dịch Biên Giới.",
+      "B": "Ngày 3/3/1951, tại buổi ra mắt của Đảng Lao động Việt Nam.",
+      "C": "Ngày 19/9/1954, khi thăm đền Hùng, Phú Thọ.",
+      "D": "Ngày 3/3/1960, kết thúc Đại hội III của Đảng Lao động Việt Nam."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-122",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10771
+    },
+    {
+     "q": "Một nhà nước pháp quyền có hiệu lược pháp lý mạnh mẽ theo tư tưởng Hồ Chí Minh phải là:",
+     "options": {
+      "A": "Một nhà nước hợp hiến",
+      "B": "Một nhà nước thống nhất, có quyền quốc gia",
+      "C": "Một nhà nuón cùa dân, do dân, vì dân",
+      "D": "Một nhà nước không có tiêu cực, không có đặc quyền, đặc lợi"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-123",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10772
+    },
+    {
+     "q": "Theo tư trưởng Hồ Chí Minh, luận điểm đảng cộng sản Việt Nam là “Đảng của giai cấp công nhân, đồng thời là đảng của dân tộc Việt Nam.” Nhằm:",
+     "options": {
+      "A": "Xác định vị trí thế cầm quyền của đảng",
+      "B": "Xác định bản chất giai cấp của đảng",
+      "C": "Xá định chức năng của đảng",
+      "D": "Xác định vai trò lãnh đạo của đảng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-124",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10773
+    },
+    {
+     "q": "Một trong những truyền thống tốt đẹp của tư tưởng và văn hóa Việt Nam được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
+     "options": {
+      "A": "Chủ Nghĩa yêu nước Việt Nam",
+      "B": "Những mặt tích cực của Nho Giáo",
+      "C": "Tư tưởng vị tha của Phật Giáo"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
+     "id": "tthcm-TH3-125",
+     "exam_slug": "thi-thu-trac-nghiem-on-tap-mon-tu-tuong-ho-chi-minh-online-de-39",
+     "question_id": 10774
     }
    ]
   }
