@@ -13,6 +13,9 @@ function getScoresFile(subject) {
   if (s === "pldc") {
     return path.join(__dirname, "scores_pldc.json");
   }
+  if (s === "tthcm") {
+    return path.join(__dirname, "scores_tthcm.json");
+  }
   const lsdFile = path.join(__dirname, "scores_lsd.json");
   const oldFile = path.join(__dirname, "scores.json");
   if (!fs.existsSync(lsdFile) && fs.existsSync(oldFile)) {

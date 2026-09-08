@@ -4,19 +4,22 @@
 
   /* ---------- Data sources ---------- */
   var LSD_DATA = window.QUIZ_DATA || { chapters: [] };
+  var TTHCM_DATA = window.TTHCM_DATA || { chapters: [] };
   var LSD_ESSAY_DATA = window.ESSAY_DATA || { questions: [] };
   var PLDC_DATA = window.PLDC_DATA || { trac_nghiem: [], dung_sai: [], qppl: [], thua_ke: [] };
 
   /* ---------- State ---------- */
   var SUBJ_KEY = "last_selected_subject";
   var currentSubject = localStorage.getItem(SUBJ_KEY) || "lsd";
-  if (currentSubject !== "lsd" && currentSubject !== "pldc") currentSubject = "lsd";
+  if (currentSubject !== "lsd" && currentSubject !== "pldc" && currentSubject !== "tthcm") currentSubject = "lsd";
 
   var LSD_STORE_KEY = "lsd_quiz_results_v2";
+  var TTHCM_STORE_KEY = "tthcm_quiz_results_v1";
   var LSD_ESSAY_KEY = "lsd_essay_learned_v1";
   var PLDC_STORE_KEY = "pldc_quiz_results_v1";
   var PNAME_KEY = "lsd_player_name";
   var LSD_NOTES_KEY = "lsd_notes_v1";
+  var TTHCM_NOTES_KEY = "tthcm_notes_v1";
   var PLDC_NOTES_KEY = "pldc_notes_v1";
   var SHUFFLE_KEY = "quiz_shuffle_v1";
   var LABELS = ["A", "B", "C", "D", "E", "F", "G", "H"];
@@ -99,8 +102,14 @@
   function saveResults(key, r) {
     try { localStorage.setItem(key, JSON.stringify(r)); } catch (e) {}
   }
-  function getNotesStore(subj){ return subj==="lsd" ? lsdNotes : pldcNotes; }
-  function getNotesKey(subj){ return subj==="lsd" ? LSD_NOTES_KEY : PLDC_NOTES_KEY; }
+  function getNotesStore(subj){
+    if (subj === "tthcm") return tthcmNotes;
+    return subj === "lsd" ? lsdNotes : pldcNotes;
+  }
+  function getNotesKey(subj){
+    if (subj === "tthcm") return TTHCM_NOTES_KEY;
+    return subj === "lsd" ? LSD_NOTES_KEY : PLDC_NOTES_KEY;
+  }
   function saveNote(subj, qid, text){
     var store = getNotesStore(subj);
     if (text && text.trim()) store[qid]=text;
@@ -134,9 +143,11 @@
   }
 
   var lsdResults = loadResults(LSD_STORE_KEY);
+  var tthcmResults = loadResults(TTHCM_STORE_KEY);
   var pldcResults = loadResults(PLDC_STORE_KEY);
   var essayLearned = loadResults(LSD_ESSAY_KEY);
   var lsdNotes = loadResults(LSD_NOTES_KEY);
+  var tthcmNotes = loadResults(TTHCM_NOTES_KEY);
   var pldcNotes = loadResults(PLDC_NOTES_KEY);
   var playerName = "";
   try { playerName = localStorage.getItem(PNAME_KEY) || ""; } catch (e) {}
@@ -144,8 +155,10 @@
   var currentStreak = 0;
   var prevStreak = 0;
   var lastLsdRankKey = null;
+  var lastTthcmRankKey = null;
   var lastPldcRankKey = null;
   var lastUploadedLsd = -1;
+  var lastUploadedTthcm = -1;
   var lastUploadedPldc = -1;
   var lastShownRank = null;
   var lastShownScore = 0;
@@ -182,6 +195,13 @@
   var currentView = null; // { type: 'lsd_bai', ci: 0 } or { type: 'pldc_tn', ci: 0 } etc.
   var qnavCells = [];
 
+  /* ---------- Chapters-subject helpers (LSD & TTHCM share the chapters path) ---------- */
+  function chapData(){ return currentSubject === "tthcm" ? TTHCM_DATA : LSD_DATA; }
+  function chapResults(){ return currentSubject === "tthcm" ? tthcmResults : lsdResults; }
+  function chapStoreKey(){ return currentSubject === "tthcm" ? TTHCM_STORE_KEY : LSD_STORE_KEY; }
+  function chapSubj(){ return currentSubject === "tthcm" ? "tthcm" : "lsd"; }
+  function subjName(s){ return s === "lsd" ? "Lịch sử Đảng" : (s === "tthcm" ? "Tư tưởng HCM" : "Pháp luật đại cương"); }
+
   /* ---------- DOM elements ---------- */
   var tree = document.getElementById("tree");
   var content = document.getElementById("content");
@@ -195,6 +215,7 @@
   var brandTitle = document.getElementById("brandTitle");
   var brandSub = document.getElementById("brandSub");
   var btnSubjectLSD = document.getElementById("btnSubjectLSD");
+  var btnSubjectTTHCM = document.getElementById("btnSubjectTTHCM");
   var btnSubjectPLDC = document.getElementById("btnSubjectPLDC");
   var dashModal = document.getElementById("dashModal");
   var dashBody = document.getElementById("dashBody");
@@ -388,10 +409,10 @@
 
   function computeRankLSD() {
     var correct = 0, total = 0;
-    LSD_DATA.chapters.forEach(function (ch) {
+    chapData().chapters.forEach(function (ch) {
       (ch.questions || []).forEach(function (q) {
         total++;
-        if (countsForRank(lsdResults[q.id])) correct++;
+        if (countsForRank(chapResults()[q.id])) correct++;
       });
     });
     var currentRank = LSD_RANKS[0];
@@ -429,14 +450,15 @@
   }
 
   function updateRank() {
-    var rInfo = currentSubject === "lsd" ? computeRankLSD() : computeRankPLDC();
-    var lastKey = currentSubject === "lsd" ? lastLsdRankKey : lastPldcRankKey;
+    var rInfo = currentSubject === "pldc" ? computeRankPLDC() : computeRankLSD();
+    var lastKey = currentSubject === "lsd" ? lastLsdRankKey : (currentSubject === "tthcm" ? lastTthcmRankKey : lastPldcRankKey);
 
     if (lastKey && lastKey !== rInfo.current.key) {
       showRankUpAnim(rInfo.current, rInfo.correct);
       playRankUp(parseInt(rInfo.current.key, 10));
     }
     if (currentSubject === "lsd") lastLsdRankKey = rInfo.current.key;
+    else if (currentSubject === "tthcm") lastTthcmRankKey = rInfo.current.key;
     else lastPldcRankKey = rInfo.current.key;
     lastShownRank = rInfo.current;
     lastShownScore = rInfo.correct;
@@ -476,10 +498,11 @@
 
   function uploadScore() {
     if (!playerName) return;
-    var rInfo = currentSubject === "lsd" ? computeRankLSD() : computeRankPLDC();
-    var lastUp = currentSubject === "lsd" ? lastUploadedLsd : lastUploadedPldc;
+    var rInfo = currentSubject === "pldc" ? computeRankPLDC() : computeRankLSD();
+    var lastUp = currentSubject === "lsd" ? lastUploadedLsd : (currentSubject === "tthcm" ? lastUploadedTthcm : lastUploadedPldc);
     if (rInfo.correct === lastUp) return;
     if (currentSubject === "lsd") lastUploadedLsd = rInfo.correct;
+    else if (currentSubject === "tthcm") lastUploadedTthcm = rInfo.correct;
     else lastUploadedPldc = rInfo.correct;
 
     try {
@@ -499,13 +522,23 @@
     if (subj === "lsd") {
       btnSubjectLSD.classList.add("active");
       btnSubjectPLDC.classList.remove("active");
+      if (btnSubjectTTHCM) btnSubjectTTHCM.classList.remove("active");
       brandMark.textContent = "ĐCSVN";
       brandTitle.textContent = "Lịch sử Đảng";
       brandSub.textContent = "Trắc nghiệm & Tự luận";
       renderLsdModeTabs();
+    } else if (subj === "tthcm") {
+      if (btnSubjectTTHCM) btnSubjectTTHCM.classList.add("active");
+      btnSubjectLSD.classList.remove("active");
+      btnSubjectPLDC.classList.remove("active");
+      brandMark.textContent = "TTHCM";
+      brandTitle.textContent = "Tư tưởng Hồ Chí Minh";
+      brandSub.textContent = "Trắc nghiệm 10 Bài + Tổng hợp";
+      renderTthcmModeTabs();
     } else {
       btnSubjectPLDC.classList.add("active");
       btnSubjectLSD.classList.remove("active");
+      if (btnSubjectTTHCM) btnSubjectTTHCM.classList.remove("active");
       brandMark.textContent = "PLDC";
       brandTitle.textContent = "Pháp luật đại cương";
       brandSub.textContent = "Trắc nghiệm & Tình huống";
@@ -537,6 +570,18 @@
       renderLsdModeTabs();
       renderTree();
       selectLsdEssay();
+      closeSidebarMobile();
+    };
+  }
+
+  function renderTthcmModeTabs() {
+    sidebarModeTabs.innerHTML =
+      "<button id='tabTthcmTN' class='mode-tab active'>🎯 Trắc nghiệm</button>";
+
+    document.getElementById("tabTthcmTN").onclick = function () {
+      renderTthcmModeTabs();
+      renderTree();
+      selectLsdBai(0);
       closeSidebarMobile();
     };
   }
@@ -589,8 +634,8 @@
   /* ---------- Render Tree Sidebar ---------- */
   function renderTree() {
     tree.innerHTML = "";
-    if (currentSubject === "lsd") {
-      if (lsdMode === "tu_luan") {
+    if (currentSubject === "lsd" || currentSubject === "tthcm") {
+      if (currentSubject === "lsd" && lsdMode === "tu_luan") {
         var b = document.createElement("button");
         b.className = "lesson-btn active";
         var count = 0;
@@ -601,11 +646,11 @@
         tree.appendChild(b);
         return;
       }
-      LSD_DATA.chapters.forEach(function (ch, ci) {
+      chapData().chapters.forEach(function (ch, ci) {
         var total = 0, done = 0, correct = 0;
         ch.questions.forEach(function (q) {
           total++;
-          var r = lsdResults[q.id];
+          var r = chapResults()[q.id];
           if (r) { done++; if (countsForRank(r)) correct++; }
         });
         var b = document.createElement("button");
@@ -700,7 +745,7 @@
 
       var bWe = document.getElementById("btnWelcomeEssay");
       if (bWe) bWe.onclick = selectLsdEssay;
-    } else {
+    } else if (currentSubject === "pldc") {
       welcome.innerHTML =
         '<div class="welcome-essay-banner" id="btnWelcomePLDC">' +
           '<div class="web-content">' +
@@ -722,6 +767,29 @@
 
       var bWp = document.getElementById("btnWelcomePLDC");
       if (bWp) bWp.onclick = function () { selectPldcTN(0); };
+    } else {
+      welcome.innerHTML =
+        '<div class="welcome-essay-banner" id="btnWelcomeTTHCM">' +
+          '<div class="web-content">' +
+            '<span class="web-tag">📕 Môn học Tư tưởng Hồ Chí Minh</span>' +
+            '<h2>🎯 675 Câu trắc nghiệm 10 Bài HAUI + Đề tổng hợp</h2>' +
+            '<p>Ôn theo từng Bài (Bài 1–10) hoặc cày Đề tổng hợp. Mỗi câu có đáp án và giải thích chi tiết.</p>' +
+          '</div>' +
+          '<button class="ghost-btn web-btn">Vào ôn Trắc nghiệm ngay →</button>' +
+        '</div>' +
+        '<h1>Ôn tập Tư tưởng Hồ Chí Minh</h1>' +
+        '<p>Trắc nghiệm ABCD chia theo 10 Bài của HAUI và Đề tổng hợp. Chọn đáp án để nhận phản hồi: ' +
+        '<span class="tag ok">xanh</span> kèm giải thích khi đúng, <span class="tag bad">đỏ</span> kèm gợi ý khi sai.</p>' +
+        '<ul class="welcome-tips">' +
+          '<li>📕 <b>Học theo Bài:</b> Bài 1–10 bám sát slide HAUI, từ Khái niệm đến Công nghiệp hoá.</li>' +
+          '<li>🟩 Chọn đúng → tô xanh &amp; giải thích lý do.</li>' +
+          '<li>🟥 Chọn sai → tô đỏ &amp; hiện gợi ý + đáp án đúng.</li>' +
+          '<li>📊 Mở <b>Thống kê</b> để xem kết quả, tỉ lệ đúng theo bài.</li>' +
+          '<li>💾 Tiến độ lưu tự động trên trình duyệt này.</li>' +
+        '</ul>';
+
+      var bWt = document.getElementById("btnWelcomeTTHCM");
+      if (bWt) bWt.onclick = function () { selectLsdBai(0); };
     }
   }
 
@@ -756,7 +824,7 @@
 
   function renderLsdBai(ci) {
     content.innerHTML = "";
-    var ch = LSD_DATA.chapters[ci];
+    var ch = chapData().chapters[ci];
     if (!ch) return;
 
     var h = document.createElement("div");
@@ -774,8 +842,8 @@
     content.appendChild(toolbarLsd);
 
     ch.questions.forEach(function (q, qi) {
-      var card = createQuestionCard(q, qi, "lsd", function (optKey) {
-        handleAnswer(q, optKey, "lsd", function () {
+      var card = createQuestionCard(q, qi, chapSubj(), function (optKey) {
+        handleAnswer(q, optKey, chapSubj(), function () {
           updateLsdProgress(ci);
           refreshLsdQnav(ci);
         });
@@ -785,7 +853,7 @@
   }
 
   function renderLsdQnav(ci) {
-    var ch = LSD_DATA.chapters[ci];
+    var ch = chapData().chapters[ci];
     if (!ch) return;
     qnavGrid.innerHTML = "";
     qnavCells = [];
@@ -793,7 +861,7 @@
 
     ch.questions.forEach(function (q, qi) {
       var cell = document.createElement("div");
-      var r = lsdResults[q.id];
+      var r = chapResults()[q.id];
       cell.className = "qnav-cell" + (r ? (r.status === "correct" ? " done" : " miss") : "");
       cell.textContent = qi + 1;
       cell.onclick = function () {
@@ -806,22 +874,22 @@
   }
 
   function refreshLsdQnav(ci) {
-    var ch = LSD_DATA.chapters[ci];
+    var ch = chapData().chapters[ci];
     if (!ch) return;
     ch.questions.forEach(function (q, qi) {
       var cell = qnavCells[qi];
       if (!cell) return;
-      var r = lsdResults[q.id];
+      var r = chapResults()[q.id];
       cell.className = "qnav-cell" + (r ? (r.status === "correct" ? " done" : " miss") : "");
     });
   }
 
   function updateLsdProgress(ci) {
-    var ch = LSD_DATA.chapters[ci];
+    var ch = chapData().chapters[ci];
     if (!ch) return;
     var total = ch.questions.length, correct = 0, done = 0;
     ch.questions.forEach(function (q) {
-      var r = lsdResults[q.id];
+      var r = chapResults()[q.id];
       if (r) { done++; if (r.status === "correct") correct++; }
     });
     if (lessonProgress) {
@@ -1037,12 +1105,12 @@
     updateRank();
   }
   function clearLsdChapter(ci) {
-    var ch = LSD_DATA.chapters[ci];
+    var ch = chapData().chapters[ci];
     if (!ch) return;
     askClearWithShuffle("Xóa toàn bộ đáp án đã làm trong bài này?", function () {
-      ch.questions.forEach(function(q){ delete lsdResults[q.id]; });
+      ch.questions.forEach(function(q){ delete chapResults()[q.id]; });
       shuffleQuestions(ch.questions);
-      saveResults(LSD_STORE_KEY, lsdResults);
+      saveResults(chapStoreKey(), chapResults());
       currentStreak = 0; prevStreak = 0; updateCombo();
       renderLsdBai(ci);
       renderLsdQnav(ci);
@@ -1051,9 +1119,9 @@
       updateRank();
       showToast("Đã xóa & đảo đáp án bài này 🔀");
     }, function () {
-      ch.questions.forEach(function(q){ delete lsdResults[q.id]; });
+      ch.questions.forEach(function(q){ delete chapResults()[q.id]; });
       unshuffleQuestions(ch.questions);
-      saveResults(LSD_STORE_KEY, lsdResults);
+      saveResults(chapStoreKey(), chapResults());
       currentStreak = 0; prevStreak = 0; updateCombo();
       renderLsdBai(ci);
       renderLsdQnav(ci);
@@ -1480,7 +1548,7 @@
     var fbBox = document.createElement("div");
     fbBox.className = "feedback";
 
-    var store = subj === "lsd" ? lsdResults : pldcResults;
+    var store = subj === "lsd" ? lsdResults : (subj === "tthcm" ? tthcmResults : pldcResults);
     var r = store[q.id];
 
     var btnMap = {};
@@ -1509,9 +1577,9 @@
   }
 
   function handleAnswer(q, optKey, subj, onDone) {
-    var store = subj === "lsd" ? lsdResults : pldcResults;
+    var store = subj === "lsd" ? lsdResults : (subj === "tthcm" ? tthcmResults : pldcResults);
     var isCorrect = (optKey === getCorrectDisplayKey(q));
-    var storeKey = subj === "lsd" ? LSD_STORE_KEY : PLDC_STORE_KEY;
+    var storeKey = subj === "lsd" ? LSD_STORE_KEY : (subj === "tthcm" ? TTHCM_STORE_KEY : PLDC_STORE_KEY);
 
     var prev = store[q.id] || {};
     store[q.id] = {
@@ -1632,14 +1700,16 @@
 
   function updateLbTabs() {
     var btnLsd = document.getElementById("btnLbLsd");
+    var btnTthcm = document.getElementById("btnLbTthcm");
     var btnPldc = document.getElementById("btnLbPldc");
     if (btnLsd) btnLsd.classList.toggle("active", activeLbSubj === "lsd");
+    if (btnTthcm) btnTthcm.classList.toggle("active", activeLbSubj === "tthcm");
     if (btnPldc) btnPldc.classList.toggle("active", activeLbSubj === "pldc");
   }
 
   function fetchLeaderboard(subj) {
     var body = document.getElementById("lbBody");
-    body.innerHTML = "<p style='color:var(--ink-soft)'>Đang tải bảng xếp hạng " + (subj === "lsd" ? "Lịch sử Đảng" : "Pháp luật đại cương") + "…</p>";
+    body.innerHTML = "<p style='color:var(--ink-soft)'>Đang tải bảng xếp hạng " + subjName(subj) + "…</p>";
 
     fetch("/api/leaderboard?subject=" + subj)
       .then(function (r) { return r.json(); })
@@ -1648,7 +1718,7 @@
           body.innerHTML = "<p style='color:var(--ink-soft)'>Chưa có dữ liệu bảng xếp hạng môn này. Hãy làm bài để lên top!</p>";
           return;
         }
-        var ranksLadder = subj === "lsd" ? LSD_RANKS : PLDC_RANKS;
+        var ranksLadder = subj === "pldc" ? PLDC_RANKS : LSD_RANKS;
         function getRk(score) {
           var cur = ranksLadder[0];
           for (var i = 0; i < ranksLadder.length; i++) {
@@ -1673,17 +1743,7 @@
   /* ---------- Dashboard Modal ---------- */
   function openDashboard() {
     dashModal.classList.remove("hidden");
-    if (currentSubject === "lsd") {
-      var rInfo = computeRankLSD();
-      dashBody.innerHTML =
-        "<h3>📊 Tiến độ Lịch sử Đảng</h3>" +
-        "<div class='stat-grid'>" +
-        "<div class='stat'><div class='n'>" + rInfo.correct + "</div><div class='l'>Câu đúng</div></div>" +
-        "<div class='stat'><div class='n'>" + rInfo.total + "</div><div class='l'>Tổng câu</div></div>" +
-        "<div class='stat'><div class='n'>" + (rInfo.total ? Math.round((rInfo.correct / rInfo.total) * 100) : 0) + "%</div><div class='l'>Hoàn thành</div></div>" +
-        "</div>" +
-        "<p>Hạng hiện tại: <b>" + rInfo.current.name + "</b></p>";
-    } else {
+    if (currentSubject === "pldc") {
       var rInfoP = computeRankPLDC();
       dashBody.innerHTML =
         "<h3>📊 Tiến độ Pháp luật đại cương</h3>" +
@@ -1693,17 +1753,27 @@
         "<div class='stat'><div class='n'>" + (rInfoP.total ? Math.round((rInfoP.correct / rInfoP.total) * 100) : 0) + "%</div><div class='l'>Hoàn thành</div></div>" +
         "</div>" +
         "<p>Hạng hiện tại: <b>" + rInfoP.current.name + "</b></p>";
+    } else {
+      var rInfo = computeRankLSD();
+      dashBody.innerHTML =
+        "<h3>📊 Tiến độ " + subjName(currentSubject) + "</h3>" +
+        "<div class='stat-grid'>" +
+        "<div class='stat'><div class='n'>" + rInfo.correct + "</div><div class='l'>Câu đúng</div></div>" +
+        "<div class='stat'><div class='n'>" + rInfo.total + "</div><div class='l'>Tổng câu</div></div>" +
+        "<div class='stat'><div class='n'>" + (rInfo.total ? Math.round((rInfo.correct / rInfo.total) * 100) : 0) + "%</div><div class='l'>Hoàn thành</div></div>" +
+        "</div>" +
+        "<p>Hạng hiện tại: <b>" + rInfo.current.name + "</b></p>";
     }
   }
 
   /* ---------- Rank modal ---------- */
   function openRankModal() {
-    var ranks = currentSubject === "lsd" ? LSD_RANKS : PLDC_RANKS;
-    var rInfo = currentSubject === "lsd" ? computeRankLSD() : computeRankPLDC();
+    var ranks = currentSubject === "pldc" ? PLDC_RANKS : LSD_RANKS;
+    var rInfo = currentSubject === "pldc" ? computeRankPLDC() : computeRankLSD();
     var modal = document.getElementById("rankModal");
     var body = document.getElementById("rankBody");
     body.innerHTML =
-      "<p style='margin:0 0 12px;color:var(--ink-soft)'>Môn hiện tại: <b>" + (currentSubject === "lsd" ? "Lịch sử Đảng" : "Pháp luật đại cương") + "</b></p>" +
+      "<p style='margin:0 0 12px;color:var(--ink-soft)'>Môn hiện tại: <b>" + subjName(currentSubject) + "</b></p>" +
       "<div class='rank-list'>" +
       ranks.map(function (rk) {
         var isCur = (rk.key === rInfo.current.key) ? " cur" : "";
@@ -1747,6 +1817,7 @@
 
   /* ---------- Wire top events & Initialization ---------- */
   btnSubjectLSD.onclick = function () { setSubject("lsd"); };
+  if (btnSubjectTTHCM) btnSubjectTTHCM.onclick = function () { setSubject("tthcm"); };
   btnSubjectPLDC.onclick = function () { setSubject("pldc"); };
 
   document.getElementById("btnDashboard").onclick = openDashboard;
@@ -1769,6 +1840,14 @@
       fetchLeaderboard("lsd");
     };
   }
+  var btnLbTthcm = document.getElementById("btnLbTthcm");
+  if (btnLbTthcm) {
+    btnLbTthcm.onclick = function () {
+      activeLbSubj = "tthcm";
+      updateLbTabs();
+      fetchLeaderboard("tthcm");
+    };
+  }
   var btnLbPldc = document.getElementById("btnLbPldc");
   if (btnLbPldc) {
     btnLbPldc.onclick = function () {
@@ -1788,17 +1867,20 @@
         showRankUpAnim(lastShownRank, lastShownScore);
         playRankUp(parseInt(lastShownRank.key,10));
       } else {
-        var rInfo = currentSubject === "lsd" ? computeRankLSD() : computeRankPLDC();
+        var rInfo = currentSubject === "pldc" ? computeRankPLDC() : computeRankLSD();
         showRankUpAnim(rInfo.current, rInfo.correct);
       }
     };
   }
 
   document.getElementById("btnResetAll").onclick = function () {
-    if (confirm("Xóa TOÀN BỘ tiến độ môn " + (currentSubject === "lsd" ? "Lịch sử Đảng" : "Pháp luật đại cương") + "?")) {
+    if (confirm("Xóa TOÀN BỘ tiến độ môn " + subjName(currentSubject) + "?")) {
       if (currentSubject === "lsd") {
         lsdResults = {};
         saveResults(LSD_STORE_KEY, lsdResults);
+      } else if (currentSubject === "tthcm") {
+        tthcmResults = {};
+        saveResults(TTHCM_STORE_KEY, tthcmResults);
       } else {
         pldcResults = {};
         saveResults(PLDC_STORE_KEY, pldcResults);
