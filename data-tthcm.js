@@ -207,7 +207,7 @@ window.TTHCM_DATA = {
       "C": "Chủ nghĩa cá nhân.",
       "D": "Ý chí tự lực tự cường."
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "Hồ Chí Minh kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc như lòng yêu nước, tinh thần đoàn kết, ý chí tự lực tự cường. Chủ nghĩa cá nhân không phù hợp với tư tưởng Hồ Chí Minh. (trang 6)",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 1 - Đề 47",
      "id": "tthcm-B1-14",
