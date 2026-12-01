@@ -222,7 +222,7 @@ window.TTHCM_DATA = {
       "C": "Di chúc của Chủ tịch Hồ Chí Minh.",
       "D": "Hiến pháp năm 1946."
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "Ngay từ khi ra đời, Đảng Cộng sản Việt Nam đã thông qua các văn kiện làm thành Cương lĩnh chính trị đầu tiên của Đảng. Cương lĩnh này thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh về cách mạng Việt Nam. (trang 6)",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 1 - Đề 47",
      "id": "tthcm-B1-15",
@@ -1007,7 +1007,7 @@ window.TTHCM_DATA = {
       "C": "Đảng Xã hội Pháp",
       "D": "Mặt trận Bình dân Pháp"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "Hồ Chí Minh tham gia sáng lập Đảng Cộng sản Pháp, một sự kiện quan trọng trong quá trình hoạt động cách mạng của Người. (trang 27)",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 2 - Đề 50",
      "id": "tthcm-B2-28",
@@ -1277,7 +1277,7 @@ window.TTHCM_DATA = {
       "C": "Tư tưởng dùng nhân trị, đức trị để quản lý xã hội.",
       "D": "Tư tưởng về đẳng cấp xã hội."
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "Hồ Chí Minh chú ý kế thừa và đổi mới tư tưởng dùng nhân trị, đức trị để quản lý xã hội. Kế thừa và phát triển quan niệm của Nho giáo về việc xây dựng một xã hội lý tưởng trong đó công bằng, bác ái, nhân, nghĩa, trí, dũng, tín, liêm được coi trọng.",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 2 - Đề 49",
      "id": "tthcm-B2-46",
@@ -1382,7 +1382,7 @@ window.TTHCM_DATA = {
       "C": "Người sáng lập Đảng Cộng sản Việt Nam.",
       "D": "Tất cả các đáp án trên."
      },
-     "answer": "D",
+     "answer": "B",
      "explain": "Chính Hồ Chí Minh là một người đã dày công truyền bá chủ nghĩa Mác - Lênin vào phong trào công nhân và phong trào yêu nước Việt Nam, chuẩn bị về lý luận chính trị, tư tưởng và tổ chức, sáng lập Đảng Cộng sản Việt Nam.",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 2 - Đề 49",
      "id": "tthcm-B2-53",
@@ -1822,7 +1822,7 @@ window.TTHCM_DATA = {
       "C": "Làm cho nước Nam được hoàn toàn độc lập.",
       "D": "Cả A, B và C đều đúng."
      },
-     "answer": "C",
+     "answer": "D",
      "explain": "Trong Chánh cương vắn tắt của Đảng năm 1930, Hồ Chí Minh đã xác định mục tiêu chính trị của Đảng là làm cho nước Nam được hoàn toàn độc lập. (trang 2)",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 3 - Đề 52",
      "id": "tthcm-B3-27",
@@ -1880,7 +1880,7 @@ window.TTHCM_DATA = {
       "A": "Tam quyền phân lập.",
       "B": "Tam dân.",
       "C": "Dân chủ mới.",
-      "D": "Chủ nghĩa Tam Dân."
+      "D": "Chủ nghĩa dân túy."
      },
      "answer": "B",
      "explain": "Theo Hồ Chí Minh, độc lập dân tộc phải gắn với tự do của nhân dân. Người đánh giá cao học thuyết “Tam dân” của Tôn Trung Sơn về độc lập và tự do. (trang 3)",
@@ -2105,7 +2105,7 @@ window.TTHCM_DATA = {
      "question_id": 227616
     },
     {
-     "q": "Theo Hồ Chí Minh, điều gì cho thấy tính chất chung của các quy luật phát triển xã hội?",
+     "q": "Theo Hồ Chí Minh, điều gì cho thấy tính đặc thù trong sự thể hiện các quy luật phát triển xã hội?",
      "options": {
       "A": "Sự thể hiện các quy luật ở các quốc gia có sự khác biệt.",
       "B": "Các quy luật luôn bất biến và áp dụng đồng đều cho mọi quốc gia.",
@@ -3657,7 +3657,7 @@ window.TTHCM_DATA = {
       "C": "Là nhiệm vụ của toàn dân.",
       "D": "Là nhiệm vụ hàng đầu của Đảng, phải được quán triệt trong mọi lĩnh vực."
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "Đối với Hồ Chí Minh, đại đoàn kết dân tộc phải được xác định là nhiệm vụ hàng đầu của Đảng và quán triệt trong tất cả mọi lĩnh vực, từ đường lối, chủ trương, chính sách đến hoạt động thực tiễn. (trang 99)",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Chương 5 - Đề 60",
      "id": "tthcm-B7-21",
@@ -4414,7 +4414,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Xây.",
       "B": "Chống.",
-      "C": "Cả xây và chống.",
+      "C": "Không cần kết hợp xây và chống.",
       "D": "Cả xây và chống đều không đơn giản."
      },
      "answer": "D",
@@ -4817,7 +4817,7 @@ window.TTHCM_DATA = {
       "C": "Chính cương vắn tắt, sách lược vắn tắt.",
       "D": "Vi hành."
      },
-     "answer": "B",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
      "id": "tthcm-TH1-18",
@@ -4892,7 +4892,7 @@ window.TTHCM_DATA = {
       "C": "Năm 1987.",
       "D": "Năm 1990."
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #33",
      "id": "tthcm-TH1-23",
@@ -5113,7 +5113,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Ngày 19/5/1941",
       "B": "Ngày 13/8/1945",
-      "C": "Ngày 26/1/947",
+      "C": "Ngày 26/1/1946",
       "D": "Ngày 3/2/1960"
      },
      "answer": "C",
@@ -5386,7 +5386,7 @@ window.TTHCM_DATA = {
       "C": "1-11-1967",
       "D": "1-11-1968"
      },
-     "answer": "A",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #31",
      "id": "tthcm-TH1-56",
@@ -6013,7 +6013,7 @@ window.TTHCM_DATA = {
       "C": "Điều kiện để đoàn kết và thống nhất",
       "D": "Tất cả các đều trên"
      },
-     "answer": "D",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #30",
      "id": "tthcm-TH1-98",
@@ -6710,7 +6710,7 @@ window.TTHCM_DATA = {
       "C": "Dưới sự lãnh đạo của Đảng Cộng sản.",
       "D": "Cả a và b."
      },
-     "answer": "A",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #38",
      "id": "tthcm-TH2-20",
@@ -7275,7 +7275,7 @@ window.TTHCM_DATA = {
      "q": "Chủ tịch Hồ Chí Minh chỉ rõ: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước đã dẫn tới việc thành lập Đảng Cộng sản Đông Dương năm 1930 được thể hiện trong tác phẩm nào của Người?",
      "options": {
       "A": "Đường Kách mệnh.",
-      "B": "Thường thức chính trị.",
+      "B": "Ba mươi năm hoạt động của Đảng.",
       "C": "Nâng cao đạo đức cách mạng.",
       "D": "Sửa đổi lối làm việc."
      },
@@ -7439,9 +7439,9 @@ window.TTHCM_DATA = {
     {
      "q": "Năm 1930, Nguyễn Ái Quốc đã viết một tác phẩm được coi là: “Một vũ khí lợi hại của cộng sản”. Bạn hãy cho biết đó là tác phẩm nào?",
      "options": {
-      "A": "Nhật ký chìm tàu; Bản án chế độ thực dân Pháp",
+      "A": "Nhật ký chìm tàu",
       "B": "Con rồng tre",
-      "C": "Con đường dẫn tôi đến chủ nghĩa Lênin; Dân vậ",
+      "C": "Con đường dẫn tôi đến chủ nghĩa Lênin; Dân vận",
       "D": "Con đường giải phóng; Kách mệnh."
      },
      "answer": "A",
@@ -8302,7 +8302,7 @@ window.TTHCM_DATA = {
       "C": "Chính phủ tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu",
       "D": "Chúng ta phải có một Hiến pháp dân chủ"
      },
-     "answer": "D",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #43",
      "id": "tthcm-TH3-1",
@@ -8585,7 +8585,7 @@ window.TTHCM_DATA = {
       "A": "Chiến tranh đã làm thay đổi chủ nghĩa dân tộc",
       "B": "Chủ nghĩa dân tộc là động lực lớn của đất nước.",
       "C": "Dù sao thì cũng không thể cấm bổ sung “cơ sở lịch sử” của chủ nghĩa Mác bằng cách đưa thêm vào đó những tư liệu mà Mác ở thời kỳ mình không thể có được",
-      "D": "Đảng phải hết sức liên lạc với tiểu tư sản trí thức, trung nông, thanh niên, Tân Việt để kéo họ đi vào phe vô sản giai cấp. Còn đối với bọn phú nông, trung, tiểu địa chủ và tư bản An Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng, ít lâu mới làm c"
+      "D": "Đảng phải hết sức liên lạc với tiểu tư sản trí thức, trung nông, thanh niên, Tân Việt để kéo họ đi vào phe vô sản giai cấp. Còn đối với bọn phú nông, trung, tiểu địa chủ và tư bản An Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng, ít lâu mới làm cho họ đứng trung lập."
      },
      "answer": "D",
      "explain": "",
@@ -8737,7 +8737,7 @@ window.TTHCM_DATA = {
       "C": "Đảng ta là một đảng cầm quyền. Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư",
       "D": "Trong Đảng thực hành dân chủ rộng rãi để củng cố và phát triển sự đoàn kết và thống nhất của Đảng. Phải có tình đồng chí thương yêu lẫn nhau"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #42",
      "id": "tthcm-TH3-30",
@@ -8780,7 +8780,7 @@ window.TTHCM_DATA = {
       "A": "Trong chế độ dân chủ mới, có năm loại kinh tế khác nhau (1953)",
       "B": "Chúng tôi chủ trương làm cho tư bản Việt Nam phát triển. Mà chỉ có độc lập thì tư bản Việt Nam mới phát triển (1947)",
       "C": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng",
-      "D": "Nền kinh tế thịnh vượng nghĩa là các sự kinh doanh của các nhà công nghiệp, thương nghiệp thịnh vượng"
+      "D": "Chỉ tập trung phát triển duy nhất thành phần kinh tế nhà nước"
      },
      "answer": "A",
      "explain": "",
@@ -8885,7 +8885,7 @@ window.TTHCM_DATA = {
       "A": "Tôi chỉ có một ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành",
       "B": "Sau khi tôi qua đời, chớ nên tổ chức điếu phúng linh đình, để khỏi lãng phí thì giờ và tiền bạc của nhân dân",
       "C": "Lúc chúng ta nâng bát cơm mà ăn, nghĩ đến kẻ đói khổ, chúng ta không khỏi động lòng. Vậy tôi xin đề nghị với đồng bào cả nước, tôi xin thực hành trước: cứ 10 ngày nhịn ăn một bữa, mỗi tháng nhịn 3 bữa. Đem gạo đó (mỗi bữa một bơ) để cứu dân nghèo",
-      "D": "Tôi tuyệt nhiên không ham muốn công danh phú quý chút nào. Bây giờ phải gánh chức Chủ tịch là vì đồng bào ủy thác thì tôi phải gánh sức làm, cũng như một người lính vâng mệnh lệnh của quốc dân ra trước mặt trận. Bao giờ đồng bào cho tôi lui, thì tôi rấ"
+      "D": "Tôi tuyệt nhiên không ham muốn công danh phú quý chút nào. Bây giờ phải gánh chức Chủ tịch là vì đồng bào ủy thác thì tôi phải gánh sức làm, cũng như một người lính vâng mệnh lệnh của quốc dân ra trước mặt trận. Bao giờ đồng bào cho tôi lui, thì tôi rất vui lòng lui."
      },
      "answer": "A",
      "explain": "",
@@ -9536,7 +9536,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Dân với giai cấp",
       "B": "Độc lập dân tộc và CNXH",
-      "C": "Chủ nghĩa yêu nước với chủ nghĩa thực tế",
+      "C": "Chủ nghĩa yêu nước với chủ nghĩa quốc tế",
       "D": "Cả a, b, c đều đúng"
      },
      "answer": "D",
@@ -9854,7 +9854,7 @@ window.TTHCM_DATA = {
       "C": "J. Stalin",
       "D": "Hồ Chí Minh"
      },
-     "answer": "D",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
      "id": "tthcm-TH3-106",
@@ -10077,7 +10077,7 @@ window.TTHCM_DATA = {
       "C": "Bài nói nhân dịp phát động phong trào tăng gia sản xuất và thực hành tiết kiệm",
       "D": "Phát động chống nạn thất học"
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Thi thử trắc nghiệm ôn tập môn Tư tưởng Hồ Chí Minh online - Đề #39",
      "id": "tthcm-TH3-121",
