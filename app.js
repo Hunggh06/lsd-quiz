@@ -6,6 +6,7 @@
   var LSD_DATA = window.QUIZ_DATA || { chapters: [] };
   var TTHCM_DATA = window.TTHCM_DATA || { chapters: [] };
   var LSD_ESSAY_DATA = window.ESSAY_DATA || { questions: [] };
+  var TTHCM_ESSAY_DATA = window.TTHCM_ESSAY_DATA || { questions: [] };
   var PLDC_DATA = window.PLDC_DATA || { trac_nghiem: [], dung_sai: [], qppl: [], thua_ke: [] };
 
   /* ---------- State ---------- */
@@ -16,6 +17,7 @@
   var LSD_STORE_KEY = "lsd_quiz_results_v2";
   var TTHCM_STORE_KEY = "tthcm_quiz_results_v1";
   var LSD_ESSAY_KEY = "lsd_essay_learned_v1";
+  var TTHCM_ESSAY_KEY = "tthcm_essay_learned_v1";
   var PLDC_STORE_KEY = "pldc_quiz_results_v1";
   var PNAME_KEY = "lsd_player_name";
   var LSD_NOTES_KEY = "lsd_notes_v1";
@@ -146,6 +148,7 @@
   var tthcmResults = loadResults(TTHCM_STORE_KEY);
   var pldcResults = loadResults(PLDC_STORE_KEY);
   var essayLearned = loadResults(LSD_ESSAY_KEY);
+  var tthcmEssayLearned = loadResults(TTHCM_ESSAY_KEY);
   var lsdNotes = loadResults(LSD_NOTES_KEY);
   var tthcmNotes = loadResults(TTHCM_NOTES_KEY);
   var pldcNotes = loadResults(PLDC_NOTES_KEY);
@@ -191,6 +194,7 @@
   ];
 
   var lsdMode = "trac_nghiem"; // "trac_nghiem" | "tu_luan"
+  var tthcmMode = "trac_nghiem"; // "trac_nghiem" | "tu_luan"
   var pldcMode = "trac_nghiem"; // "trac_nghiem" | "dung_sai" | "qppl" | "thua_ke"
   var currentView = null; // { type: 'lsd_bai', ci: 0 } or { type: 'pldc_tn', ci: 0 } etc.
   var qnavCells = [];
@@ -200,6 +204,9 @@
   function chapResults(){ return currentSubject === "tthcm" ? tthcmResults : lsdResults; }
   function chapStoreKey(){ return currentSubject === "tthcm" ? TTHCM_STORE_KEY : LSD_STORE_KEY; }
   function chapSubj(){ return currentSubject === "tthcm" ? "tthcm" : "lsd"; }
+  function activeEssayData(){ return currentSubject === "tthcm" ? TTHCM_ESSAY_DATA : LSD_ESSAY_DATA; }
+  function activeEssayLearned(){ return currentSubject === "tthcm" ? tthcmEssayLearned : essayLearned; }
+  function activeEssayKey(){ return currentSubject === "tthcm" ? TTHCM_ESSAY_KEY : LSD_ESSAY_KEY; }
   function subjName(s){ return s === "lsd" ? "Lịch sử Đảng" : (s === "tthcm" ? "Tư tưởng HCM" : "Pháp luật đại cương"); }
 
   /* ---------- DOM elements ---------- */
@@ -533,7 +540,7 @@
       btnSubjectPLDC.classList.remove("active");
       brandMark.textContent = "TTHCM";
       brandTitle.textContent = "Tư tưởng Hồ Chí Minh";
-      brandSub.textContent = "Trắc nghiệm 10 Bài + Tổng hợp";
+      brandSub.textContent = "Trắc nghiệm & Tự luận (9 bài)";
       renderTthcmModeTabs();
     } else {
       btnSubjectPLDC.classList.add("active");
@@ -576,12 +583,21 @@
 
   function renderTthcmModeTabs() {
     sidebarModeTabs.innerHTML =
-      "<button id='tabTthcmTN' class='mode-tab active'>🎯 Trắc nghiệm</button>";
+      "<button id='tabTthcmTN' class='mode-tab " + (tthcmMode === "trac_nghiem" ? "active" : "") + "'>🎯 Trắc nghiệm</button>" +
+      "<button id='tabTthcmTL' class='mode-tab " + (tthcmMode === "tu_luan" ? "active" : "") + "'>📝 Tự luận (9 bài)</button>";
 
     document.getElementById("tabTthcmTN").onclick = function () {
+      tthcmMode = "trac_nghiem";
       renderTthcmModeTabs();
       renderTree();
       selectLsdBai(0);
+      closeSidebarMobile();
+    };
+    document.getElementById("tabTthcmTL").onclick = function () {
+      tthcmMode = "tu_luan";
+      renderTthcmModeTabs();
+      renderTree();
+      selectLsdEssay();
       closeSidebarMobile();
     };
   }
@@ -635,13 +651,18 @@
   function renderTree() {
     tree.innerHTML = "";
     if (currentSubject === "lsd" || currentSubject === "tthcm") {
-      if (currentSubject === "lsd" && lsdMode === "tu_luan") {
+      if ((currentSubject === "lsd" && lsdMode === "tu_luan") || (currentSubject === "tthcm" && tthcmMode === "tu_luan")) {
+        var eData = activeEssayData();
+        var eLearned = activeEssayLearned();
+        var eQs = eData.questions || [];
         var b = document.createElement("button");
         b.className = "lesson-btn active";
         var count = 0;
-        LSD_ESSAY_DATA.questions.forEach(function (q) { if (essayLearned[q.id]) count++; });
-        b.innerHTML = "<span class='lt'>📝 8 Câu hỏi Tự luận</span><span class='ls'>Trọng tâm Kỳ II</span>" +
-          "<span class='lp'><span class='a'>" + count + "</span>/<span>8 đã thuộc</span></span>";
+        eQs.forEach(function (q) { if (eLearned[q.id]) count++; });
+        var label = currentSubject === "tthcm" ? "📝 9 Bài Tự luận KTHP" : "📝 8 Câu hỏi Tự luận";
+        var sub = currentSubject === "tthcm" ? "Đề cương ôn tập KTHP" : "Trọng tâm Kỳ II";
+        b.innerHTML = "<span class='lt'>" + label + "</span><span class='ls'>" + sub + "</span>" +
+          "<span class='lp'><span class='a'>" + count + "</span>/<span>" + eQs.length + " đã thuộc</span></span>";
         b.onclick = selectLsdEssay;
         tree.appendChild(b);
         return;
@@ -768,28 +789,34 @@
       var bWp = document.getElementById("btnWelcomePLDC");
       if (bWp) bWp.onclick = function () { selectPldcTN(0); };
     } else {
+      var totalTthcm = 0;
+      (TTHCM_DATA.chapters || []).forEach(function (ch) { totalTthcm += (ch.questions || []).length; });
       welcome.innerHTML =
         '<div class="welcome-essay-banner" id="btnWelcomeTTHCM">' +
           '<div class="web-content">' +
-            '<span class="web-tag">📕 Môn học Tư tưởng Hồ Chí Minh</span>' +
-            '<h2>🎯 675 Câu trắc nghiệm 10 Bài HAUI + Đề tổng hợp</h2>' +
-            '<p>Ôn theo từng Bài (Bài 1–10) hoặc cày Đề tổng hợp. Mỗi câu có đáp án và giải thích chi tiết.</p>' +
+            '<span class="web-tag">🔥 Đề cương ôn tập KTHP mới cập nhật</span>' +
+            '<h2>📝 Tự luận 9 Bài (Thi KTHP) &amp; ' + totalTthcm + ' Câu Trắc nghiệm</h2>' +
+            '<p>Đầy đủ 10 Bài HAUI + Đề Tổng hợp 1–3 + Đề cương Tổng hợp Studocu (426 câu) và phần Tự luận giải chi tiết 9 bài kèm bẫy Đúng/Sai.</p>' +
           '</div>' +
-          '<button class="ghost-btn web-btn">Vào ôn Trắc nghiệm ngay →</button>' +
+          '<button class="ghost-btn web-btn">Vào ôn Tự luận ngay →</button>' +
         '</div>' +
         '<h1>Ôn tập Tư tưởng Hồ Chí Minh</h1>' +
-        '<p>Trắc nghiệm ABCD chia theo 10 Bài của HAUI và Đề tổng hợp. Chọn đáp án để nhận phản hồi: ' +
+        '<p>Trắc nghiệm ABCD gồm 10 Bài HAUI, Đề Tổng hợp và Đề cương Studocu, cùng phần Tự luận 9 bài thi KTHP. Chọn đáp án để nhận phản hồi: ' +
         '<span class="tag ok">xanh</span> kèm giải thích khi đúng, <span class="tag bad">đỏ</span> kèm gợi ý khi sai.</p>' +
         '<ul class="welcome-tips">' +
-          '<li>📕 <b>Học theo Bài:</b> Bài 1–10 bám sát slide HAUI, từ Khái niệm đến Công nghiệp hoá.</li>' +
+          '<li>📕 <b>Trắc nghiệm (' + totalTthcm + ' câu):</b> Bài 1–10 HAUI, Đề Tổng hợp 1–3 và Đề cương Tổng hợp Studocu (426 câu).</li>' +
+          '<li>📝 <b>Tự luận (9 bài KTHP):</b> Giải chi tiết từng bài, gạch đầu dòng trọng tâm, mẹo Đúng/Sai (ý a Bài 1–5, ý b Bài 6–9) &amp; liên hệ sinh viên.</li>' +
           '<li>🟩 Chọn đúng → tô xanh &amp; giải thích lý do.</li>' +
           '<li>🟥 Chọn sai → tô đỏ &amp; hiện gợi ý + đáp án đúng.</li>' +
           '<li>📊 Mở <b>Thống kê</b> để xem kết quả, tỉ lệ đúng theo bài.</li>' +
-          '<li>💾 Tiến độ lưu tự động trên trình duyệt này.</li>' +
         '</ul>';
 
       var bWt = document.getElementById("btnWelcomeTTHCM");
-      if (bWt) bWt.onclick = function () { selectLsdBai(0); };
+      if (bWt) bWt.onclick = function () {
+        tthcmMode = "tu_luan";
+        renderTthcmModeTabs();
+        selectLsdEssay();
+      };
     }
   }
 
@@ -904,29 +931,53 @@
 
   function renderLsdEssay() {
     content.innerHTML = "";
-    var qs = LSD_ESSAY_DATA.questions || [];
+    var eData = activeEssayData();
+    var eLearned = activeEssayLearned();
+    var eKey = activeEssayKey();
+    var qs = eData.questions || [];
     var container = document.createElement("div");
     container.className = "essay-container";
+
+    var info = eData.examInfo || {};
+    var isTthcm = currentSubject === "tthcm";
+    var heroBadge = isTthcm ? "ĐỀ CƯƠNG ÔN TẬP KTHP" : "ĐỀ CƯƠNG TRỌNG TÂM";
+    var heroSem = info.semester || "KỲ II NĂM HỌC 2025 - 2026";
+    var heroTitle = isTthcm
+      ? "📝 9 Bài Tự luận Tư tưởng Hồ Chí Minh (KTHP)"
+      : "📝 8 Câu hỏi Tự luận Lịch sử Đảng";
+    var heroSub = isTthcm
+      ? "Giải chi tiết đầy đủ 9 bài ôn tập KTHP (HAUI), tích hợp mẹo Đúng/Sai (ý a Bài 1–5, ý b Bài 6–9) và liên hệ thực tiễn sinh viên."
+      : "Đề cương rút gọn, gạch đầu dòng then chốt, tích hợp phân tích Đúng/Sai và liên hệ thực tế sinh viên.";
+
+    var structHtml = "";
+    if (isTthcm && Array.isArray(info.structure) && info.structure.length) {
+      structHtml = "<div style='margin-top:12px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,0.7);border:1px solid var(--line);font-size:14px;line-height:1.6'>" +
+        info.structure.map(function (st) {
+          return "<div style='margin-bottom:4px'><b>" + esc(st.part) + ":</b> " + esc(st.desc).replace(/\n/g, "<br>") + "</div>";
+        }).join("") +
+        "</div>";
+    }
 
     var hero = document.createElement("div");
     hero.className = "essay-hero";
     hero.innerHTML =
-      '<div class="essay-hero-head"><span class="essay-hero-badge">ĐỀ CƯƠNG TRỌNG TÂM</span>' +
-      '<span style="font-size:12px;color:var(--gold);font-weight:700">KỲ II NĂM HỌC 2025 - 2026</span></div>' +
-      '<h1 class="essay-hero-title">📝 8 Câu hỏi Tự luận Lịch sử Đảng</h1>' +
-      '<p class="essay-hero-sub">Đề cương rút gọn, gạch đầu dòng then chốt, tích hợp phân tích Đúng/Sai và liên hệ thực tế sinh viên.</p>';
+      '<div class="essay-hero-head"><span class="essay-hero-badge">' + esc(heroBadge) + '</span>' +
+      '<span style="font-size:12px;color:var(--gold);font-weight:700">' + esc(heroSem) + '</span></div>' +
+      '<h1 class="essay-hero-title">' + heroTitle + '</h1>' +
+      '<p class="essay-hero-sub">' + heroSub + '</p>' + structHtml;
     container.appendChild(hero);
 
     qs.forEach(function (q) {
-      var isL = !!essayLearned[q.id];
+      var isL = !!eLearned[q.id];
       var card = document.createElement("div");
       card.id = "essayCard_" + q.id;
       card.className = "essay-card" + (isL ? " learned" : "");
 
+      var badgeText = q.number || ("Câu " + q.id);
       var head = document.createElement("div");
       head.className = "essay-card-header";
       head.innerHTML =
-        "<div class='ec-no'>Câu " + q.id + "</div>" +
+        "<div class='ec-no'>" + esc(badgeText) + "</div>" +
         "<div class='ec-title-wrap'>" +
         "<div class='ec-title'>" + esc(q.title) + "</div>" +
         "<div class='ec-tags'>" + (q.tags || []).map(function (t) { return "<span class='ec-tag'>" + esc(t) + "</span>"; }).join("") + "</div>" +
@@ -939,8 +990,9 @@
       var body = document.createElement("div");
       body.className = "essay-card-body";
 
+      var shortItems = q.shortPoints || q.shortSummary || [];
       var shortBox = "<div class='essay-short-box'><div class='esb-title'>⚡ Tóm tắt siêu ngắn:</div><ul class='esb-list'>" +
-        (q.shortPoints || []).map(function (p) { return "<li>" + p + "</li>"; }).join("") + "</ul></div>";
+        shortItems.map(function (p) { return "<li>" + p + "</li>"; }).join("") + "</ul></div>";
 
       var secHtml = "<div class='essay-sections-wrap'>" +
         (q.sections || []).map(function (s) {
@@ -955,12 +1007,12 @@
 
       head.onclick = function (e) {
         if (e.target.closest(".btn-learn-check")) {
-          essayLearned[q.id] = !essayLearned[q.id];
-          saveResults(LSD_ESSAY_KEY, essayLearned);
-          card.classList.toggle("learned", !!essayLearned[q.id]);
+          eLearned[q.id] = !eLearned[q.id];
+          saveResults(eKey, eLearned);
+          card.classList.toggle("learned", !!eLearned[q.id]);
           var btn = head.querySelector(".btn-learn-check");
-          btn.classList.toggle("is-learned", !!essayLearned[q.id]);
-          btn.textContent = essayLearned[q.id] ? "✓ Đã thuộc" : "Đánh dấu đã thuộc";
+          btn.classList.toggle("is-learned", !!eLearned[q.id]);
+          btn.textContent = eLearned[q.id] ? "✓ Đã thuộc" : "Đánh dấu đã thuộc";
           updateLsdEssayProgress();
           refreshLsdEssayQnav();
           return;
@@ -977,14 +1029,16 @@
   }
 
   function renderLsdEssayQnav() {
-    var qs = LSD_ESSAY_DATA.questions || [];
+    var qs = activeEssayData().questions || [];
+    var eLearned = activeEssayLearned();
+    var isTthcm = currentSubject === "tthcm";
     qnavGrid.innerHTML = "";
     qnavCells = [];
-    qTitle("Tự luận 8 câu");
+    qTitle(isTthcm ? "Tự luận 9 bài" : "Tự luận 8 câu");
     qs.forEach(function (q) {
       var cell = document.createElement("div");
-      cell.className = "qnav-cell" + (essayLearned[q.id] ? " done" : "");
-      cell.textContent = "C" + q.id;
+      cell.className = "qnav-cell" + (eLearned[q.id] ? " done" : "");
+      cell.textContent = (isTthcm ? "B" : "C") + q.id;
       cell.onclick = function () {
         var card = document.getElementById("essayCard_" + q.id);
         if (card) {
@@ -998,18 +1052,20 @@
   }
 
   function refreshLsdEssayQnav() {
-    var qs = LSD_ESSAY_DATA.questions || [];
+    var qs = activeEssayData().questions || [];
+    var eLearned = activeEssayLearned();
     qs.forEach(function (q, qi) {
       var cell = qnavCells[qi];
       if (!cell) return;
-      cell.className = "qnav-cell" + (essayLearned[q.id] ? " done" : "");
+      cell.className = "qnav-cell" + (eLearned[q.id] ? " done" : "");
     });
   }
 
   function updateLsdEssayProgress() {
-    var qs = LSD_ESSAY_DATA.questions || [];
+    var qs = activeEssayData().questions || [];
+    var eLearned = activeEssayLearned();
     var total = qs.length, count = 0;
-    qs.forEach(function (q) { if (essayLearned[q.id]) count++; });
+    qs.forEach(function (q) { if (eLearned[q.id]) count++; });
     if (lessonProgress) {
       lessonProgress.innerHTML =
         "<div class='qp-row'>" +

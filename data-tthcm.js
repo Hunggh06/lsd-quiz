@@ -10144,6 +10144,5550 @@ window.TTHCM_DATA = {
      "question_id": 10774
     }
    ]
+  },
+  {
+   "title": "TTHCM - Đề cương Tổng hợp Studocu (426 câu)",
+   "subtitle": "426 câu trắc nghiệm tổng hợp có đáp án (Studocu)",
+   "questions": [
+    {
+     "q": "Thuật ngữ “tư tưởng Hồ Chí Minh” được dùng theo nghĩa nào?",
+     "options": {
+      "A": "Là tư tưởng của một cá nhân",
+      "B": "Là tư tưởng của một lãnh tụ",
+      "C": "Là tư tưởng của một giai cấp, một dân tộc",
+      "D": "Là tất cả những vấn đề trên"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-1"
+    },
+    {
+     "q": "Văn kiện Đại hội IX quan niệm: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của […...] là kết quả của sự vận dụng và phát triển sáng tạo […...] vào điều kiện cụ thể của nước ta, đồng thời là kết tinh tinh hoa dân tộc và trí tuệ thời đại nhằm giải phóng dân tộc, giải phóng giai cấp, giải phóng con người.”",
+     "options": {
+      "A": "Cách mạng Việt Nam; chủ nghĩa Mác-Lênin;",
+      "B": "Cách mạng vô sản; chủ nghĩa Mác- Lênin;",
+      "C": "Cách mạng xã hội chủ nghĩa; chủ nghĩa Mác- Lênin;",
+      "D": "Chủ nghĩa Mác- Lênin; cách mạng Việt Nam;"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-2"
+    },
+    {
+     "q": "Khái niệm tư tưởng Hồ Chí Minh được Đảng ta chính thức sử dụng vào thời gian nào?",
+     "options": {
+      "A": "Năm 1930",
+      "B": "Năm 1945",
+      "C": "Năm 1969",
+      "D": "Năm 1991"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-3"
+    },
+    {
+     "q": "Tìm đáp án sai Khái niệm tư tưởng Hồ Chí Minh mà Đại hội IX (2001) nêu lên bao gồm:",
+     "options": {
+      "A": "Bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh",
+      "B": "Nguồn gốc tư tưởng, lý luận của tư tưởng Hồ Chí Minh",
+      "C": "Nội dung tư tưởng Hồ Chí Minh",
+      "D": "Kết cấu tư tưởng Hồ Chí Minh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-4"
+    },
+    {
+     "q": "Mục đích của tư tưởng Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Giải phóng dân tộc",
+      "B": "Giải phóng các dân tộc thuộc địa",
+      "C": "Giải phóng dân tộc, giải phóng giai cấp và giải phóng con người",
+      "D": "Giải phóng giai cấp và giải phóng con người"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-5"
+    },
+    {
+     "q": "Đối tượng của bộ môn tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Quá trình sản sinh tư tưởng Hồ Chí Minh",
+      "B": "Quá trình hiện thực hóa tư tưởng Hồ Chí Minh",
+      "C": "Quá trình sản sinh và hiện thực hóa tư tưởng Hồ Chí Minh",
+      "D": "Quá trình Đảng Cộng sản vận dụng tư tưởng Hồ Chí Minh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-6"
+    },
+    {
+     "q": "Bộ môn tư tưởng Hồ Chí Minh có mấy nhiệm vụ khi nghiên cứu tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "4 nhiệm vụ",
+      "B": "5 nhiệm vụ",
+      "C": "6 nhiệm vụ",
+      "D": "7 nhiệm vụ"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-7"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh có vị trí như thế nào trong hệ thống tư tưởng Đảng Cộng sản Việt Nam?",
+     "options": {
+      "A": "Là một bộ phận trong hệ thống tư tưởng của Đảng",
+      "B": "Là bộ phận quan trọng trong hệ thống tư tưởng của Đảng",
+      "C": "Là bộ phận rất quan trọng trong hệ thống tư tưởng của Đảng",
+      "D": "Là bộ phận nền tảng, kim chí nam cho hành động của Đảng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-8"
+    },
+    {
+     "q": "Vấn đề nào mà giáo trình tư tưởng Hồ Chí Minh chưa nêu khi nói về ý nghĩa học tập môn học này đối với sinh viên?",
+     "options": {
+      "A": "Nâng cao năng lực tư duy lý luận và phương pháp cong tác",
+      "B": "Bồi dưỡng phẩm chất đạo đức cách mạng và rèn luyện bãn lĩnh chính trị",
+      "C": "Nâng cao lòng tự hào dân tộc, tự hào về Bác Hồ kính yêu",
+      "D": "Bồi dưỡng tình yêu thiên nhiên, ý thức bảo vệ môi trường."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-9"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, học chủ nghĩa Mác- Lênin là để làm gì?",
+     "options": {
+      "A": "Học thuộc các luận điểm lí luận.",
+      "B": "Để chứng tỏ trình độ lí luận",
+      "C": "Để sống với nhau có tình có nghĩa.",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-10"
+    },
+    {
+     "q": "Điều mong muốn cuối cùng của Hồ Chí Minh ghi trong Di chúc là gì?",
+     "options": {
+      "A": "Xây dựng một nước Việt Nam phồn vinh và cường thịnh",
+      "B": "Xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ, giàu mạnh.",
+      "C": "Xây dựng một nước Việt Nam dân chủ, công bằng, văn minh",
+      "D": "Làm cho mọi người được hạnh phúc CƠ SỞ, QUÁ TRÌNH HÌNH THÀNH VÀ PHÁT TRIỂN TƯ TƯỞNG HỒ CHÍ MINH"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-11"
+    },
+    {
+     "q": "Nguyễn Tất Thành lên con tàu Amiran Latusơ Tơrơvin để ra đi tìm đường cứu nước tại đâu? Vào thời gian nào?",
+     "options": {
+      "A": "6/5/1911 tại Bến cảng Nhà Rồng",
+      "B": "2/6/1911 tại Sài Gòn",
+      "C": "5/6/1911 tại Bến cảng Nhà Rồng",
+      "D": "4/6/1911 tại Bến Nhà Rồng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-12"
+    },
+    {
+     "q": "Nguyễn Tất Thành lúc ra đi tìm đường cứu nước bao nhiêu tuổi?",
+     "options": {
+      "A": "19 tuổi",
+      "B": "20 tuổi",
+      "C": "21 tuổi",
+      "D": "24 tuổi"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-13"
+    },
+    {
+     "q": "Người thầy giáo đầu tiên của Nguyễn Tất Thành là ai?",
+     "options": {
+      "A": "Vương Thúc Quí",
+      "B": "Nguyễn Sinh Sắc",
+      "C": "Trần Tấn",
+      "D": "Phan Bội Châu"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-14"
+    },
+    {
+     "q": "Nguyễn Tất Thành vào học trường Pháp -Việt Đông Ba năm nào?",
+     "options": {
+      "A": "9/1905",
+      "B": "9/1906",
+      "C": "9/1907",
+      "D": "9/1908"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-15"
+    },
+    {
+     "q": "Nguyễn Tất Thành nói: “Tôi muốn đi ra ngoài xem nước Pháp và các nước khác làm như thế nào, tôi sẽ trở về giúp đồng bào chúng ta”. Câu nói đó vào thời gian nào?",
+     "options": {
+      "A": "6/1909",
+      "B": "6/1911",
+      "C": "7/1910",
+      "D": "6/1912"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-16"
+    },
+    {
+     "q": "Hồ Chí Minh sánh lập “Hội Việt Nam cách mạng thanh niên” vào thời gian nào?",
+     "options": {
+      "A": "Tháng 5/1925",
+      "B": "Tháng 5 /1927",
+      "C": "Tháng 6/ 1925",
+      "D": "Tháng 5/1926"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-17"
+    },
+    {
+     "q": "Nguyễn Tất Thành học tại trường Quốc học Huế năm học nào?",
+     "options": {
+      "A": "Năm học 1905-1906",
+      "B": "Năm học 1906-1907",
+      "C": "Năm học 1907-1908",
+      "D": "Năm học 1911-1912"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-18"
+    },
+    {
+     "q": "Nguyễn Tất Thành đã tham dự cuộc biểu tình chống thuế của nông dân tỉnh Thừa Thiên vào thời gian nào?",
+     "options": {
+      "A": "5/1905",
+      "B": "5/1908",
+      "C": "5/1906",
+      "D": "5/1911"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-19"
+    },
+    {
+     "q": "Nguyễn Tất Thành dạy học ở trường Dục Thanh thời gian nào?",
+     "options": {
+      "A": "9/1908 đến 9/1909",
+      "B": "9/1910 đến 2/1911",
+      "C": "9/1910 đến 4/1911",
+      "D": "9/1910 đến 5/1911"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-20"
+    },
+    {
+     "q": "Nguyễn Tất Thành ở Mỹ thời gian nào?",
+     "options": {
+      "A": "1911- 1912",
+      "B": "1912-1913",
+      "C": "1912-1914",
+      "D": "1913-1914"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-21"
+    },
+    {
+     "q": "Nguyễn Tất Thành ở nước Anh thời gian nào?",
+     "options": {
+      "A": "1913- 1914",
+      "B": "1914-1915",
+      "C": "1914-1916",
+      "D": "1914-1917"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-22"
+    },
+    {
+     "q": "Những tri thức mà Nguyễn Tất Thành có được về nền văn hoá Pháp là do anh đã từng đọc các tác phẩm của ai?",
+     "options": {
+      "A": "Vôn te",
+      "B": "Rút xô",
+      "C": "Mông tex kiơ",
+      "D": "Tất cả a, b,c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-23"
+    },
+    {
+     "q": "Nguyễn Ái Quốc vào Đảng Xã hội Pháp năm nào?",
+     "options": {
+      "A": "1917",
+      "B": "1918",
+      "C": "1919",
+      "D": "1920"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-24"
+    },
+    {
+     "q": "Báo Le Paria (Người Cùng khổ) do Nguyễn Ái Quốc đồng sáng lập, ra số đầu tiên khi nào?",
+     "options": {
+      "A": "30/12/1920",
+      "B": "1/4/1921",
+      "C": "1/4/1922",
+      "D": "1/4/1923"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-25"
+    },
+    {
+     "q": "\"Luận cương của V. I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tửởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ? Đây là cái cần thiết cho chúng ta, đây là con đừờng giải phóng của chúng ta\". Nguyễn Ái Quốc nói câu ấy khi đang ở đâu?",
+     "options": {
+      "A": "Luân Đôn, Anh",
+      "B": "Paris, Pháp",
+      "C": "Quảng Châu, Trung Quốc",
+      "D": "Máxcơva, Liên Xô"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-26"
+    },
+    {
+     "q": "\"Luận cương của V. I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tửởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ? Đây là cái cần thiết cho chúng ta, đây là con đừờng giải phóng của chúng ta\". Câu nói này của Nguyễn Ái Quốc được trích từ tác phẩm nào?",
+     "options": {
+      "A": "Đời hoạt động của Hồ Chủ tịch",
+      "B": "Con đường dẫn tôi đến với chủ nghĩa Lênin",
+      "C": "Lênin vĩ đại",
+      "D": "Cách mạng Tháng Mười và con đường giải phóng dân tộc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-27"
+    },
+    {
+     "q": "Trong thời gian ở nước ngoài, Nguyễn Tất Thành đã làm những công việc gì?",
+     "options": {
+      "A": "Phụ bếp, cào tuyết",
+      "B": "Thợ ảnh, làm bánh",
+      "C": "Đốt lò, bán báo",
+      "D": "Tất cả các công việc trên."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-28"
+    },
+    {
+     "q": "Hồ Chi Minh viết tác phẩm “Đường Kách mệnh” vào năm nào?",
+     "options": {
+      "A": "Năm 1926",
+      "B": "Năm 1927",
+      "C": "Năm 1928",
+      "D": "Năm 1929"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-29"
+    },
+    {
+     "q": "Tác phẩm “Bản án chế độ thực dân Pháp” của Nguyễn Ái Quốc được xuất bản lần đầu tiên vào năm nào?",
+     "options": {
+      "A": "Năm 1923",
+      "B": "Năm 1925",
+      "C": "Năm 1926",
+      "D": "Năm 1924"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-30"
+    },
+    {
+     "q": "Nguyễn Ái Quốc lựa chọn con đường giải phóng dân tộc theo khuynh hường chính trị vô sản vào thời gian nào?",
+     "options": {
+      "A": "1917",
+      "B": "1918",
+      "C": "1919",
+      "D": "1920"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-31"
+    },
+    {
+     "q": "Nguyễn Tất Thành lấy tên là Nguyễn Ái Quốc vào thời gian nào?",
+     "options": {
+      "A": "Khi Bác lên tàu từ bến Nhà Rồng năm 1911;",
+      "B": "Khi Bác tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua tháng 12/1920;",
+      "C": "Tại Hội nghị Vécxay (Pháp) ngày 18/6/1919;",
+      "D": "Khi Bác sang Liên Xô làm việc ở Ban Phương Đông của Quốc tế Cộng sản tháng 6/1923."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-32"
+    },
+    {
+     "q": "Nguyễn Ái Quốc từ Liên Xô về Quảng Châu (Trung Quốc) vào thời gian nào?",
+     "options": {
+      "A": "12/1924",
+      "B": "11/1924",
+      "C": "12/1925",
+      "D": "10/ 1924"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-33"
+    },
+    {
+     "q": "Vở kịch Con Rồng tre được Nguyễn Ái Quốc viết nhân dịp vua Khải Định sang Pháp, đó là năm nào?",
+     "options": {
+      "A": "Tháng 5/1922",
+      "B": "Tháng 5/1925",
+      "C": "Tháng 5/1923",
+      "D": "Tháng 5/1927"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-34"
+    },
+    {
+     "q": "“Đưa hổ cửa trước, rước beo cửa sau” là câu Nguyễn Ái Quốc nói về chủ trương cứu nước của ai?",
+     "options": {
+      "A": "Nguyễn Thái Học",
+      "B": "Hoàng Hoa Thám",
+      "C": "Phan Bội Châu",
+      "D": "Phan Chu Trinh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-35"
+    },
+    {
+     "q": "“Ỷ Pháp cầu tiến bộ chẳng khác nào xin giặc rủ lòng thương” là câu Nguyễn Ái Quốc nhận xét về chủ trương cứu nước của ai?",
+     "options": {
+      "A": "Nguyễn Thái Học",
+      "B": "Hoàng Hoa Thám",
+      "C": "Phan Bội Châu",
+      "D": "Phan Chu Trinh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-36"
+    },
+    {
+     "q": "Lý do chính của việc Nguyễn Ái Quốc đến Pháp?",
+     "options": {
+      "A": "Để vận động nhân dân Pháp ủng hộ cách mạng Việt Nam",
+      "B": "Để tìm hiểu văn minh Pháp",
+      "C": "Vì nguồn gốc mọi đau khổ của nhân dân Việt Nam là ở tại “chính quốc”",
+      "D": "Để học nghề"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-37"
+    },
+    {
+     "q": "Đại hội nào của Đảng khẳng định: “Tư tưởng Hồ Chí Minh không chỉ là kết quả của sự vận dụng sáng tạo mà còn phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta”?",
+     "options": {
+      "A": "Đại hội VII (1991)",
+      "B": "Đại hội VIII (1996)",
+      "C": "Đại hội IX (2001)",
+      "D": "Đại hội X (2006)"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-38"
+    },
+    {
+     "q": "Nguyễn Tất Thành lần đầu tiên tiếp xúc với khẩu hiệu “Tự do – Bình đẳng – Bác ái” vào năm nào?",
+     "options": {
+      "A": "1904",
+      "B": "1905",
+      "C": "1908",
+      "D": "1917"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-39"
+    },
+    {
+     "q": "Bác Hồ về nước ngày, tháng, năm nào?",
+     "options": {
+      "A": "28/1/1941",
+      "B": "28/1/1942",
+      "C": "12/8/1942",
+      "D": "19/12/1941"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-40"
+    },
+    {
+     "q": "Chọn phương án trả lới đúng nhất cho tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta.",
+      "B": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta.",
+      "C": "Tư tưởng Hồ Chí Minh là kết quả của sự phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta.",
+      "D": "Tư tưởng Hồ Chí Minh là kết quả của sự sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-41"
+    },
+    {
+     "q": "Nguyễn Ái Quốc gứi bản “Yêu sách của nhân dân Việt Nam” tới Hội nghị Véc xay vào ngày, tháng, năm nào?",
+     "options": {
+      "A": "18/6/1917",
+      "B": "18/6/1918",
+      "C": "18/6/1919",
+      "D": "18/6/1920"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-42"
+    },
+    {
+     "q": "Nguyễn Ái Quốc đọc “Sơ thảo lần thứ nhất về vấn đề dân tộc và thuộc địa” của Lênin vào thời gian nào?",
+     "options": {
+      "A": "7/1917",
+      "B": "7/1920",
+      "C": "7/1918",
+      "D": "7/1922"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-43"
+    },
+    {
+     "q": "Nguyễn Ái Quốc tán thành Quốc tế III, tham gia thành lập Đảng Cộng sản Pháp khi nào?",
+     "options": {
+      "A": "12/1918",
+      "B": "12/1919",
+      "C": "12/1920",
+      "D": "12/1923"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-44"
+    },
+    {
+     "q": "Nguyễn tất Thành lấy tên Nguyễn Ái Quốc vào thời gian nào?",
+     "options": {
+      "A": "18/6/1917",
+      "B": "18/6/1918",
+      "C": "18/6/1919",
+      "D": "18/6/1920"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-45"
+    },
+    {
+     "q": "Nguyễn Ái Quốc đã thành lập Hội Việt Nam cách mạng thanh niên ở đâu?",
+     "options": {
+      "A": "Hương Cảng (Trung Quốc)",
+      "B": "Quảng Châu (Trung Quốc)",
+      "C": "Thượng Hải (Trung Quốc)",
+      "D": "Cao Bằng (Việt Nam)"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-46"
+    },
+    {
+     "q": "Thay mặt Hội những người Việt Nam yêu nước tại Pháp, Nguyễn Ái Quốc gửi bản “Yêu sách của nhân dân Việt Nam” tới Hội nghị Véc xay. Bản Yêu sách của nhân dân Việt Nam gồm mấy điểm:",
+     "options": {
+      "A": "6 điểm",
+      "B": "8 điểm",
+      "C": "9 điểm",
+      "D": "12 điểm"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-47"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, ưu điểm lớn nhất của học thuyết Khổng Tử là gì?",
+     "options": {
+      "A": "Tinh thần hiếu học",
+      "B": "Sự tu dưỡng đạo đức cá nhân",
+      "C": "Quản lý xã hội bằng đạo đức",
+      "D": "Tinh thần lễ nghĩa"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-48"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí minh về con đường cách mạng Việt Nam được hình thành về cơ bản vào năm nào?",
+     "options": {
+      "A": "1917",
+      "B": "1920",
+      "C": "1930",
+      "D": "1945"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-49"
+    },
+    {
+     "q": "Hồ Chí Minh đến với chủ nghĩa Mác – Lênin và trở thành người cộng sản đầu tiên của Việt Nam vào thời gian nào?",
+     "options": {
+      "A": "1917",
+      "B": "1920",
+      "C": "1930",
+      "D": "1945"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-50"
+    },
+    {
+     "q": "Một trong những nội dung cơ bản của Bản Yêu sách gồm 8 điểm mà Nguyễn Ái Quốc gửi đến Hội nghị Véc xay (Pháp) là:",
+     "options": {
+      "A": "Đòi quyền tựu trị của dân tộc",
+      "B": "Đòi quyền tự do, dân chủ tối thiểu cho nhân dân",
+      "C": "Đòi quyền độc lập của dân tộc",
+      "D": "Đòi quyền giải phóng dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-51"
+    },
+    {
+     "q": "Các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ tuyên truyền của hội Liên hiệp các dân tộc bị áp bức bóc lột lập hợp lại và xuất bản thành tác phẩm gì?",
+     "options": {
+      "A": "Bản án chế độ thực dân Pháp",
+      "B": "Lênin và Phương Đông",
+      "C": "Con Rồng tre",
+      "D": "Đường Cách mệnh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-52"
+    },
+    {
+     "q": "Hồ Chí Minh đã tiếp thu những yếu tố nào của Phật Giáo?",
+     "options": {
+      "A": "Lòng thương người",
+      "B": "Tinh thần cứu khổ cứu nạn",
+      "C": "Tinh thần từ bi, bác ái",
+      "D": "Cả 3 phương án trên đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-53"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, điểm lớn nhất của chủ nghĩa Mác - Lênin là gì?",
+     "options": {
+      "A": "Bản chất cách mạng.",
+      "B": "Bản chất khoa học.",
+      "C": "Chủ nghĩa nhân đạo chiến đấu.",
+      "D": "Phương pháp làm việc biện chứng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-54"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, ưu điểm lớn nhất của tôn giáo GiêSu là gì?",
+     "options": {
+      "A": "Đức hy sinh",
+      "B": "Lòng cao thượng",
+      "C": "Lòng nhân ái cao cả",
+      "D": "Lòng tư bi bác ái"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-55"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa tam dân của Tôn Trung Sơn, đối với nước ta là:",
+     "options": {
+      "A": "Chống phong kiến",
+      "B": "Đấu tranh vì tự do dân chủ",
+      "C": "Đem lại độc lập, tự do",
+      "D": "Phù hợp với điều kiện thực tế nước ta"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-56"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh được hình thành từ những nguồn gốc nào?",
+     "options": {
+      "A": "Truyền thống văn hoá của dân tộc Việt Nam và tinh hoa văn hoá loài người.",
+      "B": "Chủ nghĩa Mác – Lênin",
+      "C": "Những phẩm chất chủ quan của Hồ Chí Minh",
+      "D": "Cả a, b, c và đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-57"
+    },
+    {
+     "q": "Trong các nguồn gốc hình thành tư tưởng Hồ Chí Minh, nguồn gốc nào quan trọng nhất, quyết định đối với việc hình thành và phát triển tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Truyền thống văn hoá của dân tộc Việt Nam.",
+      "B": "Những phẩm chất chủ quan của Hồ Chí Minh",
+      "C": "Tinh hoa văn hoá loài người",
+      "D": "Chủ nghĩa Mác – Lênin"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-58"
+    },
+    {
+     "q": "Trong những tiền đề lý luận hình thành tư tưởng Hồ Chí Minh, tiền đề nào quyết định bản chất cách mạng và khoa học của tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tinh hoa văn hóa dân tộc",
+      "B": "Chủ nghĩa tam dân",
+      "C": "Tinh hoa văn hoá loài người",
+      "D": "Chủ nghĩa Mác – Lênin"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-59"
+    },
+    {
+     "q": "Hồ Chí Minh viết: “Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do” ở tác phẩm nào?",
+     "options": {
+      "A": "Đường cách mạng",
+      "B": "Bản án chế độ thực dân Pháp",
+      "C": "Tuyên ngôn độc lập",
+      "D": "Tuyên ngôn của Đảng cộng sản"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-60"
+    },
+    {
+     "q": "Nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam là:",
+     "options": {
+      "A": "Chủ nghĩa yêu nước",
+      "B": "Chủ nghĩa Mác- Lênin",
+      "C": "Tư tưởng Hồ Chí Minh",
+      "D": "Chủ nghĩa Mác – Lênin, Tư tưởng Hồ Chí Minh."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-61"
+    },
+    {
+     "q": "Trong các truyền thống văn hoá dân tộc hình thành nên tư tưởng Hồ Chí Minh, yếu tố nào giữ vị trí hàng đầu?",
+     "options": {
+      "A": "Chủ nghĩa yêu nước",
+      "B": "Truyền thống đoàn kết",
+      "C": "Chủ nghĩa Mác - Lênin",
+      "D": "Truyền thống lao động cần cù, sáng tạo."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-62"
+    },
+    {
+     "q": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để chỉ CNTB?",
+     "options": {
+      "A": "Con bạch tuộc",
+      "B": "Con chim đại bàng",
+      "C": "Con đỉa hai vòi",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-63"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, học chủ nghĩa Mác- Lênin là để làm gì?",
+     "options": {
+      "A": "Học thuộc các luận điểm lí luận.",
+      "B": "Để chứng tỏ trình độ lí luận",
+      "C": "Để sống với nhau có tình có nghĩa.",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-64"
+    },
+    {
+     "q": "Phong trào cách mạng Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX có những đặc điểm gì chung?",
+     "options": {
+      "A": "Tinh thần yêu nước rất cao",
+      "B": "Gây tiếng vang lớn trong quần chúng nhân dân",
+      "C": "Ý chí căm thù giặc sâu sắc",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-65"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, “giặc nội xâm” bao gồm những loại nào?",
+     "options": {
+      "A": "Tham ô",
+      "B": "Quan liêu",
+      "C": "Lãng phí",
+      "D": "Cả a, b và c đều đúng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-66"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, ở đời và làm người thì phải làm gì?",
+     "options": {
+      "A": "Yêu nước",
+      "B": "Thương nhân loại bị áp bức",
+      "C": "Thương dân",
+      "D": "Cả a, b, c đều đúng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-67"
+    },
+    {
+     "q": "Hồ Chí Minh tiếp thu tư tưởng văn hoá phương Đông chủ yếu từ:",
+     "options": {
+      "A": "Nho giáo và Thiên Chúa giáo",
+      "B": "Phật giáo và Thiên Chúa giáo",
+      "C": "Nho giáo và Phật giáo",
+      "D": "Cả a, b và c đều đúng."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-68"
+    },
+    {
+     "q": "Nhờ tiếp thu yếu tố nào mà Nguyễn Ái Quốc đã từ một nhà yêu nước trở thành một người cộng sản?",
+     "options": {
+      "A": "Chủ nghĩa Mác – Lênin",
+      "B": "Chủ nghĩa yêu nước",
+      "C": "Chủ nghĩa tam dân",
+      "D": "Chủ nghĩa hiện sinh"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-69"
+    },
+    {
+     "q": "Vì sao giai cấp nông dân không thể lãnh đạo được cuộc cách mạng XHCN?",
+     "options": {
+      "A": "Họ đông nhưng không mạnh.",
+      "B": "Họ không có chính đảng.",
+      "C": "Họ không đại diện cho PTSX tiên tiến",
+      "D": "Họ không có hệ tư tưởng độc lập và không đại diện cho PTSX tiên tiến."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-70"
+    },
+    {
+     "q": "Việt Nam Quốc Dân Đảng được thành lập vào thời gian nào?",
+     "options": {
+      "A": "12/ 1927",
+      "B": "8/ 1926",
+      "C": "11/ 1926",
+      "D": "7/1925"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-71"
+    },
+    {
+     "q": "Tại hội Đảng toàn quốc lần thứ VI, Đảng ta quyết định đường lối đổi mới nào?",
+     "options": {
+      "A": "Đổi mới chính trị",
+      "B": "Đổi mới kinh tế",
+      "C": "Đổi mới tư duy",
+      "D": "Đổi mới toàn diện đất nước."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-72"
+    },
+    {
+     "q": "Cơ quan ngôn luận của tổ chức Việt Nam Thanh niên cách mạng đồng chí hội là tờ báo:",
+     "options": {
+      "A": "Người cùng khổ",
+      "B": "Nhân đạo",
+      "C": "Thanh niên",
+      "D": "Lao động"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-73"
+    },
+    {
+     "q": "Bác Hồ về nước ngày, tháng, năm nào?",
+     "options": {
+      "A": "28/1/1941",
+      "B": "28/1/1942",
+      "C": "12/8/1942",
+      "D": "19/12/1941"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-74"
+    },
+    {
+     "q": "Chọn cùm từ thích hợp điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh. “Muốn người ta giúp cho thì trước hết mình phải [……]”",
+     "options": {
+      "A": "Giúp người ta trước",
+      "B": "Tự giúp lấy mình đã",
+      "C": "Tự cố gắng đứng dậy",
+      "D": "Kêu gọi sự giúp đỡ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-75"
+    },
+    {
+     "q": "Một trong những giá trị truyền thống tốt đẹp của dân tộc Việt Nam được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
+     "options": {
+      "A": "Chủ nghĩa Mác – Lênin",
+      "B": "Chủ nghĩa yêu nước Việt Nam",
+      "C": "Truyền thống đoàn kết của dân tộc Việt Nam",
+      "D": "Những mặt tích cực của Nho giáo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-76"
+    },
+    {
+     "q": "Một trong những giá trị văn hóa phương Đông được Hồ Chí Minh tiếp thu để hình thành tư tưởng của mình là:",
+     "options": {
+      "A": "Chủ nghĩa Mác – Lênin",
+      "B": "Chủ nghĩa yêu nước",
+      "C": "Chủ nghĩa tam dân",
+      "D": "Những mặt tích cực của Nho giáo"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-77"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy giai đoạn?",
+     "options": {
+      "A": "3 giai đoạn",
+      "B": "4 giai đoạn",
+      "C": "5 giai đoạn",
+      "D": "6 giai đoạn"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-78"
+    },
+    {
+     "q": "Nguyễn Ái Quốc mở lớp huấn luyện chính trị tại số nhà bao nhiêu phố Văn Minh (Quảng Châu)?",
+     "options": {
+      "A": "Số 13/1",
+      "B": "Số 20/1",
+      "C": "Số 15/l",
+      "D": "Số 22/1"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-79"
+    },
+    {
+     "q": "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam được tính từ:",
+     "options": {
+      "A": "Trước 1911",
+      "B": "Năm 1911 đến 1920",
+      "C": "Từ 1920 đến 1930",
+      "D": "Từ 1930 đến 1945"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-80"
+    },
+    {
+     "q": "Giai đoạn phát triển và thắng lợi của tư tưởng Hồ Chí Minh được tính từ:",
+     "options": {
+      "A": "Từ năm 1920 đến 1930",
+      "B": "Từ năm 1941 đến 1945",
+      "C": "Từ năm 1930 đến 1945",
+      "D": "Từ năm 1945 đến 1969"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-81"
+    },
+    {
+     "q": "Giai đoạn vượt qua thử thách , kiên trì con đướng đã xác định cho Cách mạng Việt Nam của Hồ Chí Minh được tính từ:",
+     "options": {
+      "A": "Năm 1911 đến 1920",
+      "B": "Năm 1920 đến 1930",
+      "C": "Năm 1930 đến 1945",
+      "D": "Năm 1945 đến 1969"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-82"
+    },
+    {
+     "q": "Cuộc vận động “Học tập và làm theo tấm gương đạo đức Hồ Chí Minh” được Đảng ta phát động cho đối tượng nào?",
+     "options": {
+      "A": "Toàn thể cán bọ công chức",
+      "B": "Cho công nhân, nông dân và trí thức",
+      "C": "Trong toàn Đảng và hệ thống chính trị",
+      "D": "Toàn thể đảng viên"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-83"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh hình thành và phát triển qua mấy giai đoạn?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-84"
+    },
+    {
+     "q": "Chon phương án trả lời đúng với tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Từ năm 890 đến 1911 : Thời kỳ nghiên cứu, khảo sát thực tế, đến với chủ nghia Mác – Lênin",
+      "B": "Từ năm 1911 đến 1920: Thời kỳ hình thành tư tưởng yêu nước, chí hướng cứu nước",
+      "C": "Từ năm 1921 đến 1930: Thời kỳ hình thành cơ bản con đường cách mạng Việt Nam",
+      "D": "Từ năm 1945 đến 1969: Thời kỳ vượt qua khó khăn, kiên trì con đường đã chọn"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-85"
+    },
+    {
+     "q": "Hồ Chí Minh được UNESCO ra quyết định công nhận là anh hùng giải phóng dân tộc Việt Nam và danh nhân văn hóa kiệt xuất của thế giới vào năm nào?",
+     "options": {
+      "A": "Năm 1969",
+      "B": "Năm 1975",
+      "C": "Năm 1987",
+      "D": "Năm 1990"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-86"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […...] Tháng 7 năm 1920, Hồ Chí Minh đọc tác phẩm [......] của Lênin",
+     "options": {
+      "A": "Tác phẩm “Làm gì”",
+      "B": "Sơ thảo lần thứ nhất Luận cương về các vấn đề dân tộc",
+      "C": "Sơ thảo lần thứ nhất về các vấn đề dân tộc và thuộc địa",
+      "D": "Sơ thảo lần thứ nhất Luận cương về các vấn đề thuộc địa"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-87"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […...] Trong Cương lĩnh Chính trị đầu tiên của Đảng do Nguyễn Ái Quốc soạn thảo đã xác định phương hướng chiến lược là: “làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới […...]”.",
+     "options": {
+      "A": "Chủ nghĩa tư bản",
+      "B": "Chủ nghĩa xã hội",
+      "C": "Xã hội cộng sản",
+      "D": "Thời kỳ quá độ lên chủ nghĩa xã hội"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-88"
+    },
+    {
+     "q": "Nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam là [......] và tư tưởng Hồ Chí Minh.",
+     "options": {
+      "A": "Chủ nghĩa Mác-Lênin;",
+      "B": "Triết học Mác- Lênin;",
+      "C": "Kinh tế chính trị Mác- Lênin;",
+      "D": "Cả a, b và c đều sai;"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-89"
+    },
+    {
+     "q": "Trong các nguồn gốc hình thành tư tưởng Hồ Chí Minh, nguồn gốc quan trọng nhất, quyết định là […...]",
+     "options": {
+      "A": "Tư tưởng Hồ Chí Minh.",
+      "B": "Chủ nghĩa yêu nước.",
+      "C": "Chủ nghĩa Mác-Lênin.",
+      "D": "Tinh hoa văn hóa nhân loại."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-90"
+    },
+    {
+     "q": "Yếu tố nào là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Tư tưởng Hồ Chí Minh.",
+      "B": "Chủ nghĩa yêu nước.",
+      "C": "Chủ nghĩa Mác-Lênin.",
+      "D": "Tinh hoa văn hóa nhân loại."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-91"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […...] theo Hồ Chí Minh: “Muốn cứu nước và […...] không con đường nào khác con đường […...]”.",
+     "options": {
+      "A": "Giải phóng dân tộc; cách mạng vô sản;",
+      "B": "Giải phóng dân tộc; cách mạng tư sản;",
+      "C": "Giành độc lập; cách mạng vô sản;",
+      "D": "Giành độc lập, tự do; cách mạng văn hóa;"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-92"
+    },
+    {
+     "q": "Năm 1941, Nguyễn ái Quốc viết một tác phẩm có câu mở đầu: \"Dân ta phải biết sử ta Cho từờng gốc tích nước nhà Việt Nam\" Đó là tác phẩm:",
+     "options": {
+      "A": "\"Đừờng kách mệnh\"",
+      "B": "\"Lịch sử nước ta\"",
+      "C": "\"Bài ca du kích\"",
+      "D": "Di chúc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-93"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Tư tưởng Hồ Chí Minh bắt nguồn từ:",
+     "options": {
+      "A": "Truyền thống đạo đức của dân tộc Việt Nam",
+      "B": "Yêu cầu của cách mạng",
+      "C": "Kế thừa tư tưởng đạo đức phương Đông và tinh hoa văn hóa nhân loại",
+      "D": "Tư tưởng đạo đức và những tấm gương của Mác, Ăngghen, Lênin."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-94"
+    },
+    {
+     "q": "Hãy lựa chọn câu trả lời đúng nhất:",
+     "options": {
+      "A": "Hồ Chí Minh là anh hùng giải phóng dân tộc của việt Nam",
+      "B": "Hồ Chí Minh là anh hùng giải phóng của dân tộc Việt Nam và danh nhân văn hóa kiệt xuất của thế giới.",
+      "C": "Hồ Chí Minh là anh hùng giải phóng dân tộc của Việt Nam và là một nhà văn hóa kiệt xuất",
+      "D": "Hồ Chí Minh là anh hùng giải phóng của dân tộc và là nhà văn hóa lớn của thế giới."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-95"
+    },
+    {
+     "q": "Chọn từ điền vào chố trống [.......] để hoàn thiện câu: Văn kiện Đại hội XI của Đảng chỉ rõ: Tư tưởng Hồ Chí Minh [.........] cho cuộc đấu tranh của nhân dân ta giành thắng lợi, là [......] to lớn của Đảng và dân tộc ta.",
+     "options": {
+      "A": "Mở đường; tài sản tinh thần",
+      "B": "Soi đường; tài sản tinh thần",
+      "C": "Chỉ đường; tài sản tinh thần",
+      "D": "Dẫn đường; tài sản tinh thần"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-96"
+    },
+    {
+     "q": "Hồ Chí Minh xác định, cách mạng Việt Nam phải trải qua những thời kì nào?",
+     "options": {
+      "A": "Cách mạng tư sản và cách mạng vô sản",
+      "B": "Cách mạng giải phóng dân tộc và cách mạng xã hội chủ nghĩa",
+      "C": "Cách mạng ruộng đất và cách mạng tư sản",
+      "D": "Cách mạng phong kiến và cách mạng vô sản"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-97"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh về giải phóng dân tộc, giải phóng giai cấp, giải phóng con người. Hồ Chí Minh đặt lên hàng đầu nhiệm vụ gì?",
+     "options": {
+      "A": "Giải phóng dân tộc.",
+      "B": "Giải phóng con người.",
+      "C": "Giải phóng giai cấp.",
+      "D": "Cả, a, b và c đều đúng."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-98"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, lực lượng giải phóng dân tộc bao gồm:",
+     "options": {
+      "A": "Nông dân",
+      "B": "Công nhân, nông dân, trí thức",
+      "C": "Công nhân",
+      "D": "Toàn dân tộc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-99"
+    },
+    {
+     "q": "Giải phóng dân tộc theo tư tưởng Hồ Chí Minh, xét về thực chất là:",
+     "options": {
+      "A": "Đánh đổ ách áp bức, thống trị của đế quốc, thực dân giành độc lập dân tộc",
+      "B": "Giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập",
+      "C": "Đánh đổ ách áp bức, thống trị của đế quốc, thực dân giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập và tự do lựa chọn con đường phát triển của dân tộc phù hợp với xu thế phát triển của thời đại",
+      "D": "Tất cả đều đúng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-100"
+    },
+    {
+     "q": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để mô tả mối quan hệ giữa cách mạng giải phóng dân tộc ở các nước thuộc địa và cách mạng vô sản ở chính quốc?",
+     "options": {
+      "A": "Con bạch tuộc",
+      "B": "Hai cánh của một con chim",
+      "C": "Hai con chim đại bàng",
+      "D": "Con đĩa hai vòi"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-101"
+    },
+    {
+     "q": "Hồ Chí Minh dùng hình tượng gì để chỉ chủ nghĩa tư bản?",
+     "options": {
+      "A": "Con bạch tuộc",
+      "B": "Con chim đại bàng",
+      "C": "Con đĩa hai vòi",
+      "D": "Hai cánh của con chim"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-102"
+    },
+    {
+     "q": "Chọn phương án trả lời đúng với tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Cách mạng giải phóng dân tộc giành thắng lợi đồng thời với thắng lợi cách mạng vô sản ở chính quốc.",
+      "B": "Thắng lợi của cách mạng vô sản ở thuộc địa phải phụ thuộc vào thắng lợi của cách mạng vô sản ở chính quốc.",
+      "C": "Cách mạng giải phóng dân tộc ở thuộc địa có khả năng nổ ra và giành được thắng lợi trước cách mạng vô sản ở chính quốc.",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-103"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, vấn đề dân tộc và vấn đề giai cấp có mối quan hệ với nhau như thế nào?",
+     "options": {
+      "A": "Giải phóng dân tộc và giải phóng giai cấp cần được tiến hành song song",
+      "B": "Giải phóng dân tộc không liên quan đến giải phóng giai cấp",
+      "C": "Giải phóng dân tộc là tiền đề để giải phóng giai cấp",
+      "D": "Giải phóng giai cấp là tiền đề để giải phóng dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-104"
+    },
+    {
+     "q": "Bản chất của chủ nghĩa tư bản \"là một con đỉa có 1 cái vòi bám vào giai cấp vô sản ở chính quốc và 1 cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu muốn giết con vật ấy, người ta phải đồng thời cắt cả hai vòi. Nếu người ta chỉ cắt một vòi thôi thì cái vòi còn lại kia vẫn tiếp tục hút máu của giai cấp vô sản, con vật vẫn tiếp tục sống và cái vòi bị cắt đứt lại sẽ mọc ra\" câu nói đó trích từ tác phẩm nào của Nguyễn Ái Quốc?",
+     "options": {
+      "A": "Con rồng tre",
+      "B": "Bản án chế độ thực dân Pháp",
+      "C": "Đường cách mệnh",
+      "D": "V. I. Lênin và các dân tộc phương Đông"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-105"
+    },
+    {
+     "q": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh là sự kết hợp nhuần nhuyễn:",
+     "options": {
+      "A": "Dân tộc với giai cấp",
+      "B": "Độc lập dân tộc và chủ nghĩa xã hội",
+      "C": "Chủ nghĩa yêu nước với chủ nghĩa đế quốc",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-106"
+    },
+    {
+     "q": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh là vấn đề:",
+     "options": {
+      "A": "Dân tộc nói chung",
+      "B": "Dân tộc Phương Đông",
+      "C": "Dân tộc thuộc địa",
+      "D": "Hình thành dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-107"
+    },
+    {
+     "q": "Thực chất của vấn đề dân tộc thuộc địa trong tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đòi quyền bình đẳng giữa các dân tộc",
+      "B": "Đòi quyền tư do dân chủ cho nhân dân",
+      "C": "Đòi quyền tự trị dân tộc dưới sự bảo hộ của ngoại bang",
+      "D": "Đấu tranh giải phóng dân tôc, thành lập nhà nước dân tộc độc lập, trong đó nhân dân là chủ thể tối cao của quyền lực nhà nước"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-108"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, nhiệm vụ hàng đầu, trên hết, trước hết của cách mạng Việt Nam là:",
+     "options": {
+      "A": "Giải phóng dân tộc",
+      "B": "Giải phóng giai cấp",
+      "C": "Giải phóng con người",
+      "D": "Giải phóng giai cấp và giải phóng dân tộc"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-109"
+    },
+    {
+     "q": "Các lực lượng thực hiện giải phóng dân tộc, giải phóng giai cấp, giải phóng con người theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đảng Cộng sản",
+      "B": "Khối đại đoàn kết dân tộc, đoàn kết toàn dân mà nòng cốt là lien minh công – nông – tri thức",
+      "C": "Các lực lượng cách mạng",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-110"
+    },
+    {
+     "q": "“Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do”. Hồ Chí Minh nói câu đó trong văn kiện nào?",
+     "options": {
+      "A": "Tuyên ngôn độc lập (1945)",
+      "B": "Đường Cách mệnh",
+      "C": "Bản án chế độ thực dân Pháp",
+      "D": "Lời kêu gọi toàn quốc kháng chiến."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-111"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành được thắng lợi phải theo con đường nào?",
+     "options": {
+      "A": "Con đường cứu nước mà những bậc tiền bối đã đi qua.",
+      "B": "Con đường cách mạng tư sản",
+      "C": "Con đường cách mạng vô sản",
+      "D": "Cách mạng theo lập trường phong kiến"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-112"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng là sự nghiệp của ai?",
+     "options": {
+      "A": "Đảng",
+      "B": "Nhà nước",
+      "C": "Nhân dân",
+      "D": "Công nhân và nông dân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-113"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc là sự nghiệp đoàn kết của:",
+     "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Công nhân, nông dân, trí thức",
+      "C": "Giai cấp công nhân và nông dân",
+      "D": "Toàn dân, trên cơ sở liên minh công - nông"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-114"
+    },
+    {
+     "q": "Sức mạnh dân tộc Việt Nam bao gồm những yếu tố chủ yếu nào?",
+     "options": {
+      "A": "Chủ nghĩa yêu nước",
+      "B": "Tinh thần đoàn kết",
+      "C": "Ý thức tự lực tự cường",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-115"
+    },
+    {
+     "q": "Trước khi Đảng Cộng sản Việt Nam ra đời, tình cảnh cách mạng Việt Nam như thế nào?",
+     "options": {
+      "A": "Khủng hoảng về đường lối cứu nước",
+      "B": "Cách mạng Việt Nam vô cùng thuận lợi",
+      "C": "Mọi phong trào cách mạng đều thắng lợi",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-116"
+    },
+    {
+     "q": "Phong trào Đông Du (1906 -1908) do ai lãnh đạo?",
+     "options": {
+      "A": "Hồ Chí Minh",
+      "B": "Phan Chu Trinh",
+      "C": "Phan Bội Châu",
+      "D": "Nguyễn Thái Học"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-117"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Sức mạnh dân tộc trong tư tưởng Hồ Chí Minh Việt Nam bao gồm:",
+     "options": {
+      "A": "Chủ nghĩa yêu nước Việt Nam",
+      "B": "Văn hóa truyền thống Việt Nam",
+      "C": "Tinh thần đoàn kết, ý thức tự lực tự cừơng",
+      "D": "Tài nguyên thiên nhiên"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-118"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, các loại kẻ thù cần phải đánh đổ trong quá trình giải phóng dân tọc, giải phóng giai cấp, giải phóng con người là:",
+     "options": {
+      "A": "Nghèo nàn, giốt nát, lạc hậu và chủ nghĩa cá nhân dưới mọi hình thức",
+      "B": "Đế quốc, thực dân và tay sai của chúng",
+      "C": "Đế quốc và phong kiến",
+      "D": "Đế quốc, thực dân và tay sai của chúng cùng với nghèo nàn, giốt nát, lạc hậu và chủ nghĩa cá nhân dưới mọi hình thức"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-119"
+    },
+    {
+     "q": "Nội dung cơ bản trong con đường cứu nước của Hồ Chí Minh là:",
+     "options": {
+      "A": "Độc lập dân tộc gắn liến với chủ nghĩa xã hội",
+      "B": "Giành chính quyền về tay nhân dân",
+      "C": "Giải phóng con người",
+      "D": "Thành lập Đảng Cộng sản Việt Nam"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-120"
+    },
+    {
+     "q": "Trong Lời kêu gọi toàn quốc kháng chiến, Hồ Chí Minh xác định: “Chúng ta thà hy sinh tất cả, chứ nhất định […..........], nhất định không chụi làm nô lệ”.",
+     "options": {
+      "A": "Không chii",
+      "B": "Không chịu làm nô lệ",
+      "C": "Không chịu khuất phục",
+      "D": "Phải kháng chiến"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-121"
+    },
+    {
+     "q": "Một trong những nội dung cơ bản của Bản Yêu sách gồm tám điểm của Nguyễn Ái Quốc gửi tới Hội nghị Vécxay (Pháp) là:",
+     "options": {
+      "A": "Đòi quyền tự trị của dân tộc",
+      "B": "Đòi quyền giải phóng dân tộc",
+      "C": "Đòi quyền độc lập dân tộc",
+      "D": "Đòi quyền tự do, dân chủ tối thiểu cho nhân dân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-122"
+    },
+    {
+     "q": "Hồ Chí Minh nói: “Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta hoàn toàn được tự do, đồng bào ai cũng có cơm ăn, áo mặc, ai cũng được học hành” vào ngày tháng năm nào?",
+     "options": {
+      "A": "21/11/1946",
+      "B": "19/5/1960",
+      "C": "19/5/1954",
+      "D": "19/5/1969"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-123"
+    },
+    {
+     "q": "Một trong những nội dung cơ bản của Bản Yêu sách gồm tám điểm của Nguyễn Ái Quốc gửi tới Hội nghị Vécxay (Pháp) là:",
+     "options": {
+      "A": "Đòi quyền tự trị của dân tộc",
+      "B": "Đòi quyền giải phóng dân tộc",
+      "C": "Đòi quyền độc lập dân tộc",
+      "D": "Đòi quyền bình đẳng pháp lý cho nhân dân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-124"
+    },
+    {
+     "q": "Khi nghiên cứu về Cách mạng tư sản Mỹ (1776) và cách mạng tư sản Pháp (1789), Hồ Chí Minh xác định đó là những cuộc cách mạng như thế nào?",
+     "options": {
+      "A": "Chưa trọn vẹn",
+      "B": "Không thành công",
+      "C": "Thắng lợi",
+      "D": "Không đến nơi"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-125"
+    },
+    {
+     "q": "\"Dù phải đốt cháy cả dãy Trừờng Sơn cũng phải giành cho được độc lập\" câu nói đó của Hồ Chí Minh vào thời gian nào?",
+     "options": {
+      "A": "Tháng 5-1941",
+      "B": "Tháng 9-1945",
+      "C": "Tháng 8-1945",
+      "D": "Tháng 12-1946"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-126"
+    },
+    {
+     "q": "Đại hội nào của Đảng khẳng định: “Đảng lấy chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động ”?",
+     "options": {
+      "A": "Đại hội VII (1991)",
+      "B": "Đại hội VIII (1996)",
+      "C": "Đại hội IX (2001)",
+      "D": "Đại hội X (2006)"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-127"
+    },
+    {
+     "q": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến “Thà hy sinh tất cả chứ nhất định không chịu mất nước, không chịu làm nô lệ” vào thời điểm nào?",
+     "options": {
+      "A": "Đêm ngày 18/9/1946",
+      "B": "Ngày 20/12/1946",
+      "C": "Đêm ngày 19/12/1946",
+      "D": "Ngày 25/11/1946"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-128"
+    },
+    {
+     "q": "Hồ Chí Minh là người đấu trạnh đòi quyền độc lập cho:",
+     "options": {
+      "A": "Cả thế giới",
+      "B": "Dân tộc Việt Nam và tất cả các dân tộc bị áp bức trên thế giới",
+      "C": "Dân tộc Việt Nam",
+      "D": "Các dân tộc thuộc địa ở phương Đông"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-129"
+    },
+    {
+     "q": "Hồ Chí Minh khẳng định chủ nghĩa dân tộc là một động lực lớn ở các nước đang đấu tranh giành độc lập dân tộc. Đó là chủ nghĩa dân tộc:",
+     "options": {
+      "A": "Chân chính",
+      "B": "Trong sáng",
+      "C": "Sô vanh nước lớn",
+      "D": "Hẹp hòi"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-130"
+    },
+    {
+     "q": "Chủ tịch Hồ Chí Minh ra lời kêu gọi toàn quốc kháng chiến vào thời điểm nào?",
+     "options": {
+      "A": "Đêm ngày 18/9/1946",
+      "B": "Đêm ngày 19/12/1946",
+      "C": "Ngày 20/12/1946",
+      "D": "Đêm ngày 21/12/1946"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-131"
+    },
+    {
+     "q": "Hồ Chí Minh bàn về vấn đề dân tộc:",
+     "options": {
+      "A": "Phong kiến",
+      "B": "Độc lập",
+      "C": "Tư sản",
+      "D": "Thuộc địa"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-132"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải:",
+     "options": {
+      "A": "Có tiềm lực mạnh",
+      "B": "Có tổ chức đoàn thể lãnh đạo",
+      "C": "Có một cá nhân xuất sắc lãnh đạo",
+      "D": "Có Đảng của giai cấp công nhân lãnh đạo"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-133"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành được thắng lợi cần phải:",
+     "options": {
+      "A": "Tiến hành chủ động và sáng tạo",
+      "B": "Dựa vào sự thắng lợi của cách mạng vô sản ở chính quốc",
+      "C": "Dựa vào sự thắng lợi của cách mạng ở các nước thuộc địa khác",
+      "D": "Dựa vào sự giúp đỡ của các nước xã hội chủ nghĩa"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-134"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành được thắng lợi cần phải:",
+     "options": {
+      "A": "Thực hiện bằng con đường bạo lực",
+      "B": "Thực hiện bằng con đường bạo lực, kết hợp lực lượng chính trị của quần chúng với lực lượng vũ trang nhân dân",
+      "C": "Kết hợp lực lượng chính trị của quần chúng với lực lượng vũ trang nhân dân",
+      "D": "Dựa vào sự thắng lợi của cách mạng vô sản ở chính quốc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-135"
+    },
+    {
+     "q": "Luận điểm ”Công cuộc giải phóng anh em chỉ có thể thực hiện bằng sự nổ lực của bản thân anh em” là của ai?",
+     "options": {
+      "A": "Các Mác",
+      "B": "Ănghen",
+      "C": "Lênin",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-136"
+    },
+    {
+     "q": "Luận điểm \"Chủ nghĩa tư bản là một con đĩa có một cái vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi bám vào giai cấp vô sản ở các thuộc địa. Nếu muốn giết con vật ấy, người ta phải đồng thời cắt cả hai vòi” của Hồ Chí Minh được trích từ tác phẩm nào?",
+     "options": {
+      "A": "Bản Án Chế độ thực dân Pháp",
+      "B": "Báo Người Cùng khổ",
+      "C": "Đường Cách mệnh",
+      "D": "Tuyên ngôn độc lập"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-137"
+    },
+    {
+     "q": "Luận điểm ”Chủ nghĩa dân tộc là một động lực lớn của đất nước” của Hồ Chí Minh được trích từ tác phẩm nào?",
+     "options": {
+      "A": "Báo cáo Bắc kỳ, Trung Kỳ và Nam Kỳ",
+      "B": "Báo Người Cùng khổ",
+      "C": "Đường Cách mệnh",
+      "D": "Tuyên ngôn độc lập"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-138"
+    },
+    {
+     "q": "“Công nông là gốc của cách mệnh, còn học trò, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn cách mệnh của công nông” được Nguyễn Ái Quốc đề cập đến điều gì?",
+     "options": {
+      "A": "Phương pháp cách mạng",
+      "B": "Lực lượng cách mạng",
+      "C": "Nhiệm vụ của cách mạng",
+      "D": "Mục tiêu của cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-139"
+    },
+    {
+     "q": "Cuốn “Đường Cách mệnh” tập hợp các bài giảng của Nguyễn Ái Quốc tại các khoá huấn luyện chính trị được xuất bản tại đâu?",
+     "options": {
+      "A": "Pháp",
+      "B": "Liên-xô",
+      "C": "Việt Nam",
+      "D": "Trung Quốc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-140"
+    },
+    {
+     "q": "Theo Hồ Chí Minh độc lập, tự do là:",
+     "options": {
+      "A": "Quyền thiêng liêng của tất cả các dân tộc",
+      "B": "Quyền bất khả xâm phạm của tất cả các dân tộc",
+      "C": "Quyền tự quyết dân tộc",
+      "D": "Quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-141"
+    },
+    {
+     "q": "Theo Hồ Chí Minh độc lập, tự do quyền thiêng liêng và bất khả xâm phạm của tất cả các dân tộc vào thời gian nào?",
+     "options": {
+      "A": "Trong Cách mạng thánh Tám năm 1945",
+      "B": "Trong kháng chiến chống Mỹ",
+      "C": "Trong Kháng chiến chống Pháp",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-142"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, vận dụng chủ nghĩa Mác – Lênin cần phải:",
+     "options": {
+      "A": "Phù hợp với từng hoàn cảnh, từng đối tượng",
+      "B": "Trung thành tuyệt đối với chủ nghĩa Mác – Lênin",
+      "C": "Đảm bảo tính chính xác",
+      "D": "Kế thừa chủ nghĩa Mác – Lênin"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-143"
+    },
+    {
+     "q": "Kết hợp nhuần nhuyễn dân tộc với giai cấp, độc lập dân tộc và chủ nghĩa xã hội, phản ánh:",
+     "options": {
+      "A": "Quy luật khách quan của cách mạng giải phóng dân tộc trong thời đại cách mạng vô sản",
+      "B": "Mối quan hệ giữa mục tiêu giải phóng dân tộc, giải phóng giai cấp và con người",
+      "C": "Mối quan hệ giữa mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-144"
+    },
+    {
+     "q": "Cách mạng giải phóng dân tộc trong thời đại mới phải do ĐảngCộng sản lãnh đạo để:",
+     "options": {
+      "A": "Giác ngộ, tổ chức, tập hợp dân chúng; đoàn kết với vô sản và các dân tọc bị áp bức trên thế giới",
+      "B": "Đoàn kết với vô sản và các dân tộc bị áp bức trên thế giới.",
+      "C": "Đảng thay giai cấp công nhân giành chính quyền về tay nhân dân",
+      "D": "Lập ra chính quyền của dân, do dân, vì dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-145"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc, vì:",
+     "options": {
+      "A": "Kẻ thù ở thuộc địa yếu hơn kẻ thù của giai cấp vô sản ở chính quốc",
+      "B": "Lực lượng cách mạng ở thuộc địa đông và mạnh hơn lực lượng cách mạng ở chính quốc",
+      "C": "Nộc độc và sức sống của con rắn độc tư bản chủ nghĩa tập trung ở các nước thuộc địa hơn ở các nước chính quốc",
+      "D": "Các nước thuộc địa có sự giúp đỡ của quốc tế cộng sản"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-146"
+    },
+    {
+     "q": "Kiên trì con đường Hồ Chí Minh đã lựa chọn, nghĩa là:",
+     "options": {
+      "A": "Hội nhập với nền kinh tế thế giới",
+      "B": "Giữ vững nền độc lập dân tộc",
+      "C": "Thực hiện mực tiên độc lập gắn liền với chủ nghĩa xã hội",
+      "D": "Thực hiện triệt để cuộc cách mạng dân tộc dân chủ nhân dân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-147"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, thực chất của giải phóng giai cấp là:",
+     "options": {
+      "A": "Xóa bỏ giai cấp bóc lột với tư cách là giai cấp thống trị xã hội",
+      "B": "Tiêu diệt cá nhân những con người thuộc giai cấp bọc lột.",
+      "C": "Thay giai cấp thống trị này bằng giai cấp thống trị khác",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-148"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, giải phóng con người trước hết là:",
+     "options": {
+      "A": "Giải phóng quần chúng lao động",
+      "B": "Giải phóng giai cấp công nhân",
+      "C": "Giải phóng giai cấp nông dân",
+      "D": "Giải phóng dân tộc"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-149"
+    },
+    {
+     "q": "Giải phóng con người theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Giải phóng con người với tư cách từng cá nhân",
+      "B": "Giải phóng con người với tư cách là cả loài người",
+      "C": "Giải phóng con người với tư cách từng cá nhân và cả loài người",
+      "D": "Giải phóng con người với tư cách là cả dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-150"
+    },
+    {
+     "q": "Giải phóng dân tộc theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đánh đổ ách áp bức, thống trị của đế quốc thực dân giành độc lập dân tộc",
+      "B": "Đánh đổ ách áp bức, thống trị của đế quốc thực dân giành độc lập dân tộc, hình thành nhà nước dân tộc độc lập và tự do lựa chọn con đường phát triển của dân tộc phù hợp với xu thế của thời đại",
+      "C": "Đánh đỗ ách áp bức thống trị của đế quốc, thực dân giành độc lập dân tộc",
+      "D": "Đánh đổ địa chủ phong kiến đem lại ruộng đất cho nhân dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-151"
+    },
+    {
+     "q": "Theo Hồ Chí Minh: “Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người thống nhất nhau là tư tưởng cách mạng [........]”",
+     "options": {
+      "A": "Triệt để nhất",
+      "B": "An toàn nhất",
+      "C": "Phù hợp nhất.",
+      "D": "Thông minh nhất"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-152"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, chủ nghĩa cộng sản dễ thích ứng ở đâu hơn?",
+     "options": {
+      "A": "Ở các nước tư bản phát triển nhất",
+      "B": "Ở các nước châu Á, phương Đông",
+      "C": "Ở các nước Châu Âu",
+      "D": "Ở các nước lạc hậu"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-153"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng bạo lực là đấu tranh:",
+     "options": {
+      "A": "Kết hợp vũ trang và chính trị",
+      "B": "Vũ trang",
+      "C": "Chính trị",
+      "D": "Vừa vũ trang vừa hòa bình"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-154"
+    },
+    {
+     "q": "Hồ Chí Minh coi yếu tố nào là một động lực lớn của đất nước?",
+     "options": {
+      "A": "Chủ nghĩa yêu nước Việt Nam",
+      "B": "Chủ nghĩa dân tộc",
+      "C": "Chủ nghĩa cá nhân",
+      "D": "Giai cấp công nhân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-155"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, tư tưởng bạo lực cách mạng luôn thống nhất với yếu tố nào?",
+     "options": {
+      "A": "Tư tưởng nhân đạo hòa bình",
+      "B": "Cách mạng không ngừng",
+      "C": "Tư tưởng đấu tranh ngoại giao",
+      "D": "Đấu tranh chính trị"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-156"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […......] Đại hội IX của Đảng đã xác định tư tưởng Hồ Chí Minh “là [……] của Đảng và dân tộc ta”",
+     "options": {
+      "A": "Cẩm nâng",
+      "B": "Đường lối",
+      "C": "Tài sản quí báu",
+      "D": "Tài sản tinh thần to lớn"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-157"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc là sự nghiệp đoàn kết của:",
+     "options": {
+      "A": "Toàn dân, trên cơ sở liên minh công – nông",
+      "B": "Công nhân, nông dân và tầng lớp trí thức",
+      "C": "Giai cấp công nhân và nông dân",
+      "D": "Giai cấp công nhân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-158"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […......] theo tư tưởng Hồ Chí Minh. “Toàn quốc đồng bào hãy đúng dậy […......] mà tự giải phóng cho ta”",
+     "options": {
+      "A": "Dựa vào sự giúp đỡ quốc tế.",
+      "B": "Dựa vào sự đoàn kết toàn dân.",
+      "C": "Dưới sự lãnh đạo của Đảng.",
+      "D": "Đem sức ta."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-159"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […......] theo tư tưởng Hồ Chí Minh: “Toàn thể dân tộc Việt Nam quyết đem [….....] để giữ vững quyền tự do, độc lập ấy”",
+     "options": {
+      "A": "Tất cả tinh thần và lực lượng",
+      "B": "Tất cả tinh thần và lực lượng, tính mạng và của cải.",
+      "C": "Toàn bộ sức lực.",
+      "D": "Toàn bộ của cải."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-160"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […......] theo tư tưởng Hồ Chí Minh: “Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được [……], dân ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành”.",
+     "options": {
+      "A": "Nhanh chóng độc lập",
+      "B": "Thắng lợi",
+      "C": "Hoàn toàn độc lập",
+      "D": "Giải phóng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-161"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, khát vọng lớn nhất của dân tộc thuộc địa là gì?",
+     "options": {
+      "A": "Cơm áo và ruộng đất",
+      "B": "Hòa bình và ruộng đất",
+      "C": "Quyền bình đẳng",
+      "D": "Độc lập, tự do"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-162"
+    },
+    {
+     "q": "Ham muốn tột bậc của Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Nước được độc lập.",
+      "B": "Đồng bào ai cũng có cơm ăn, áo mặc, được học hành",
+      "C": "Dân được tự do.",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-163"
+    },
+    {
+     "q": "Tư tưởng cốt lõi trong tư tưởng Hồ Chí Minh về cách mạng Việt Nam là gì?",
+     "options": {
+      "A": "Tư tưởng về giải phóng dân tộc, giải phóng giai cấp, giải phóng con người.",
+      "B": "Tư tưởng về đạo đức cách mạng",
+      "C": "Tư tưởng về kết hợp sức mạnh dân tộc với sức mạnh thời đại",
+      "D": "Tư tưởng về độc lập dân tộc gắn liền với CNXH"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-164"
+    },
+    {
+     "q": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh là sự kết hợp nhuần nhuyễn giữa:",
+     "options": {
+      "A": "Dân tộc và giai cấp",
+      "B": "Chủ nghĩa yêu nước và chủ nghĩa quốc tế",
+      "C": "Độc lập dân tộc và chủ nghĩa xã hội",
+      "D": "Cách mạng thuộc địa với cách mạng vô sản"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-165"
+    },
+    {
+     "q": "Hồ Chí Minh nói câu “Không có gì quí hơn độc lập tự do” vào thời gian nào?",
+     "options": {
+      "A": "1945",
+      "B": "1954",
+      "C": "1960",
+      "D": "1966"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-166"
+    },
+    {
+     "q": "Ai là người khai phá tư tưởng độc lập dân tộc gắn liền với CNXH ở Việt Nam ?",
+     "options": {
+      "A": "V.I Lênin",
+      "B": "Đặng Tiểu Bình",
+      "C": "Hồ Chí Minh",
+      "D": "Phạm Văn Đồng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-167"
+    },
+    {
+     "q": "Động lực cơ bản và trực tiếp của cách mạng XHCN là gì?",
+     "options": {
+      "A": "Giai cấp nông dân",
+      "B": "Giai cấp công nhân",
+      "C": "Giai cấp tư sản",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-168"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, để phát huy sức mạnh cá nhân người lao động, cần phải:",
+     "options": {
+      "A": "Tác động vào nhu cầu và lợi ích của con người",
+      "B": "Tác động vào động lực chính trị - tinh thần của con người",
+      "C": "Tác động vào sở thích của cá nhân con người",
+      "D": "Tác động vào nguyện vọng và mong muốn của họ"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-169"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ là:",
+     "options": {
+      "A": "Xây dựng nền tảng vật chất và kỹ thuật của chủ nghĩa xã hội",
+      "B": "Xây dựng nền tảng vật chất và kỹ thuật cho chủ nghĩa xã hội; cải tạo xã hội cũ và xây dựng xã hội mới",
+      "C": "Cải tạo nền kinh tế cũ và xây dựng nền kinh tế mới",
+      "D": "Đập tan chế độ thực dân và phong kiến"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-170"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong thời kỳ quá độ, thành phần kinh tế phải đảm bảo ưu tiên cho nó phát triển là:",
+     "options": {
+      "A": "Kinh tế hợp tác xã",
+      "B": "Kinh tế tư bản tư nhân",
+      "C": "Kinh tế quốc doanh",
+      "D": "Kinh tế cá thể - tiểu chủ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-171"
+    },
+    {
+     "q": "Hồ Chí mInh đề cập đến chủ nghĩa xã hội nhiều nhất vào thời gian nào?",
+     "options": {
+      "A": "1920-1930",
+      "B": "1930 – 1945",
+      "C": "1945-1954",
+      "D": "1954-1969"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-172"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, mục tiêu của chủ nghĩa xã hội là:",
+     "options": {
+      "A": "Không ngững cải thiện đời sống nhân dân",
+      "B": "Không ngừng cải thiện và nâng cao đời sống của nhân dân lao động",
+      "C": "Không ngừng nâng cao đời sống nhân dân",
+      "D": "Đảm bảo quyền làm chủ của nhân dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-173"
+    },
+    {
+     "q": "Trong chế độ xã hội chủ nghĩa, theo Hồ Chí Minh: “Chủ nghĩa xã hội là lấy nhà máy, xe, lửa, ngân hàng làm [……]",
+     "options": {
+      "A": "Công hữu",
+      "B": "Sở hữu chung",
+      "C": "Của chung",
+      "D": "Tư hữu"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-174"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đấu tranh chống chủ nghĩa cá nhân nghĩa là:",
+     "options": {
+      "A": "Chỉ bảo vệ lợi ích của tập thể",
+      "B": "Bảo vệ lợi ích cá nhân",
+      "C": "Loại bỏ lợi ích cá nhân",
+      "D": "Không dày xéo lên lợi ích của cá nhân"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-175"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, động lực quan trọng nhất của chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Khoa học – kỹ thuật",
+      "B": "Con người",
+      "C": "Văn hóa",
+      "D": "Sự giúp đỡ của quốc tế"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-176"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ:",
+     "options": {
+      "A": "Do nhân dân lao động làm chủ",
+      "B": "Do nhân dân làm chủ",
+      "C": "Do giai cấp công nhân làm chủ",
+      "D": "Do giai cấp công nông làm chủ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-177"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nền kinh tế mà chúng ta xây dựng phải được tạo lập trên cơ sở:",
+     "options": {
+      "A": "Nền nông nghiệp hiện đại",
+      "B": "Nền công nghiệp hiện đại",
+      "C": "Khoa học kỹ thuật phát triển",
+      "D": "Chế độ công hữu về tư liệu sản xuất"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-178"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, kẻ thù hung ác của chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Tham ô, lãng phí",
+      "B": "Chủ nghĩa cá nhân",
+      "C": "Các lực lượng phản động",
+      "D": "Thói hư, tật xấu"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-179"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đặc trưng nổi bật của chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Khoa học – kỹ thuật phát triển",
+      "B": "Cơ cấu công – nông nghiệp hợp lý",
+      "C": "Sỡ hữu xã hội về tư liệu sản xuất",
+      "D": "Sỡ hữu tư nhân về tư liệu sản xuất"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-180"
+    },
+    {
+     "q": "Về tổ chức hợp tác xã, , Hồ Chí Minh nhấn mạnh nguyên tắc:",
+     "options": {
+      "A": "Làm đồng loạt",
+      "B": "Làm dần dần, từ thấp đến cao, tự nguyện, cùng có lợi, chống chủ quan, gò ép, hình thức",
+      "C": "Khẩn trương xây dựng cho được các hợp tác xã",
+      "D": "Làm nhanh chóng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-181"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống […...] đúng với tư tưởng Hồ Chí Minh: Việt Nam đi lên CNXH từ một nước thuộc địa nửa phong kiến […...]",
+     "options": {
+      "A": "Bỏ qua giai đoạn phát triển TBCN",
+      "B": "Bỏ qua chế độ TBCN",
+      "C": "Không kinh qua giai đoạn phát triển TBCN",
+      "D": "Xuyên qua CNTB"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-182"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống […...] đúng với tư tưởng Hồ Chí Minh: “Nông dân giàu thì nước ta giàu, […….] thịnh thì nước ta thịnh”",
+     "options": {
+      "A": "Công nghiệp",
+      "B": "Nông nghiệp",
+      "C": "Thương nghiệp",
+      "D": "Nông dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-183"
+    },
+    {
+     "q": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, Hồ Chí Minh chủ trương đối xử với giai cấp tư sản dân tộc như thế nào?",
+     "options": {
+      "A": "Không xóa bỏ quyền sở hữu về tư liệu sản xuất của họ",
+      "B": "Xóa bỏ quyền sở hữu về tư liệu sản xuất của họ",
+      "C": "Đưa họ vào kinh tế tập thể",
+      "D": "Đánh đổ họ với tư cách là giai cấp bóc lột"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-184"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, cách làm của chủ nghĩa xã hội là:",
+     "options": {
+      "A": "Phải dựa vào sự giúp đỡ của các nước xã hội chủ nghĩa",
+      "B": "Nhà nước phải ban phát từ trên xuống",
+      "C": "Đem tài dân, sức dân, của dân để làm lợi cho dân",
+      "D": "Dựa vào Nhà nước và sự giúp đỡ của các nước khác"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-185"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, con đường đi lên chủ nghĩa xã hội trong nông nghiệp bao gồm những bước:",
+     "options": {
+      "A": "Cải cách ruộng đất",
+      "B": "Xã hội hóa nông thôn",
+      "C": "Xây dựng hợp tác xã cấp thấp và cấp cao",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-186"
+    },
+    {
+     "q": "Hồ Chí Minh nói về loại hình hợp tác xã khi nào?",
+     "options": {
+      "A": "1920",
+      "B": "1927",
+      "C": "1945",
+      "D": "1954"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-187"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Để đảm bảo thực hiện thắng lợi CNXH ở Việt Nam trong thời kỳ quá độ, theo Hồ Chí Minh phải:",
+     "options": {
+      "A": "Tăng cường sự lãnh đạo của Đảng, vai trò quản lý của Nhà nước",
+      "B": "Đẩy mạnh quan hệ quốc tế",
+      "C": "Phát huy tính tích cực, chủ động của các tổ chức chính trị - xã hội",
+      "D": "Xây dựng đội ngũ cán bộ đủ sức, đủ tài"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-188"
+    },
+    {
+     "q": "Để đảm bảo thực hiện thắng lợi CNXH ở Việt Nam trong thời kỳ quá độ, theo Hồ Chí Minh phải:",
+     "options": {
+      "A": "Tăng cường sự lãnh đạo của Đảng, vai trò quản lý của Nhà nước",
+      "B": "Phát huy tính tích cực, chủ động của các tổ chức chính trị - xã hội",
+      "C": "Xây dựng đội ngũ cán bộ đủ sức, đủ tài",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-189"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, chủ nghĩa cộng sản dễ thích ứng ở đâu?",
+     "options": {
+      "A": "Các nước Châu Âu",
+      "B": "Các nước Châu Á, Phương Đông",
+      "C": "Các nước Tư bản phát triển",
+      "D": "Các nước kém phát triển"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-190"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, trong thời kỳ quá độ còn tồn tại các hình thức sở hữu:",
+     "options": {
+      "A": "Sỡ hữu nhà nước",
+      "B": "Sỡ hữu tập thế",
+      "C": "Sở hữu công cộng",
+      "D": "Sở hữu của người lao động và của nhà tư bản"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-191"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, trong thời kỳ quá độ còn tồn tại hình thức:",
+     "options": {
+      "A": "Sỡ hữu của nhà nước",
+      "B": "Sỡ hữu của người lao động riêng lẻ và sỡ hữu của nhà tư bản",
+      "C": "Sỡ hữu của hợp tác xã",
+      "D": "Sỡ hữu công hữu"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-192"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, muốn xây dựng chủ nghĩa xã hội, trước hết cần có cái gì?",
+     "options": {
+      "A": "Con người năng động, sáng tạo",
+      "B": "Con người xã hội chủ nghĩa",
+      "C": "Có cơ sở vật chất",
+      "D": "Có Đảng lãnh đạo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-193"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Làm theo năng lực, hưởng theo nhu cầu",
+      "B": "Làm theo nhu cầu, hưởng theo lợi ích",
+      "C": "Làm theo năng lực, hưởng theo lao động",
+      "D": "Phân phối bình quân cho tất cả mọi người"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-194"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, muốn cho chủ nghĩa xã hội được thực hiện, cần có những yếu tố nào?",
+     "options": {
+      "A": "Đất kỹ nghệ.",
+      "B": "Tất cả mọi người được phát triển hết khả năng của mình.",
+      "C": "Nông nghiệp",
+      "D": "Cả a,b,c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-195"
+    },
+    {
+     "q": "Chon phương án trả lời sai: Theo Hồ Chí Minh, để xác định bước đi và tìm cách làm cho chủ nghĩa xã hội phù hợp với Việt Nam cần phải:",
+     "options": {
+      "A": "Có thể tham khảo, học tập kinh nghiệm của các nước anh em",
+      "B": "Có người lãnh đạo xuất chúng",
+      "C": "Xuất phát từ điều kiện thực tế, đặc điểm dân tộc, nhu cầu và khả năng thực tế của nhân dân.",
+      "D": "Quán triệt các nguyên lý cư bản của chủ nghĩa Mác -Lênin"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-196"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đặc trưng nổi bật về chính trị của chủ nghĩa xã hội là gì?",
+     "options": {
+      "A": "Đảng Cộng sản lãnh đạo",
+      "B": "Mọi người được hưởng các quyền tự do dân chủ",
+      "C": "Thực hiện một nền dân chủ triệt để",
+      "D": "Mọi lợi ích đều từ nhân dân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-197"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nội dung nào được coi là nhiệm vụ trung tâm của thời kỳ quá độ lên chủ nghĩa xã hội:",
+     "options": {
+      "A": "Công nghiệp hóa",
+      "B": "Phát triển kinh tế",
+      "C": "Phát triển kinh tế và văn hóa",
+      "D": "Xây dựng thành công chủ nghĩa xã hội"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-198"
+    },
+    {
+     "q": "Teo Hồ Chí Minh, quá độ lên Chủ nghĩa xã hội ở Việt Nam là kiểu quá độ:",
+     "options": {
+      "A": "Trực tiếp",
+      "B": "Gián tiếp",
+      "C": "Vừa trực tiếp vừa gián tiếp",
+      "D": "Đặc biệt"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-199"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong mối quan hệ giữa hai nhiệm vụ cải tạo xã hội cũ và xây dựng xã hội mới thì:",
+     "options": {
+      "A": "Cải tạo xã hội cũ là nhiệm vụ trung tâm, chủ chốt",
+      "B": "Cải tạo xã hội cũ trước, xây xựng xã hội mới sau",
+      "C": "Xây dựng xã hội mới là trọng tâm, cốt yếu, chủ chốt, lâu dài",
+      "D": "Cải tạo xã hội cũ và xây dựng xã hội mới đều là nhiệm vụ trọng tâm"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-200"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, yếu tố nào là hạt nhân trong hệ động lực của chủ nghĩa xã hội?",
+     "options": {
+      "A": "Sự quản lý của nhà nước",
+      "B": "Sự lãnh đạo đúng đắn của Đảng",
+      "C": "Kinh tế",
+      "D": "Con người"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-201"
+    },
+    {
+     "q": "Đường lối công nghiệp hoá xã hội chủ nghĩa, hiện đại hoá ở nước ta được đề ra ở Đại hội nào của Đảng?",
+     "options": {
+      "A": "Đại hội III(1960)",
+      "B": "Đại hội V(1982)",
+      "C": "Đại hội IV(1976)",
+      "D": "Đại hội VI(1986)"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-202"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, tại sao cần thực hiện chế độ làm khoán dưới chủ nghĩa xã hội?",
+     "options": {
+      "A": "Khuyến khích được lợi ích của người lao động",
+      "B": "Có lợi cho nhà nước",
+      "C": "Kết hợp được lợi ích của người lao động, lợi ích của tập thể và nhà nước",
+      "D": "Khuyến khích được lợi ích của tập thể và xã hội"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-203"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta còn tồn tại mấy hình thức sở hữu?",
+     "options": {
+      "A": "2 hình thức",
+      "B": "3 hình thức",
+      "C": "4 hình thức",
+      "D": "5 hình thức"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-204"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta còn tồn tại mấy thành phần kinh tế?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-205"
+    },
+    {
+     "q": "Muốn phát huy động lực của chủ nghĩa xã hội, theo Hồ Chí Minh cần phải chống:",
+     "options": {
+      "A": "Chia rẽ, bè phái, mất đoàn kết, vô kỷ luật",
+      "B": "Chủ nghĩa cá nhân; tham ô, lãng phí, quan liêu; chia rẽ, bè phái, vô kỷ luật",
+      "C": "Tham ô, lãng phí, quan liêu",
+      "D": "Chủ nghĩa cá nhân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-206"
+    },
+    {
+     "q": "Hồ Chí Minh nói: \"Chủ nghĩa xã hội cộng với khoa học sẽ đưa loài người đến [............ ]\". Hãy điền vào ô trống để hoàn thiện câu trên.",
+     "options": {
+      "A": "Hạnh phúc vô tận;",
+      "B": "Tương lai xán lạn;",
+      "C": "Tự do;",
+      "D": "Sự phát triển toàn diện."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-207"
+    },
+    {
+     "q": "Tìm luận điểm không đúng với tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Công nghiệp hóa là con đường tất yếu phải đi của chúng ta",
+      "B": "Công nghiệp hóa phải bắt đầu từ xây dựng và phát triển công nghiệp nặng",
+      "C": "Công nghiệp hóa phải trên cơ sở xây dựng, phát triển một nền nông nghiệp toàn diện",
+      "D": "Công nghiệp hóa phải trên cơ sở pt công nghiệp nhẹ, tiểu thủ công nghiệp"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-208"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, biện pháp nào quan trọng nhất trong xây dựng chủ nghĩa xã hội?",
+     "options": {
+      "A": "Tranh thủ tối đa sự giúp đỡ, viện trợ quốc tế",
+      "B": "Kết hợp cải tạo xã hội cũ và xây dựng xã hội mới",
+      "C": "Huy động các nguồn lực sẵn có trong dân",
+      "D": "Kết hợp xây dựng và bảo vệ đất nước"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-209"
+    },
+    {
+     "q": "Đặc điểm nổi bật nhất của tình hình thế giới hiện nay là gì?",
+     "options": {
+      "A": "Có nguy cơ diễn ra chiến tranh thế giới thứ ba",
+      "B": "Nạn khủng bố hoành hành",
+      "C": "Xuất hiện các vấn đề toàn cầu",
+      "D": "Cuộc cách mạng khoa học và công nghệ phát triển mạnh mẽ."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-210"
+    },
+    {
+     "q": "Chọn phương án trả lời sai trong các nhận định sau đây:",
+     "options": {
+      "A": "Cách mạng khoa học và công nghệ thúc đẩy xu thế toàn cầu hóa",
+      "B": "Cách mạng khoa học và công nghệ làm xuất hiện các vấn đề toàn cầu",
+      "C": "Cách mạng khoa học và công nghệ là xu thế tất yếu của toàn cầu hóa",
+      "D": "Cách mạng khoa học và công nghệ thúc đẩy sự phát triển của thế giới"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-211"
+    },
+    {
+     "q": "Xu thế phát triển của chủ đạo của thế giới hiện nay là:",
+     "options": {
+      "A": "Đối đầu giữa các quốc gia và dân tộc",
+      "B": "Đụng độ giữa các nền văn minh và các nền văn hóa",
+      "C": "Hòa bình, hợp tác và phát triển.",
+      "D": "Xung đột dân tộc và tôn giáo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-212"
+    },
+    {
+     "q": "Thành tựu nổi bật nhất của Việt Nam về chính trị trong những năm đổi mới là:",
+     "options": {
+      "A": "Chính trị ổn định",
+      "B": "Phát triển theo định hướng xã hội chủ nghĩa",
+      "C": "GIữ vững độc lập tự chủ, kinh tế phát triển.",
+      "D": "Không có xung đột sắc tộc, tôn giáo"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-213"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, về bước đi trong thời kỳ quá độ, chúng ta phải:",
+     "options": {
+      "A": "Trải qua nhiều bước",
+      "B": "Không cần trải qua bước nào",
+      "C": "Làm thật mau và rầm rộ",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-214"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, về bước đi trong thời kỳ quá độ, chúng ta phải:",
+     "options": {
+      "A": "Theo bước đi của các nước xã hội chủ nghĩa",
+      "B": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ đó có bước đi phù hợp",
+      "C": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ có có bước đi phù hợp, đi bước nào vững chắc bước ấy",
+      "D": "Theo bước đi và cách làm của Liên Xô"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-215"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, để xác định bước đi trong thời kỳ quá độ, chúng ta phải:",
+     "options": {
+      "A": "Quán triệt các nguyên lý cơ bản của của chủ nghĩa Lênin về xây dựng chế độ mới, có thể tham khảo, học tập kinh nghiệm của các nước anh em",
+      "B": "Xuất phát từ điều kiện thực tế, đặc điểm dân tộc, nhu cầu và khả năng thực tế của nhân dân",
+      "C": "Cả a và b đều đúng",
+      "D": "Cả a và b đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-216"
+    },
+    {
+     "q": "Căn cứ vào thực tiến xây dựng chủ nghĩa xã hội ở Việt Nam, theo Hồ Chí Minh, độ dài của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
+     "options": {
+      "A": "15 năm",
+      "B": "20 năm",
+      "C": "100 năm",
+      "D": "Lâu dài"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-217"
+    },
+    {
+     "q": "Theo Hồ Chí Minh có mấy loại hình đi lên chủ nghĩa xã hội?",
+     "options": {
+      "A": "Một",
+      "B": "Hai",
+      "C": "Ba",
+      "D": "Bốn"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-218"
+    },
+    {
+     "q": "Theo Hồ Chí Minh Việt Nam quá độ lên chủ nghĩa xã hội thuộc loại hình nào?",
+     "options": {
+      "A": "Quá độ trực tiếp",
+      "B": "Quá độ gián tiếp",
+      "C": "Vừa trực tiếp, vừa gián tiếp",
+      "D": "Phát triển tuần tự"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-219"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
+     "options": {
+      "A": "Xây dựng nền tảng vật chất và kỷ thuật của chủ nghĩa xã hội",
+      "B": "Cải tạo nền kinh tế cũ và xây dựng nền kinh tế mới",
+      "C": "Không có phương án nào đúng",
+      "D": "Không có phương án nào sai TƯ TƯỞNG HỒ CHÍ MINH VỀ ĐẢNG CỘNG SẢN VIỆT NAM"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-220"
+    },
+    {
+     "q": "Đảng cộng sản Việt Nam ra đời ngày tháng năm nào, tại đâu?",
+     "options": {
+      "A": "Ngày 3/2/1930 tại Hương Cảng- Trung Quốc",
+      "B": "Ngày 3/2/1929 tại Tân Trào.",
+      "C": "Ngày 26/3/1931 tại Hương Cảng- Trung Quốc",
+      "D": "Ngày 3/2/1930 tại Pắc Pó"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-221"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh về Đảng Cộng sản được hình thành trên cơ sở nào?",
+     "options": {
+      "A": "Lý luận",
+      "B": "Thực tiễn",
+      "C": "Không có cơ sở nào",
+      "D": "Cả lý luận và thực tiễn"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-222"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng của:",
+     "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Nhân dân lao động",
+      "C": "Giai cấp nông dân",
+      "D": "Giai cấp công nhân, nhân dân lao động và của dân tộc Việt Nam"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-223"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, mục tiêu, lý tưởng của Đảng Cộng sản Việt Nam là:",
+     "options": {
+      "A": "Vì lợi ích của giai cấp công nhân",
+      "B": "Phụng sự tổ quốc, phục vụ nhân dân",
+      "C": "Xây dựng một nước Việt Nam giàu mạnh",
+      "D": "Đảng ta không có mục đích , lý tưởng nào"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-224"
+    },
+    {
+     "q": "Vì sao giai cấp nông dân không thể lãnh đạo được cuộc cách mạng XHCN?",
+     "options": {
+      "A": "Họ đông nhưng không mạnh.",
+      "B": "Họ không có chính đảng.",
+      "C": "Họ không đại diện cho PTSX tiên tiến",
+      "D": "Họ không có hệ tư tưởng độc lập và không đại diện cho PTSX tiên tiến"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-225"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, vai trò lãnh đạo của giai cấp công nhân trong cách mạng Việt Nam do yếu tố nào quyết định?",
+     "options": {
+      "A": "Do ý muốn của Đảng cộng sản",
+      "B": "Do số lượng giai cấp công nhân",
+      "C": "Do đặc tính cuả giai cấp công nhân",
+      "D": "Do ý muốn của giai cấp công nhân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-226"
+    },
+    {
+     "q": "Ai là người chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam?",
+     "options": {
+      "A": "Nguyễn Ái Quốc",
+      "B": "Trường Chinh",
+      "C": "Lê Hồng Phong",
+      "D": "Trần Phú"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-227"
+    },
+    {
+     "q": "Đại biểu các tổ chức nào đã tham dự Hội nghị thành lập Đảng năm 1930?",
+     "options": {
+      "A": "Đông Dương CS Đảng, An Nam CS Đảng và Đông Dương CS Liên Đoàn",
+      "B": "Đông Dương Cộng Sản Đảng và An Nam cộng sản Đảng",
+      "C": "An Nam Cộng sản Đảng và Đông Dương Cộng Sản Liên Đoàn",
+      "D": "Đông Dương Cộng Sản Đảng và Đông Dương Cộng Sản Liên Đoàn."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-228"
+    },
+    {
+     "q": "Đảng ta có tên gọi Đảng Lao động Việt Nam từ khi nào?",
+     "options": {
+      "A": "1941",
+      "B": "1945",
+      "C": "1951",
+      "D": "1955"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-229"
+    },
+    {
+     "q": "Khi mới thành lập, Đảng ta có tên gọi là gì?",
+     "options": {
+      "A": "Đảng Cộng sản Đông Dương",
+      "B": "Đảng Cộng sản Việt Nam",
+      "C": "Đảng Lao động Việt Nam",
+      "D": "An Nam Cộng sản Đảng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-230"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, một trong những nguyên tắc tổ chức và sinh hoạt Đảng cơ bản đó là:",
+     "options": {
+      "A": "Thiểu số phục tùng đa số",
+      "B": "Biểu quyết hoặc bỏ phiếu kín",
+      "C": "Cấp dưới phục tùng cấp trên",
+      "D": "Tập trung dân chủ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-231"
+    },
+    {
+     "q": "Bản chất giai cấp công nhân của Đảng Cộng sản Việt Nam thể hiện ở:",
+     "options": {
+      "A": "Nền tảng lý luận, mục tiêu, nguyên tắc tổ chức của Đảng",
+      "B": "Mục tiêu của Đảng",
+      "C": "Số lượng đảng viên trong Đảng",
+      "D": "Trình độ đảng viên trong Đảng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-232"
+    },
+    {
+     "q": "Chon câu trả lời đúng nhất theo tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Đảng Cộng sản Việt Nam là Đảng của giai cấp công nhân",
+      "B": "Đảng Cộng sản Việt Nam là Đảng của nhân dân lao động",
+      "C": "Đảng Cộng sản Việt Nam là Đảng của giai cấp công nhân, nhân dân lao động và của dân tộc Việt Nam",
+      "D": "Đảng Cộng sản Việt Nam là Đảng của giai cấp công nông"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-233"
+    },
+    {
+     "q": "Chọn câu trả lời sai theo tư tưởng Hồ Chí Minh về nguyên tắc xây dựng Đảng Cộng sản Việt Nam?",
+     "options": {
+      "A": "Tập trung dân chủ",
+      "B": "Thiểu số phục tùng đa số",
+      "C": "Tự phê bình và phê bình",
+      "D": "Đoàn kết thống nhất trong Đảng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-234"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam phải được xây dựng theo:",
+     "options": {
+      "A": "3 nguyên tắc",
+      "B": "4 nguyên tắc",
+      "C": "5 nguyên tắc",
+      "D": "6 nguyên tắc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-235"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân, Đảng phải chăm lo mối quan hệ giữa Đảng với nhân dân là nhằm:",
+     "options": {
+      "A": "Xác định vị thế cầm quyền của Đảng",
+      "B": "Xác định năng lực cầm quyền của Đảng",
+      "C": "Xác định phương thức cầm quyền của Đảng",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-236"
+    },
+    {
+     "q": "Nguyên tắc xây dựng Đảng kiểu mới theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Tập trung dân chủ; Tập thể lãnh đạo cá nhân phụ trách;",
+      "B": "Tự phê bình và phê bình",
+      "C": "Đoàn kết thống nhất trong Đảng",
+      "D": "Tất cả các nguyên tắc đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-237"
+    },
+    {
+     "q": "Luận điểm: “Đảng muốn vững thì phải có chủ nghĩa làm côt, trong Đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa như người không có trí khôn, tàu không có bản chỉ nam”, được trích từ tác phẩm nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Tuyên ngôn độc lập",
+      "B": "Điều lệ vắn tắt",
+      "C": "Đường Cách mệnh",
+      "D": "Thường thức Chính trị"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-238"
+    },
+    {
+     "q": "Đảng Cộng sản Việt Nam trở thành Đảng cầm quyền năm nào?",
+     "options": {
+      "A": "1930",
+      "B": "1945",
+      "C": "1951",
+      "D": "1975"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-239"
+    },
+    {
+     "q": "Hồ Chí Minh đã xác định: “Đảng ta là một đảng cầm quyền” trong văn kiên nào?",
+     "options": {
+      "A": "Chánh cương vắn tắt của Đảng",
+      "B": "Bác cáo Chính trị tại Đại hội đại biểu toàn quốc lần thứ II của Đảng",
+      "C": "Đường Cách mệnh",
+      "D": "Di chúc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-240"
+    },
+    {
+     "q": "\"Chúng ta làm cách mệnh thì cũng phải liên lạc tất cả những đảng cách mệnh trong thế giới để chống lại tư bản và đế quốc chủ nghĩa\". Câu nói đó được Nguyễn Ái Quốc viết trong tác phẩm nào?",
+     "options": {
+      "A": "Bản án chế độ thực dân Pháp",
+      "B": "Đường cách mệnh",
+      "C": "V. I. Lênin và các dân tộc thuộc địa",
+      "D": "Trung Quốc và Thanh niên Trung Quốc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-241"
+    },
+    {
+     "q": "\"Trứớc hết phải có Đảng cách mệnh để trong thì vận động và tổ chức dân chúng, người thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi.\" Câu nói đó được Nguyễn Ái Quốc viết trong tác phẩm nào?",
+     "options": {
+      "A": "Đường cách mệnh",
+      "B": "Sửa đổi lối làm việc",
+      "C": "Đây “công lý” của thực dân Pháp ở Đông Dương",
+      "D": "V. I. Lênin và Phương Đông"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-242"
+    },
+    {
+     "q": "Luận điểm: “Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân” được trích từ tác phẩm nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Sửa đổi lối làm việc",
+      "B": "Di chúc",
+      "C": "Đường Cách mệnh",
+      "D": "Thường thức Chính trị"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-243"
+    },
+    {
+     "q": "Quan điểm: “Đảng là đạo đức, là văn minh” được Hồ Chí Minh trình bày trong tác phẩm nào?",
+     "options": {
+      "A": "Bác cáo Chính trị tại Đại hội đại biểu toàn quốc lần thứ II của Đảng",
+      "B": "Bài nói chuyện tại lễ kỷ niệm 30 năm thành lập Đảng",
+      "C": "Sách lược vắn tắt",
+      "D": "Đường Cách mệnh"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-244"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, trong quan hệ với quần chúng, Đảng phải:",
+     "options": {
+      "A": "Luôn nghe theo quần chúng",
+      "B": "Thực hiện theo yêu cầu của quần chúng",
+      "C": "Không được theo đuôi quần chúng",
+      "D": "Luôn lắng nghe và thực hiện theo yêu cầu của quần chúng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-245"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nguy cơ lớn nhất của một đảng cầm quyền là:",
+     "options": {
+      "A": "Diến biến hòa bình",
+      "B": "Chệch hướng",
+      "C": "Sai lầm về đường lối và sự suy thoái đạo đức của cán bộ, đảng viên.",
+      "D": "Tụt hậu"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-246"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống […...]: Trong Di chúc, Hồ Chí Minh đã xác định: “Đảng ta là một đảng cầm quyền. Mỗi đảng viên phải thực sự thấm nhuần [……]”.",
+     "options": {
+      "A": "Mục tiêu của Đảng",
+      "B": "Nền tảng tư tưởng của Đảng",
+      "C": "Đường lối của Đảng",
+      "D": "Đạo đức cách mạng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-247"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, luận điểm Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp giữa chủ nghĩa MácLênin với phong trào công nhân và phong trào yêu nước là:",
+     "options": {
+      "A": "Xác định nhiệm vụ của Đảng",
+      "B": "Xác định bản chất của Đảng",
+      "C": "Xác định nguồn gốc ra đời của Đảng",
+      "D": "Xác định năng lực của Đảng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-248"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, luận điểm Đảng Cộng sản Việt Nam là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đi đến thắng lợi là:",
+     "options": {
+      "A": "Xác định vị thế cầm quyền của Đảng",
+      "B": "Xác định bản chất của Đảng",
+      "C": "Xác định vai trò lãnh đạo của Đảng",
+      "D": "Xác định nhiệm vụ của Đảng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-249"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, luận điểm Đảng Cộng sản Việt Nam là Đảng của giai cấp công nhân, đồng thời là Đảng của nhân dân lao động và của dân tộc Việt Nam nhằm:",
+     "options": {
+      "A": "Xác định vị thế cầm quyền của Đảng",
+      "B": "Xác định bản chất của Đảng",
+      "C": "Xác định nguồn gốc ra đời của Đảng",
+      "D": "Xác định năng lực của Đảng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-250"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin ”làm cốt”, nghĩa là:",
+     "options": {
+      "A": "Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng",
+      "B": "Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin làm chủ trương, đường lối",
+      "C": "Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác – Lênin làm học thuyết của Đảng",
+      "D": "Đảng Cộng sản Việt Nam phải căn cứ hoàn toàn vào chủ nghĩa Mác – Lênin để lãnh đạo cách mạng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-251"
+    },
+    {
+     "q": "Nguyễn Ái Quốc đã trích dẫn luận điểm nổi tiếng của V. I. Lênin : \"không có lý luận cách mệnh thì không có cách mệnh vận động ... chỉ có theo lý luận cách mệnh tiền phong, Đảng cách mệnh mới làm nổi trách nhiệm cách mệnh tiền phong\" câu nói được ghi ở trang đầu tiên của cuốn sách nào?",
+     "options": {
+      "A": "Bản án chế độ thực dân Pháp",
+      "B": "Nhật ký trong tù Việt Nam",
+      "C": "Đường cách mệnh",
+      "D": "V. I. Lênin và các dân tộc thuộc địa"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-252"
+    },
+    {
+     "q": "\"Công nông là gốc cách mệnh, còn học trò, nhà buôn nhỏ, địa chủ nhỏ, ... là bầu bạn cách mệnh của công nông\". Nguyễn ái Quốc viết câu đó trong tác phẩm nào?",
+     "options": {
+      "A": "Bản án chế độ thực dân Pháp",
+      "B": "Nông dân Trung Quốc",
+      "C": "V. I. Lênin và Phương Đông",
+      "D": "Đường cách mệnh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-253"
+    },
+    {
+     "q": "“Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do”. Hồ Chí Minh nói câu đó trong văn kiện nào?",
+     "options": {
+      "A": "Quân lệnh số 1 của Uỷ ban khởi nghĩa toàn quốc.",
+      "B": "Lời kêu gọi Tổng khởi nghĩa của Hồ Chí Minh",
+      "C": "Hiệu triệu Tổng khởi nghĩa của Tổng bộ Việt Minh.",
+      "D": "Lời kêu gọi Toàn quốc kháng chiến của Hồ Chí Minh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-254"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, mục đích, lý tưởng của Đảng cầm quyền là:",
+     "options": {
+      "A": "Xây dựng một nước Việt Nam giàu mạnh",
+      "B": "Vì lợi ích của Tổ quốc, của nhân dân",
+      "C": "Xây dựng thành công chủ nghĩa xã hội",
+      "D": "Không tham ô, tham những"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-255"
+    },
+    {
+     "q": "Tại sao nói Đảng Cộng sản Việt Nam ra đời đánh dấu bước ngoặt quyết định của cách mạng Việt Nam?",
+     "options": {
+      "A": "Vì đó là một tất yếu lịch sử, phản ánh đúng xu thế khách quan của lịch sử cách mạng Việt Nam.",
+      "B": "Vì nó đã chấm dứt thời kỳ khủng hoảng về đường lối cứu nước của cách mạng Việt Nam, đánh dấu sự chín muồi và tự giác của phong trào công nhân Việt Nam",
+      "C": "Vì Đảng ra đời đã đưa giai cấp công nhân lên vũ đài chính trị nắm quyền lãnh đạo cách mạng Việt Nam, đưa cách mạng nước ta đi từ thắng lợi này đến thắng lợi khác.",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-256"
+    },
+    {
+     "q": "Đại biểu các tổ chức Cộng sản nào đã tham dự Hội nghị thành lập Đảng năm 1930?",
+     "options": {
+      "A": "Đông Dương Cộng Sản Đảng, An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên Đoàn",
+      "B": "Đông Dương Cộng Sản Đảng và An Nam cộng sản Đảng",
+      "C": "An Nam cộng sản Đảng và Đông Dương Cộng Sản Liên Đoàn",
+      "D": "Đông Dương Cộng Sản Đảng và Đông Dương Cộng Sản Liên Đoàn."
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-257"
+    },
+    {
+     "q": "Mâu thuẫn cơ bản và chủ yếu ở Việt Nam đầu thế kỷ XX là mâu thuẫn nào?",
+     "options": {
+      "A": "Mâu thuẫn giữa giai cấp nông dân với giai cấp địa chủ phong kiến.",
+      "B": "Mâu thuẫn giữa giai cấp công nhân với giai cấp tư sản",
+      "C": "Mâu thuẫn giữa giai cấp công nhân và nông dân với đế quốc phong kiến",
+      "D": "Mâu thuẫn giữa dân tộc Việt Nam với đế quốc xâm lược và tay sai của chúng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-258"
+    },
+    {
+     "q": "Khi nào phong trào công nhân Việt Nam hoàn toàn trở thành một phong trào tự giác?",
+     "options": {
+      "A": "Năm 1920 (tổ chức công hội ở Sài Gòn được thành lập)",
+      "B": "Năm 1925 (Cuộc bãi công Ba Son )",
+      "C": "Năm 1929 (sự ra đời của ba tổ chức Cộng sản )",
+      "D": "Năm 1930 (Đảng cộng sản Việt Nam ra đời)."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-259"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống […...] Trong xây dựng Đảng, Hồ Chí Minh xác định: “Mục đích phê bình cốt để [……], giúp nhau tiến bộ”.",
+     "options": {
+      "A": "Sửa chữa sai lầm",
+      "B": "Giúp nhau sữa chữa",
+      "C": "Chỉ ra sai lầm",
+      "D": "Giúp nhau cải tạo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-260"
+    },
+    {
+     "q": "Theo Hồ Chí Minh: “Đảng có vững, [……] mới thành công, cũng như người cầm lái có vững thì [……]”.",
+     "options": {
+      "A": "Cách mệnh; thuyền chạy;",
+      "B": "Cách mạng; thuyền chạy",
+      "C": "Cách mạng; thuyền mới chạy;",
+      "D": "Cách mệnh; thuyền mới chạy"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-261"
+    },
+    {
+     "q": "Đông Dương Cộng Sản Đảng và An Nam Cộng Sản Đảng được ra đời từ Tổ chức nào?",
+     "options": {
+      "A": "Tân việt cách mạng Đảng",
+      "B": "Việt Nam cách mạng đồng chí hội",
+      "C": "Hội Việt Nam cách mạng Thanh niên",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-262"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp giữa chủ nghĩa Mác- Lênin, phong trào công nhân và:",
+     "options": {
+      "A": "Phong trào giải phóng dân tộc",
+      "B": "Phong trào vì hoà bình",
+      "C": "Phong trào yêu nước",
+      "D": "Phong trào đoàn kết dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-263"
+    },
+    {
+     "q": "Ai là Tổng Bí thư đầu tiên của Đảng Cộng sản Việt Nam?",
+     "options": {
+      "A": "Hồ Chí Minh",
+      "B": "Trần Văn Cung",
+      "C": "Trần Phú",
+      "D": "Lê Hồng Phong"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-264"
+    },
+    {
+     "q": "Giai cấp nào không có hệ tư tưởng riêng?",
+     "options": {
+      "A": "Giai cấp tư sản",
+      "B": "Giai cấp nông dân",
+      "C": "Giai cấp vô sản",
+      "D": "Giai cấp phong kiến"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-265"
+    },
+    {
+     "q": "Ai là người sáng lập và rèn luyện Đảng Cộng sản việt Nam?",
+     "options": {
+      "A": "Nguyễn Ái Quốc",
+      "B": "Trường Chinh",
+      "C": "Trần Phú",
+      "D": "Nguyễn Văn Linh"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-266"
+    },
+    {
+     "q": "Mặt trận Việt Nam độc lập đồng minh (Mặt trận Việt Minh) được thành lập năm nào?",
+     "options": {
+      "A": "1940",
+      "B": "1941",
+      "C": "1942",
+      "D": "1943"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-267"
+    },
+    {
+     "q": "Phong trào Đông Du (1906 -1908) do ai lãnh đạo?",
+     "options": {
+      "A": "Hồ Chí Minh",
+      "B": "Phan Chu Trinh",
+      "C": "Phan Bội Châu",
+      "D": "Nguyễn Thái Học"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-268"
+    },
+    {
+     "q": "Liên minh giữa giai cấp công nhân, nông dân và tầng lớp trí thức là do:",
+     "options": {
+      "A": "Mong muốn của công nhân",
+      "B": "Do đòi hỏi khách quan của công nhân, nông dân và trí thức",
+      "C": "Yêu cầu của trí thức",
+      "D": "Yêu cầu của nông dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-269"
+    },
+    {
+     "q": "Đảng cộng sản Việt Nam là đội tiên phong của […. …] Việt Nam, đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của cả dân tộc.",
+     "options": {
+      "A": "Giai cấp công nhân.",
+      "B": "Giai cấp tư sản",
+      "C": "Giai cấp nông dân",
+      "D": "Giai cấp tiểu tư sản"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-270"
+    },
+    {
+     "q": "Luận điểm sau đây là của ai? “Đảng là trí tuệ, lương tâm, danh dự của dân tộc và thời đại”",
+     "options": {
+      "A": "Các Mác",
+      "B": "Ăng ghen",
+      "C": "Lênin",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-271"
+    },
+    {
+     "q": "Theo Hồ Chí Minh: “Đảng CS Việt Nam ra đời là sản phẩm của sự kết hợp của chủ nghĩa Mác – Lênin, với phong trào công nhân và […. …] ở nước ta vào những năm cuối thập kỷ của thế kỷ XX”.",
+     "options": {
+      "A": "Phong trào nông dân",
+      "B": "Phong trào yêu nước",
+      "C": "Phong trào trí thức",
+      "D": "Phong trào dân chủ"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-272"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, Đảng phải thường xuyên tự đổi mới, tự chỉnh đốn về mặt:",
+     "options": {
+      "A": "Chính trị.",
+      "B": "Tư tưởng",
+      "C": "Tổ chức",
+      "D": "Cả chính trị, tư tưởng và tổ chức"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-273"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đến thắng lợi là:",
+     "options": {
+      "A": "Đại đoàn kết dân tộc",
+      "B": "Đoàn kết quốc tế",
+      "C": "Sự giúp đỡ của Quốc tế cộng sản",
+      "D": "Sự lãnh đạo của Đảng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-274"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, luận điểm Đảng Cộng sản Việt Nam là Đảng của giai cấp công nhân, đồng thời là Đảng của nhân dân lao động và của dân tộc Việt Namnhằm:",
+     "options": {
+      "A": "Xác định vị thế cầm quyền của Đảng",
+      "B": "Xác định vai trò lãnh đạo của Đảng",
+      "C": "Xác định bản chất giai cấp công nhân của Đảng",
+      "D": "Xác định nhiệm vụ của Đảng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-275"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nền tảng tư tưởng của Đảng phải dựa trên:",
+     "options": {
+      "A": "Chủ nghĩa Mác – Lênin",
+      "B": "Nguyên tắc tập trung dân chủ",
+      "C": "Nguyên tắc tự phê bình và phê bình",
+      "D": "Đại đoàn kết dân tộc CHƯƠNG5"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-276"
+    },
+    {
+     "q": "Tư tưởng đại đoàn kết dân tộc của Hồ Chí Minh được hình thành trên dựa trên cơ sở nà:",
+     "options": {
+      "A": "Từ truyền thống đoàn kết nhân ái, tinh thần gắn kết cộng đồng dân tộc Việt Nam",
+      "B": "Từ quan điểm của chủ nghĩa Mác –Lênin về vai trò của quần chúng nhân dân",
+      "C": "Từ thực tiễn thành công và thất bại của phong trào cách mạng Việt Nam và thế giới",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-277"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc có mấy luận điểm:",
+     "options": {
+      "A": "3 luận điểm",
+      "B": "4 luận điểm",
+      "C": "5 luận điểm",
+      "D": "6 luận điểm"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-278"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, Mặt trận Dân tộc thống nhất là:",
+     "options": {
+      "A": "Tổ chức của giai cấp nông dân",
+      "B": "Tổ chức của giai cấp công nhân",
+      "C": "Tổ chức của công nhân và nông dân",
+      "D": "Tổ chức của các tầng lớp nhân dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-279"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc là:",
+     "options": {
+      "A": "Là nhiệm vụ hàng đầu của cách mạng",
+      "B": "Là nhiệm vụ quan trọng nhất của cách mạng",
+      "C": "Là mục tiêu, nhiệm vụ hàng đầu của cách mạng, của dân tộc",
+      "D": "Là mục tiêu của cách mạng"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-280"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là:",
+     "options": {
+      "A": "Liên minh công – nông",
+      "B": "Liên minh công – nông – lao động trí óc",
+      "C": "Liên minh công – nông và các lực lượng khác",
+      "D": "Liên minh công – nông và các tầng lớp khác"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-281"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, lực lượng chủ yếu của khối đại đoàn kết dân tộc là:",
+     "options": {
+      "A": "Công nhân",
+      "B": "Công nhân – nông dân",
+      "C": "Công nhân, nông dân, lao động trí óc",
+      "D": "Học trò, nhà buôn"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-282"
+    },
+    {
+     "q": "Sức mạnh dân tộc trong tư tưởng Hồ Chí Minh, bao gồm:",
+     "options": {
+      "A": "Chủ nghĩa yêu nước",
+      "B": "Văn hóa truyền thống Việt Nam",
+      "C": "Tinh thần đoàn kết, ý thức đấu tranh cho độc lập dân tộc",
+      "D": "Tất cả các phương án đếu đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-283"
+    },
+    {
+     "q": "Sức mạnh đoàn kết quốc tế trong tư tưởng Hồ Chí Minh, bao gồm:",
+     "options": {
+      "A": "Sức mạnh liên minh chiến đấu giữa lao động ở các nước thuộc địa và lao động thuộc địa với vô sản chính quốc",
+      "B": "Sức mạnh của giai cấp vô sản, cacha mạng vô sản và Đảng Cộng sản",
+      "C": "Sứa mạnh của ba dòng thác cách mạng và tiến bộ khoa học công nghệ",
+      "D": "Tất cả các phương án đếu đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-284"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, Mặt trận Dân tộc thống nhất phải dựa trên cơ sở:",
+     "options": {
+      "A": "Đảm bảo lợi lích tối cao của dân tộc, quyền lợi cơ bản của các tầng lớp nhân dân",
+      "B": "Đảm bảo quyền lợi cơ bản của công – nông",
+      "C": "Đảm bảo lợi ích của nhân dân lao động",
+      "D": "Đảm bảo lợi ích tối cao của giai cấp công nhân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-285"
+    },
+    {
+     "q": "Tìm yếu tố không nằm trong Mặt trận Dân tộc thống nhất?",
+     "options": {
+      "A": "Đảng Cộng sản",
+      "B": "Nhà nước xã hội chủ nghĩa",
+      "C": "Các tổ chức chính trị - xã hội",
+      "D": "Tòa án nhân dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-286"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đoàn kết quốc tế có vai trò như thế nào đối với thắng lợi của cách mạng:",
+     "options": {
+      "A": "Là vấn đề có ý nghĩa chiến lược quyết định sự thắng lợi",
+      "B": "Quyết đinh",
+      "C": "Vừa quan trọng vừa quyết định",
+      "D": "Quan trọng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-287"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc là:",
+     "options": {
+      "A": "Đoàn kết công – nông – lao động trí óc",
+      "B": "Đoàn kết công – nông và các tầng lớp khác trong xã hội",
+      "C": "Đoàn kết công – nông",
+      "D": "Đoàn kết toàn dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-288"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, trong Mặt trận Dân tộc thống nhất, Đảng Cộng sản là:",
+     "options": {
+      "A": "Vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận Dân tộc thống nhất.",
+      "B": "Lực lượng lãnh đạo Mặt trận Dân tộc thống nhất",
+      "C": "Thành viên của Mặt trận Dân tộc thống nhất",
+      "D": "Đại biểu của giai cấp công nhân trong Mặt trận Dân tộc thống nhất."
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-289"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Chính sách ngoại giao của Chính phủ thì chỉ có một điều tức là thân thiện với [……] trên thế giới để giữ gìn hòa bình”",
+     "options": {
+      "A": "Các nước xã hội chủ nghĩa",
+      "B": "Các nước lớn",
+      "C": "Tất cả các nước dân chủ",
+      "D": "Mọi nước"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-290"
+    },
+    {
+     "q": "Tên khối đoàn kết dân tộc do Hội nghị Trung ương Đảng lần thứ 6 (11/1939) xác định là mặt trận nào?",
+     "options": {
+      "A": "Mặt trận dân tộc giải phóng",
+      "B": "Mặt trận dân chủ Đông Dương",
+      "C": "Mặt trận dân tộc thống nhất phản đế Đông Dương",
+      "D": "Mặt trận Việt Minh"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-291"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giũ gìn [……]”",
+     "options": {
+      "A": "Tài sản của mình",
+      "B": "Nhân cách của mình",
+      "C": "Tính mạng của mình",
+      "D": "Con ngươi của mắt mình"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-292"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, một trong những nhân tố đóng vai trò quyết định thắng lợi của cách mạng là:",
+     "options": {
+      "A": "Đoàn kết quốc tế",
+      "B": "Sự giúp đỡ của các nước xã hội chủ nghĩa",
+      "C": "Đoàn kết dân tộc",
+      "D": "Đoàn kết dân tộc kết hợp với đoàn kết quốc tế"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-293"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, một trong những nguyên tắc đoàn kết quốc tế là:",
+     "options": {
+      "A": "Không dùng vũ lực và đe doạ dùng vũ lực",
+      "B": "Các bên cùng có lợi",
+      "C": "Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý, có tình.",
+      "D": "Có đi, có lại"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-294"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, yếu tố nào được xác định là mục tiêu, nhiệm vụ hàng đầu của Đảng, của dân tộc?",
+     "options": {
+      "A": "Đoàn kết dân tộc kết hợp với đoàn kết quốc tế",
+      "B": "Đoàn kết quốc tế",
+      "C": "Giải phóng dân tộc",
+      "D": "Đại đoàn kết dân tộc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-295"
+    },
+    {
+     "q": "Chọn câu trả lời đúng với tư tưởng Hồ Chí Minh?",
+     "options": {
+      "A": "Đại đoàn kết dân tộc là vấn đề sách lược",
+      "B": "Đại đoàn kết dân tộc là thủ đoạn chính trị",
+      "C": "Đại đoàn kết dân tộc là vấn đề chiến lược",
+      "D": "Đại đoàn kết dân tộc là vấn đề cấp bách"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-296"
+    },
+    {
+     "q": "Chủ trương trong quan hệ quốc tế của Việt Nam hiện nay là:",
+     "options": {
+      "A": "Việt Nam sẵn sàng là bạn của các nước trong cộng đồng quốc tế.",
+      "B": "Việt Nam muốn là bạn, là đối tác của các nước trong cộng đồng quốc tế.",
+      "C": "Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế.",
+      "D": "Việt Nam sẵn sàng là bạn tin cậy của các nước trong cộng đồng quốc tế."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-297"
+    },
+    {
+     "q": "Mặt trận Việt Nam độc lập đồng minh (Việt Minh) được thành lập vào thời gian nào?",
+     "options": {
+      "A": "19/5/1940",
+      "B": "19/5/1941",
+      "C": "19/5/1942",
+      "D": "19/5 /1945"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-298"
+    },
+    {
+     "q": "Mặt trận Liên -Việt được thành lập vào thời gian nào?",
+     "options": {
+      "A": "1941",
+      "B": "1945",
+      "C": "1951",
+      "D": "1960"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-299"
+    },
+    {
+     "q": "Mặt trận Tổ Quốc Việt Nam được thành lập vào thời gian nào?",
+     "options": {
+      "A": "1941",
+      "B": "1945",
+      "C": "1951",
+      "D": "1955"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-300"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] để hoàn chỉnh câu thơ của Hồ Chí Minh: “Rằng đây bốn bể một nhà [………] đều là anh em”",
+     "options": {
+      "A": "Lao động thế giới",
+      "B": "Bốn phương vô sản",
+      "C": "Đông tây nam bắc",
+      "D": "Vàng đen trắng đỏ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-301"
+    },
+    {
+     "q": "Trong kháng chiến Chống Mỹ, Hồ Chí Minh đã thành công trong việc xây dựng loại mặt trận nào?",
+     "options": {
+      "A": "Mặt trận đại đoàn kết dân tộc",
+      "B": "Mặt trận đoàn kết ba nước Đông Dương",
+      "C": "Mặt trận nhân dân tiến bộ thế giới đoàn kết với Việt Nam",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-302"
+    },
+    {
+     "q": "Động lực chủ đạo của sự phát triển nước ta hiện nay là gì?",
+     "options": {
+      "A": "Đại đoàn kết dân tộc",
+      "B": "Sự ủng hộ quốc tế",
+      "C": "Khoa học công nghệ",
+      "D": "Vốn đầu tư nước ngoài"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-303"
+    },
+    {
+     "q": "Trong tư tưởng Hồ Chí Minh, lực lượng chủ yếu của khối đại đoàn kết dân tộc là:",
+     "options": {
+      "A": "Công nhân",
+      "B": "Học trò, nhà buôn",
+      "C": "Công nhân – nông dân",
+      "D": "Công nhân, nông dan, lao động trí óc"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-304"
+    },
+    {
+     "q": "Luận điểm: “Cách mệnh An Nam cũng là một bộ phận trong cách mệng thế giới. Ai làm cách mệnh trong thế giới đều là đồng chí của dân An Nam cả” được trích từ tác phẩm nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Đông Dương (1923-1924)",
+      "B": "Bản án chế dộ thực dân Pháp",
+      "C": "Đường Cách mệnh",
+      "D": "Tuyên ngôn Độc lập"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-305"
+    },
+    {
+     "q": "Chọn phương án đúng nhất đối với tư tưởng Hồ Chí Minh: Để tranh thủ sự giúp đỡ của các nước xã hội chủ nghĩa trong đấu tranh cách mạng, cần coi trọng nhân tố:",
+     "options": {
+      "A": "Có sự lãnh đạo đúng đắn của Đảng",
+      "B": "Tự lực cánh sinh, dựa vào sức mình là chính",
+      "C": "Có đường lối độc lập, tự chủ",
+      "D": "Dựa vào nguồn lực ngoại sinh là chính"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-306"
+    },
+    {
+     "q": "Mối quan hệ giữa nội lực và ngoại lực trong phát triển kinh tế là:",
+     "options": {
+      "A": "Nội lực là chính.",
+      "B": "Ngoại lực trong thời kì đầu là chính để phá vỡ “cái vòng luẩn quẩn”.",
+      "C": "Nội lực là chính, ngoại lực là rất quan trọng.",
+      "D": "Nội lực và ngoại lực quan trọng như nhau."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-307"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống: “Việt Nam muốn làm bạn với (1) ……...., không gây thù oán với một ai”",
+     "options": {
+      "A": "Các nước xã hội chủ nghĩa",
+      "B": "Các dân tộc thuộc địa bị áp bức",
+      "C": "Mọi nước dân chủ",
+      "D": "Các nước phát triển cao"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-308"
+    },
+    {
+     "q": "Chọn phương án trả lời đúng theo tư tưởng Hồ Chí Minh về nguyên tắc ngoại giao:",
+     "options": {
+      "A": "Phải cứng rắn về nguyên tắc",
+      "B": "Phải mềm dẻo về sách lược",
+      "C": "Vừa cứng rắn về nguyên tắc, vừa mềm dẻo về sách lược",
+      "D": "“Dĩ bất biến, ứng vạn biến”"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-309"
+    },
+    {
+     "q": "Thông cáo về chính sách ngoại giao của nước Cộng hòa Dân chủ Việt Nam ngày 03/10/1945 xác định mục tiêu đối ngoại của Việt Nam là góp phần “đưa nước nhà đến sự [……] và vĩnh viễn”.",
+     "options": {
+      "A": "Tự do hoàn toàn",
+      "B": "Độc lập hoàn toàn",
+      "C": "Hạnh phúc vô tận",
+      "D": "Độc lập vô tận"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-310"
+    },
+    {
+     "q": "Luận điểm “Đoàn kết, đoàn kết, đại đoàn kết; Thành công, thành công, đại thành công” của Hồ Chí Minh được trích từ tác phẩm:",
+     "options": {
+      "A": "Bài nói chuyện tại trong buổi bế mặc Đại hội thành lập Mặt trận Tổ Quốc Việt Nam",
+      "B": "Bài nói chuyện tại Hội nghị mở rộng Ủy ban Mặt trận Tổ quốc Việt Nam",
+      "C": "Bài nói chuyện tại Đại hội đại biểu Mặt trận Tổ Quốc Việt Nam lần thứ II",
+      "D": "Tuyên ngôn độc lập"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-311"
+    },
+    {
+     "q": "Luận điểm ”Lao động tất cả các nước đoàn kết lại” là của ai?",
+     "options": {
+      "A": "Các Mác",
+      "B": "Ăng ghen",
+      "C": "Lênin",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-312"
+    },
+    {
+     "q": "Khẩu hiệu ”Giai cấp vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại” là của ai?",
+     "options": {
+      "A": "Các Mác",
+      "B": "Ăng ghen",
+      "C": "Lênin",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-313"
+    },
+    {
+     "q": "Trong các luận điểm sau, luận điểm nào là của Hồ Chí Minh:",
+     "options": {
+      "A": "Vô sản tất cả các nước, đoàn kết lại",
+      "B": "Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại",
+      "C": "Vô sản tất cả các nước liên hiệp lại",
+      "D": "Lao động tất cả các nước, đoàn kết lại CHƯƠNG6"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-314"
+    },
+    {
+     "q": "So với các nền dân chủ trước đây, dân chủ XHCN có điểm gì khác biệt cơ bản:",
+     "options": {
+      "A": "Không còn mang tính giai cấp",
+      "B": "Là nền dân chủ phi lịch sử",
+      "C": "Là nền dân chủ rỗng rãi cho giai cấp công nhân và nhân dân lao động.",
+      "D": "Là nền dân chủ thuần tuý"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-315"
+    },
+    {
+     "q": "Cơ chế vận hành của hệ thống chính trị nước ta là:",
+     "options": {
+      "A": "Đảng và nhà nước lãnh đạo, quản lý, nhân dân làm chủ",
+      "B": "Đảng lãnh đạo, nhà nước quản lý, nhân dân làm chủ",
+      "C": "Nhà nước lãnh đạo, Đảng quản lý, nhân dân làm chủ",
+      "D": "Nhà nước làm chủ, Đảng lãnh đạo, nhân dân quản lý"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-316"
+    },
+    {
+     "q": "Quốc hội đầu tiên của nước Việt Nam dân chủ cộng hoà được nào?",
+     "options": {
+      "A": "4/1/1946",
+      "B": "1/6/1946",
+      "C": "6/1/1946",
+      "D": "7/1/1946"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-317"
+    },
+    {
+     "q": "Cho đến nay, nước ta đã từng có mấy bản Hiến pháp?",
+     "options": {
+      "A": "Một",
+      "B": "Hai",
+      "C": "Ba",
+      "D": "Bốn"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-318"
+    },
+    {
+     "q": "Hiến pháp 1980 được thông qua tại Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá mấy?",
+     "options": {
+      "A": "Quốc hội khoá V",
+      "B": "Quốc hội khoá VI",
+      "C": "Quốc hội khoá VII",
+      "D": "Quốc hội khoá VIII"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-319"
+    },
+    {
+     "q": "Bầu cử các đại biểu Quóc hội và Hộii đồng Nhân dân các cấp của dân vào các cơ quan quyền lực nhà nước thuộc loại hình dân chủ nào?",
+     "options": {
+      "A": "Gián tiếp",
+      "B": "Vừa trực tiếp vừa gián tiếp",
+      "C": "Trực tiếp",
+      "D": "Tự do"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-320"
+    },
+    {
+     "q": "Ở nước ta hiện nay, công dân từ bao nhiêu tuổi thì có quyền bầu cử đại biểu Quốc hội?",
+     "options": {
+      "A": "18 tuổi",
+      "B": "19 tuổi",
+      "C": "20 tuổi",
+      "D": "21 tuổi"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-321"
+    },
+    {
+     "q": "Trong hệ thống chính trị, Hồ Chí Minh coi trọng vai trò của:",
+     "options": {
+      "A": "Bộ Chính trị",
+      "B": "Ban Chấp hành Trung Ương",
+      "C": "Ban Bí thư",
+      "D": "Chi bộ"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-322"
+    },
+    {
+     "q": "Ở nước ta hiện nay, công dân từ bao nhiêu tuổi trở lên thì có quyền ứng cử vào đại biểu Quốc hội?",
+     "options": {
+      "A": "18 tuổi",
+      "B": "19 tuổi",
+      "C": "20 tuổi",
+      "D": "21 tuổi"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-323"
+    },
+    {
+     "q": "Xây dựng nhà nước pháp quyền XHCN của dân, do dân, vì dân ở nước ta hiện nay cần phải làm gì?",
+     "options": {
+      "A": "Tăng cường sự lãnh đạo của Đảng",
+      "B": "Dân chủ hoá tổ chức và hoạt động của bộ máy Nhà nước.",
+      "C": "Xây dựng hệ thống luật pháp hoàn chỉnh và phân lập rõ các quyền lập pháp, hành pháp và tư pháp.",
+      "D": "Đưa luật pháp vào cuộc sống."
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-324"
+    },
+    {
+     "q": "Dưới đây là một số luận điểm của Hồ Chí Minh về một nhà nước của dân, do dân, vì dân. Hỏi luận điểm nào trực tiếp thể hiện tư tưởng nhà nước vì dân?",
+     "options": {
+      "A": "Nước ta là nước dân chủ",
+      "B": "Cách mệnh rồi thì quyền giao cho dân chúng số nhiều, chớ để trong tay một bọn ít người",
+      "C": "Hễ chính phủ nào mà có hại cho dân chúng thì dân chúng phải đạp đổ chính phủ ấy đi và gây nên chính phủ khác.",
+      "D": "Việc gì có lợi cho dân ta phải hết sức làm. Việc gì hại đến dân, ta phải hết sức tránh."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-325"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Việc gì có lợi cho [……], ta phải hết sức làm “Việc gì có hại cho [……], ta phải hết sức tránh…”",
+     "options": {
+      "A": "Nhà nước",
+      "B": "Dân",
+      "C": "Đảng",
+      "D": "Đảng và Nhà nước"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-326"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, nhà nước ta mang bản chất của:",
+     "options": {
+      "A": "Toàn dân tộc",
+      "B": "Gai cấp công – nông",
+      "C": "Giai cấp công nhân",
+      "D": "Giai cấp nông dân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-327"
+    },
+    {
+     "q": "Tu tưởng Hồ Chí Minh về nhà nước kiểu mới ở Việt Nam về cơ bản được hình thành vào thời gian nào?",
+     "options": {
+      "A": "1920",
+      "B": "1930",
+      "C": "1941",
+      "D": "1945"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-328"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, bản chất giai cấp công nhân của nhà nước thể hiện ở:",
+     "options": {
+      "A": "Nhà nước hoạt động theo nguyên tắc tập trung dân chủ",
+      "B": "Giai cấp công nhân là lực lượng cơ bản của nhà nước",
+      "C": "Nhà nước định hướng đưa đất nước đi lên chủ nghĩa xã hội",
+      "D": "Nhà nước do Đảng lãnh đạo"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-329"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, bản chất giai cấp công nhân của nhà nước thể hiện ở:",
+     "options": {
+      "A": "Nhà nước do Đảng của giai cấp công nhân lãnh đạo",
+      "B": "Nhà nước hoạt động theo nguyên tắc tập trung dân chủ",
+      "C": "Giai cấp công nhân là lực lượng cơ bản của nhà nước",
+      "D": "Nhà nước định hướng đưa đất nước đi lên chủ nghĩa xã hội"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-330"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng:",
+     "options": {
+      "A": "Đường lối, chủ trương, chính sách",
+      "B": "Qua các tổ chức đảng và đảng viên của mình trong bộ máy Nhà nước",
+      "C": "Hiến pháp và pháp luật",
+      "D": "Công tác kiểm tra"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-331"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, vai trò lãnh đạo của Đảng đối với Nhà nước được quy định bởi:",
+     "options": {
+      "A": "Pháp luật",
+      "B": "Điều lệ Đảng",
+      "C": "Hiến pháp",
+      "D": "Chính sách"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-332"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Để xây dựng một nhà nước pháp quyền có hiệu lực pháp lý mạnh, theo Hồ Chí Minh, cần phải:",
+     "options": {
+      "A": "Xây dựng một nhà nước trong sạch, vững mạnh.",
+      "B": "Xây dựng đội ngũ cán bộ, công chức đủ đức, đủ tài",
+      "C": "Hoạt động quản lý nhà nước bằng hiến pháp, pháp luật và chú trọng đưa pháp luật vào cuộc sống",
+      "D": "Xây dựng một nhà nước hợp pháp, hợp hiến"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-333"
+    },
+    {
+     "q": "Nhà nước của dân theo tư tưởng Hồ Chí Minh nghĩa là:",
+     "options": {
+      "A": "Chăm lo mọi mặt đời sống của nhân dân",
+      "B": "Mọi quyền lực trong nhà nước và trong xã hội đều thuộc về nhân dân",
+      "C": "Mọi công việc của nhà nước do dân quyết định",
+      "D": "Đại biểu của nhà nước do dân bầu ra"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-334"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo Hồ Chí Minh, trong xây dựng đường lối chính trị Đảng cần phải:",
+     "options": {
+      "A": "Thật sự là đội tiên phong dũng cảm, là bộ tham mưu sáng suốt của giai cấp công nhân, nhân dân lao động và của cả dân tộc",
+      "B": "Dựa trên cơ sở lý luận của chủ nghĩa Mác – Lênin",
+      "C": "Vận dụng kinh nghiệm của các Đảng cộng sản và anh em vào điều kiện cụ thể của nước ta trong thời kỳ quá độ",
+      "D": "Tập hợp các nhà nghiên cứu lý luận giỏi"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-335"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, nhà nước vì dân là nhà nước:",
+     "options": {
+      "A": "Tất cả đều vì lợi ích của nhân dân",
+      "B": "Do nhân dân làm chủ",
+      "C": "Phục vụ nhân dân",
+      "D": "Chăm lo mọi mặt đời sống nhân dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-336"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, nhà nước vì dân là nhà nước:",
+     "options": {
+      "A": "Tất cả đều vì lợi ích của nhân dân",
+      "B": "Do nhân dân làm chủ",
+      "C": "Phục vụ nhân dân",
+      "D": "Chăm lo mọi mặt đời sống nhân dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-337"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Chế độ ta là chế độ dân chủ, nghĩa là [……] làm chủ”",
+     "options": {
+      "A": "Công nhân",
+      "B": "Nông dân",
+      "C": "Nhân dân",
+      "D": "Công - nông"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-338"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Nước ta là nước [……], nghĩa là nhà nước do nhân dân [……]”",
+     "options": {
+      "A": "Cộng hòa; quản lý",
+      "B": "Vì dân; kiểm soát",
+      "C": "Dân chủ; làm chủ",
+      "D": "Dân chủ; quản lý"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-339"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Chống [……] và bệnh quan liêu cũng quan trọng và cần kíp như việc đánh giặc trên mặt trận. Đây là mặt trận tư tưởng và chính trị”.",
+     "options": {
+      "A": "Tham ô, lãng phí",
+      "B": "Tham nhũng",
+      "C": "Phá hoại của công",
+      "D": "Lãng phí"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-340"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Tất cả các cơ quan nhà nước đều phải dựa vào [……], liên hệ chặt chẽ với [ ……], lắng nghe ý kiến và chịu sự kiểm soát của [……]”.",
+     "options": {
+      "A": "Công nhân",
+      "B": "Quốc hội",
+      "C": "Nhân dân",
+      "D": "Chính phủ"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-341"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] theo tư tưởng Hồ Chí Minh: “Nước nhà thịnh hay suy, yếu hay mạnh một phần lớn là do các[……]”.",
+     "options": {
+      "A": "Thanh niên",
+      "B": "Cán bộ nhà nước",
+      "C": "Thiếu niên, nhi đồng",
+      "D": "Trí thức"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-342"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ:",
+     "options": {
+      "A": "Do giai cấp công nhân làm chủ",
+      "B": "Do nhân dân làm chủ",
+      "C": "Do giai cấp công nhân và nhân dân lao động làm chủ",
+      "D": "Do giai cấp nông dân làm chủ"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-343"
+    },
+    {
+     "q": "Hiến pháp đầu tiên của nước ta do Hồ Chí Minh soạn thảo được thông qua vào thời gian nào?",
+     "options": {
+      "A": "1945",
+      "B": "1946",
+      "C": "1950",
+      "D": "1954"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-344"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, một trong những yêu cầu để xây dựng nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ là:",
+     "options": {
+      "A": "Nhà nước phải chịu sự lãnh đạo của Đảng",
+      "B": "Nhà nước phải chịu sự giám sát của nhân dân",
+      "C": "Nhà nước phải quản lý đất nước bằng Hiến pháp và pháp luật",
+      "D": "Đẩy mạnh quan hệ quốc tế"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-345"
+    },
+    {
+     "q": "Chọn phương án trả lời đúng theo tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Pháp luật đúng là pháp luật thể hiện và bảo vệ được lợi ích của dân.",
+      "B": "Pháp luật đúng là pháp luật bảo vệ lợi ích của giai cấp cầm quyền",
+      "C": "Pháp luật đúng là pháp luật duy trì sự cầm quyền của Dảng",
+      "D": "Pháp luật đúng là công cụ thống trị của thế lực cầm quyền"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-346"
+    },
+    {
+     "q": "Nhà nước do dân theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Đại biểu của nhà nước do dân lựa chọn. Nhà nước phải liên hệ chặc chẽ với dân",
+      "B": "Dân ủng hộ, giúp đỡ, đóng thuế để nhà nước chi tiêu, hoạt động",
+      "C": "Dân có quyền kiểm soát, giám sát, bãi miễn nếu đại biểu không làm tròn sự ủy thác của dân",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-347"
+    },
+    {
+     "q": "Nhà nước vì dân theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Phục vụ vì lợi ích và nguyện vọng chính đáng của nhân dân",
+      "B": "Dân là chủ, chính phủ là đầy tớ. Mọi chủ trương, chính sách, pháp luật đều xuất phát từ lợi ích của dân",
+      "C": "Nhà nước trong sạch, không có bất cứ một đặc quyền, đặc lợi nào",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-348"
+    },
+    {
+     "q": "Điền vào chỗ trống [……] đúng theo tư tưởng Hồ Chí Minh: Nhà nước Việt Nam […..]:",
+     "options": {
+      "A": "Mang bản chất giai cấp công nhân",
+      "B": "Có tính dân tộc và tính nhân dân sâu sắc",
+      "C": "Có sự thống nhất bản chất giai cấp công nhân với tính nhân dân và tính dân tộc",
+      "D": "Mang tính dân tộc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-349"
+    },
+    {
+     "q": "Điền vào chỗ trống [……] đúng theo tư tưởng Hồ Chí Minh: ”Làm cách mệnh rồi thì quyền trao cho […….] chớ để trong tay một bọn ít người”",
+     "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Dân chúng số nhiều",
+      "C": "Giai cấp công nhân",
+      "D": "Giai cấp tư sản dân tộc"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-350"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Trong quá trình lãnh đạo nhà nước, Hồ Chí Minh nhắc nhở cần phải đề phòng và khắc phục những tiêu cực như:",
+     "options": {
+      "A": "Bệnh thành tích",
+      "B": "Tư túng, chia rẽ, kiêu ngạo",
+      "C": "Đặc quyền, đặc lợi",
+      "D": "Tham ô, lãng phí, quan liêu"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-351"
+    },
+    {
+     "q": "Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo Hồ Chí Minh phải là:",
+     "options": {
+      "A": "Một nhà nước không có tiêu cực, không có đặc quyền, đặc lợi",
+      "B": "Một nhà nước hợp hiến",
+      "C": "Một nhà nước thống nhất, có chủ quyền quốc gia",
+      "D": "Một nhà nước của dân, do dân, vì dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-352"
+    },
+    {
+     "q": "Điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về nhà nước pháp quyền là gì?",
+     "options": {
+      "A": "Coi trọng pháp luật trong quản lý xã hội",
+      "B": "Đề cao đạo đức trong quản lý xã hội",
+      "C": "Đảm bảo tính nghiêm minh và hiệu lực của công việc",
+      "D": "Kết hợp nhuần nhuyễn cả pháp luật và đạo đức trong quản lý xã hội Chương7"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-353"
+    },
+    {
+     "q": "Tư tưởng đạo đức của Hồ Chí Minh bắt nguồn từ:",
+     "options": {
+      "A": "Truyền thống đạo đức của dân tộc Việt Nam",
+      "B": "Kế thừa tư tưởng đạo đức phương đông và tinh hoa văn hóa nhân loại",
+      "C": "Tư tưởng đạo đức và những tấm gương đạo đức của Mác, Ănghen, Lênin",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-354"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đức tính cần thiết cho một con người là gì?",
+     "options": {
+      "A": "Cần",
+      "B": "Kiệm",
+      "C": "Liêm, Chính",
+      "D": "Cả a, b và c đều đúng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-355"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, văn hóa có mấy chức năng?",
+     "options": {
+      "A": "3 chức năng",
+      "B": "4 chức năng",
+      "C": "5 chức năng",
+      "D": "6 chức năng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-356"
+    },
+    {
+     "q": "Câu nói sau đây là của ai? “Người mà không liêm, không bằng súc vật”",
+     "options": {
+      "A": "Tất Đạt Đa",
+      "B": "Khổng Tử",
+      "C": "Mạnh Tử",
+      "D": "Hồ Chí Minh"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-357"
+    },
+    {
+     "q": "Luận điểm nào sau đây sai? Theo Hồ Chí Minh, học để làm gì?",
+     "options": {
+      "A": "Làm cán bộ",
+      "B": "Làm người",
+      "C": "Làm lãnh đạo",
+      "D": "Làm việc"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-358"
+    },
+    {
+     "q": "Phẩm chất đạo đức cơ bản của con người Việt Nam trong thời đại mới theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Trung với nước, hiếu với dân. Yêu thương con người",
+      "B": "Cần, kiệm, liêm, chính, chí công vô tư",
+      "C": "Có tinh thần quốc tế trong sáng",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-359"
+    },
+    {
+     "q": "Hãy lựa chọn câu trả lời đúng nhất theo tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Vì lợi ích mười năm trồng người, vì lợi ích trăm năm trồng cây",
+      "B": "Vì lợi ích mười năm trồng cây, vì lợi ích trăm năm trồng người",
+      "C": "Vì lợi ích mười năm, trồng cây; vì lợi ích trăm năm, trồng người.",
+      "D": "Vì lợi ích mười năm thì phải trồng cây; vì lợi ích trăm năm thì phải trồng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-360"
+    },
+    {
+     "q": "Con người theo quan niệm của Hồ Chí Minh là:",
+     "options": {
+      "A": "Vốn quý nhất, nhân tố quan trọng của cách mạng",
+      "B": "Vốn quý nhất, nhân tố quyết định thành công của cách mạng",
+      "C": "Vốn quý của cách mạng",
+      "D": "Động lực của cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-361"
+    },
+    {
+     "q": "Khái niệm con người theo quan niệm của Hồ Chí Minh là:",
+     "options": {
+      "A": "Một con người cụ thể",
+      "B": "Một cộng đồng người",
+      "C": "Con người cụ thể gắn với hoàn cảnh lịch sử cụ thể",
+      "D": "Con người trừ tượng, chung chung"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-362"
+    },
+    {
+     "q": "Theo Hồ Chí Minh: “[….] là gốc của người cách mạng”.",
+     "options": {
+      "A": "Tài năng",
+      "B": "Bản lĩnh chính trị",
+      "C": "Đạo đức",
+      "D": "Phẩm chất chính trị"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-363"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, yếu tố nào là gốc của người cách mạng?",
+     "options": {
+      "A": "Tài năng và đạo đức",
+      "B": "Đạo đức",
+      "C": "Tài năng",
+      "D": "Uy tín"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-364"
+    },
+    {
+     "q": "Hồ Chí Minh đề cập đến đạo đức trong những quan hệ nào sau đây?",
+     "options": {
+      "A": "Đối với mình",
+      "B": "Đối với người",
+      "C": "Đối với việc",
+      "D": "Cả a, b, c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-365"
+    },
+    {
+     "q": "Tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng là:",
+     "options": {
+      "A": "Tuyên ngôn độc lập",
+      "B": "Điều lệ vắn tắt",
+      "C": "Đường Cách mệnh",
+      "D": "Bản án chế độ thực dân Pháp"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-366"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, để phát huy động lực con người, cần phải:",
+     "options": {
+      "A": "Phát huy sức mạnh của cả cộng đồng dân tộc và sức mạnh của cá nhân người lao động",
+      "B": "Phát huy sức mạnh đoàn kết của cả cộng đồng dân tộc",
+      "C": "Phát huy sức mạnh của cá nhân con người",
+      "D": "Kêu gọi toàn dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-367"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, tính đại chúng của nền văn hóa được thể hiện ở chỗ:",
+     "options": {
+      "A": "Nền văn hóa ấy phải phục vụ cho nhân dân và do nhân dân xây dựng nên",
+      "B": "Đó là một nền văn hóa đa dạng",
+      "C": "Đó là một nền văn hóa vượt ra khỏi biên giới quốc gia",
+      "D": "Đó là một nền văn hóa rộng lớn"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-368"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, cán bộ nhà nước là gì của nhân nhân?",
+     "options": {
+      "A": "Là người lãnh đạo",
+      "B": "Là công bậc",
+      "C": "Là chủ",
+      "D": "Là người quản lý"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-369"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Người cách mạng phải có […….], không có [……] thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”",
+     "options": {
+      "A": "Tài năng và đạo đức",
+      "B": "Đạo đức các mạng",
+      "C": "Bản lĩnh Chính trị",
+      "D": "Uy tín"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-370"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Người cách mạng phải có […….] thì mới gánh được nặng và đi được xa”",
+     "options": {
+      "A": "Trí tuệ",
+      "B": "Đạo đức cách mạng",
+      "C": "Ý chí cách mạng",
+      "D": "Phương pháp cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-371"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Văn hóa [……] cho quốc dân đi”",
+     "options": {
+      "A": "Dẫn đường",
+      "B": "Mở đường",
+      "C": "Chỉ đường",
+      "D": "Soi đường"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-372"
+    },
+    {
+     "q": "Chọn cụm từ điền vào chỗ trống [……] đúng với tư tưởng Hồ Chí Minh: “Bồi dưỡng thế hệ cách mạng cho đời sau là một việc [……] và rất cấn thiết”",
+     "options": {
+      "A": "Không thể thiếu",
+      "B": "Tương đối quan trọng",
+      "C": "Rất quan trọng",
+      "D": "Rất nên làm"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-373"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, đạo đức có vai trò như thế nào?",
+     "options": {
+      "A": "Là nền tảng lý luận của người cách mạng",
+      "B": "Là cái gốc, nền tảng của người cách mạng",
+      "C": "Là định hướng lý tưởng của người cách mạng",
+      "D": "Là cơ sở tư tưởng của người cách mạng"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-374"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, một trong những yêu cầu về xây dựng đội ngũ cán bộ công chức nhà nước là:",
+     "options": {
+      "A": "Phải có tố chất lãnh đạo",
+      "B": "Phải có chí tiến thủ",
+      "C": "Tuyệt đối trong thành với cách mạng",
+      "D": "Phải năng động, sáng tạo"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-375"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, ở đời và làm người thì phải làm gì?",
+     "options": {
+      "A": "Yêu nước",
+      "B": "Thương nhân loại bị áp bức",
+      "C": "Thương dân.",
+      "D": "Cả a, b, c đều đúng."
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-376"
+    },
+    {
+     "q": "Hội văn hoá cứu quốc được thành lập vào thời gian nào?",
+     "options": {
+      "A": "1930",
+      "B": "1943",
+      "C": "1945",
+      "D": "1947"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-377"
+    },
+    {
+     "q": "Trong Di chúc, Hồ Chí Minh xác định công việc đầu tiên là công việc gì?",
+     "options": {
+      "A": "Tiếp tục phát triển kinh tế",
+      "B": "Ra sức phát triển văn hóa",
+      "C": "Công việc đối với con người",
+      "D": "Phát triển khoa học – kỹ thuật"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-378"
+    },
+    {
+     "q": "Câu nói nào sau đây là của Hồ Chí Minh?",
+     "options": {
+      "A": "Học không biết chán, dạy không biết mỏi",
+      "B": "Học, học nữa, học mãi",
+      "C": "Việc học không bao giờ cùng, còn sống còn phải học",
+      "D": "Học vì ngày mai lập nghiệp"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-379"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, mọi việc thành công hay thất bại là do:",
+     "options": {
+      "A": "Đường lối lãnh đạo",
+      "B": "Cán bộ tốt hay kém",
+      "C": "Cán bộ lãnh đạo",
+      "D": "Phương pháp lãnh đạo"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-380"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, trong mỗi con người bao giờ cũng có:",
+     "options": {
+      "A": "Tốt – xấu, thiện –ác",
+      "B": "Không tố, không xấu",
+      "C": "Phần lớn là mặt tốt",
+      "D": "Phần lớn là mặt xấu"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-381"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, muốn thức tỉnh một dân tộc, trước hết phải thức tỉnh bộ phận dân cư nào?",
+     "options": {
+      "A": "Trí thức",
+      "B": "Thanh niên",
+      "C": "Thiếu niên, nhi đồng",
+      "D": "Công nhân và nông dân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-382"
+    },
+    {
+     "q": "Định nghĩa văn hóa theo tư tưởng Hồ Chí Minh là:",
+     "options": {
+      "A": "Nguồn gốc của văn hóa",
+      "B": "Mục tiêu và chức năng của văn hóa",
+      "C": "Các bộ phần hợp thành văn hóa",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-383"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, một trong những chức năng cơ bản của văn hóa là:",
+     "options": {
+      "A": "Bồi dưỡng nhân tài",
+      "B": "Đào tạo nhân lực",
+      "C": "Định hướng cho sự phát triển",
+      "D": "Mở rộng hiểu biết, nâng cao dân trí"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-384"
+    },
+    {
+     "q": "Lần đầu tiên, Hồ Chí Minh đưa ra định nghĩa văn hóa vào thời gian nào?",
+     "options": {
+      "A": "8-1941",
+      "B": "8-1942",
+      "C": "8-1943",
+      "D": "8-1945"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-385"
+    },
+    {
+     "q": "Quan điểm xây dựng một nền văn hóa có nội dung xã hội chủ nghĩa còn có tính dân tộc được Hồ Chí Minh nêu ra vào thời gian nào?",
+     "options": {
+      "A": "1951",
+      "B": "1954",
+      "C": "1960",
+      "D": "1965"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-386"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, chức năng cơ bản của văn hóa là:",
+     "options": {
+      "A": "Bồi dưỡng tư tưởng và tình cảm cao đẹp",
+      "B": "Bồi dưỡng những phẩm chất, phong cách và lối sống tốt đẹp, lành mạnh, hướng con người đến chân, thiện, mỹ để hoàn thiện bản thân.",
+      "C": "Giải trí cho con người",
+      "D": "Mở rộng hiểu biết, nâng cao dân trí"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-387"
+    },
+    {
+     "q": "Bác Hồ viết: \"Nay chúng ta đã giành được quyền độc lập, một trong những công việc phải thực hiện cấp tốc trong lúc này, là nâng cao dân trí [...........] Phụ nữ lại càng cần phải học, đã lâu chị em bị kìm hãm, đây là lúc chị em phải cố gắng để kịp nam giới\". Đoạn văn trên trích từ văn bản nào của Hồ Chí Minh?",
+     "options": {
+      "A": "Chống nạn thất học",
+      "B": "Sắc lệnh thành lập Nha bình dân học vụ",
+      "C": "Đời sống mới",
+      "D": "Sắc lệnh thiết lập Hội đồng cố vấn học chính"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-388"
+    },
+    {
+     "q": "Trong phiên họp đầu tiên của Hội đồng Chính phủ nước Việt Nam dân chủ cộng hòa, dưới sự của chủ tịch Hồ Chí Minh, Người đã nói: \"Nạn dốt là một trong những phương pháp độc ác mà bọn thực dân dùng để cai trị chúng ta. Hơn chín mươi phần trăm đồng bào chúng ta mù chữ... Một dân tộc dốt là một dân tộc yếu. Vì vậy tôi đề nghị mở một chiến dịch để chống nạn mù chữ\". Phiên họp đó diễn ra lúc nào?",
+     "options": {
+      "A": "6/9/1945",
+      "B": "3/9/1945",
+      "C": "8/9/1945",
+      "D": "10/9/1945"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-389"
+    },
+    {
+     "q": "Ngày 3-9-1945, trong phiên họp đầu tiên của Hội đồng Chính phủ đã nêu lên 6 nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng Hoà, và xác định hai nhiệm vụ đầu tiên để xây dựng nền văn hoá của nước Việt Nam độc lập là gì?",
+     "options": {
+      "A": "Chống nạn mù chữ và giáo dục lại tinh thần cho nhân dân",
+      "B": "Diệt giặc đói và ra sức chống nạn mù chữ, giáo dục lại tinh thần cho nhân dân",
+      "C": "Chống nạn mù chữ và ra sức giệt giặc ngoại xâm",
+      "D": "Chống giặc đói, giặc ngoại xâm và giáo dục lại tinh thần cho nhân dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-390"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, ai là người chủ tương lai của nước nhà?",
+     "options": {
+      "A": "Trí thức",
+      "B": "Thanh niên",
+      "C": "Công nhân, nông dân, trí thức",
+      "D": "Công nhân"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-391"
+    },
+    {
+     "q": "Ngày 3-9-1945, trong phiên họp đầu tiên của Hội đồng Chính phủ đã nêu lên 6 nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng Hoà, và xác định hai nhiệm vụ đầu tiên để xây dựng nền văn hoá của nước Việt Nam độc lập là gì?",
+     "options": {
+      "A": "Chống nạn mù chữ và giáo dục lại tinh thần cho nhân dân",
+      "B": "Diệt giặc đói và ra sức chống nạn mù chữ, giáo dục lại tinh thần cho nhân dân",
+      "C": "Chống nạn mù chữ và ra sức giệt giặc ngoại xâm",
+      "D": "Chống giặc đói, giặc ngoại xâm và giáo dục lại tinh thần cho nhân dân"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-392"
+    },
+    {
+     "q": "Khẩu hiệu thiết thực của Đường lối Văn hoá kháng chiến là gì?",
+     "options": {
+      "A": "Dân tộc, dân chủ",
+      "B": "Dân tộc, giải phóng",
+      "C": "Dân tộc, giai cấp",
+      "D": "Dân chủ, công bằng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-393"
+    },
+    {
+     "q": "Phong trào mà Hồ Chí Minh chủ trương để xoá nạn mù chữ sau năm 1945 gọi là gì?",
+     "options": {
+      "A": "Bình dân học vụ",
+      "B": "Xây dựng nếp sống văn hoá mới",
+      "C": "Xoá bỏ văn hóa thực dân nô dịch phản động",
+      "D": "Bài trừ các tệ nạn xã hội"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-394"
+    },
+    {
+     "q": "Đặc điểm “Nền Văn hoá tiên tiến, đậm đà bản sắc dân tộc” được nêu đầu tiên tại Đại hội nào của Đảng?",
+     "options": {
+      "A": "Đại hội V (1982)",
+      "B": "Đại hội VI (1986)",
+      "C": "Đại hội VII (1991)",
+      "D": "Đại hội X (2006)"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-395"
+    },
+    {
+     "q": "Từ sau Cách mạng tháng Tám năm 1945, văn hóa được Hồ Chí Minh xác định là:",
+     "options": {
+      "A": "Đời sống vật chất và tinh thần của xã hội",
+      "B": "Đời sống tinh thần của xã hội, thuộc về kiến trúc thượng tầng",
+      "C": "Thuộc về cơ sở hạ tầng",
+      "D": "Đời sống vật chất của xã hội"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-396"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, một trong những chức năng cơ bản của văn hóa là:",
+     "options": {
+      "A": "Định hướng cho sự phát triển",
+      "B": "Bồi dưỡng nhân tài",
+      "C": "Mở rộng hiểu biết, nâng cao dân trí",
+      "D": "Nâng cao nhân lực"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-397"
+    },
+    {
+     "q": "Đặc trưng cốt lõi nhất của tư tưởng đạo đức Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Lòng thương người",
+      "B": "Sự quan tâm đến con người",
+      "C": "Chủ nghĩa nhân đạo chiến đấu",
+      "D": "Cả a, b và c đều sai"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-398"
+    },
+    {
+     "q": "Theo Chủ Tịch Hồ Chí Minh, đạo đức là :",
+     "options": {
+      "A": "Gốc của người cách mạng",
+      "B": "Phẩm chất của người cách mạng",
+      "C": "Yêu cầu của người cách mạng",
+      "D": "Tính cách của người cách mạng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-399"
+    },
+    {
+     "q": "Hồ Chí Minh ví tuổi trẻ như mùa nào trong năm?",
+     "options": {
+      "A": "Mùa xuân",
+      "B": "Mùa thu",
+      "C": "Mùa hạ",
+      "D": "Mùa đông"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-400"
+    },
+    {
+     "q": "Luận điểm nào sau đây là sai? Theo tư tưởng Hồ Chí Minh, nền văn hóa mới mà chúng ta xây dựng phải có:",
+     "options": {
+      "A": "Tính dân tộc",
+      "B": "Tính khoa học",
+      "C": "Tính đại chúng",
+      "D": "Tính tiên tiến"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-401"
+    },
+    {
+     "q": "Luận điểm “Đạo đức cách mạng không phải ở trên trời sa xuống. Nó do đấu tranh, rèn luyện bền bỉ hàng ngày mà phát triển và cũng cố, cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong” là của:",
+     "options": {
+      "A": "Các Mác",
+      "B": "Hồ Chí Minh",
+      "C": "V.I Lênin",
+      "D": "Lê Duẩn"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-402"
+    },
+    {
+     "q": "Tư tưởng Hồ Chí Minh về đạo đức cách mạng bao gồm những vấn đề nào?",
+     "options": {
+      "A": "Phải thương yêu con người; có tinh thần quốc tế trong sáng",
+      "B": "Trung với nước, hiếu với dân",
+      "C": "Cần, kiệm, liêm, chính, chí công vô tư.",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-403"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, văn hóa có quan hệ như thế nào với chính trị?",
+     "options": {
+      "A": "Văn hóa phải phục vụ nhiệm vụ chính trị",
+      "B": "Văn hóa tồn tại độc lập chính trị",
+      "C": "Văn hóa mở đường cho chính trị phát triển",
+      "D": "Văn hóa nằm trong chính trị"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-404"
+    },
+    {
+     "q": "Chủ thể của các nền văn hoá là ai?",
+     "options": {
+      "A": "Thượng đế",
+      "B": "Tôn giáo",
+      "C": "Con người",
+      "D": "Vĩ nhân"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-405"
+    },
+    {
+     "q": "Bản “Đề cương Văn hoá Việt Nam” do Trường Chinh trực tiếp dự thảo đã xác định những nguyên tắc của nền văn hoá mới là gì?",
+     "options": {
+      "A": "Dân tộc hoá, đại chúng hoá, khoa học hoá",
+      "B": "Đại chúng hoá, khoa học hoá, hiện đại hoá",
+      "C": "Dân tộc hoá, đại chúng hoá, hiện đại hoá",
+      "D": "Dân tộc hoá, khoa học hoá, hiện đại hoá"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-406"
+    },
+    {
+     "q": "Chọn cụm từ đúng điền vào chỗ trống [……]. Chủ tịch Hồ Chí Minh nói: “Một dân tộc dốt là một dân tộc [......]”",
+     "options": {
+      "A": "Chậm phát triển",
+      "B": "Yếu",
+      "C": "Lạc hậu",
+      "D": "Không phát triển"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-407"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, chữ Người nghĩa là:",
+     "options": {
+      "A": "Gia đình, anh em, họ hàng, bầu bạn",
+      "B": "Loài người",
+      "C": "Đồng bào cả nước",
+      "D": "Cả a, b và c đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-408"
+    },
+    {
+     "q": "Năm 1943, Hồ Chí Minh đã vạch chương trình xây dựng văn hóa nước Việt Nam. Chương trình đó gồm mấy điểm?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-409"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, văn hóa có mấy chức năng?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-410"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, có mấy nguyên tắc xây dựng đạo đức mới?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-411"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, có mấy chuẩn mực đạo đức cơ bản?",
+     "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-412"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, văn hóa có mấy lĩnh vực chính?",
+     "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-413"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, các lĩnh vực chính của văn hóa là:",
+     "options": {
+      "A": "Văn hóa giáo dục",
+      "B": "Văn hóa văn nghệ",
+      "C": "Văn hóa đời sống",
+      "D": "Tất cả các lĩnh vực đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-414"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, muốn xây dựng đạo đức mới, một trong những nguyên tắc là phải:",
+     "options": {
+      "A": "Nói đi đôi với làm",
+      "B": "Nói trước, làm sau",
+      "C": "Nói một đường, làm một nẻo",
+      "D": "Nhân dân làm theo sự chỉ đạo của Đảng"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-415"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, muốn xây dựng đạo đức mới, phải:",
+     "options": {
+      "A": "Nói đi đôi với làm; xây đi đôi với chống; tu dưỡng đạo đức suốt đời",
+      "B": "Nói đi đôi với làm; xây đi đôi với chống; rèn luyện phẩm chất đạo đức",
+      "C": "Nói đi đôi với làm; chống chủ nghĩa cá nhân; tư dưỡng đạo đức cá nhân",
+      "D": "Nói trước, làm sau; xây đi đôi với chống; tu dưỡng đạo đức suốt đời"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-416"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, mục tiêu của giáo dục là:",
+     "options": {
+      "A": "Xóa nạn mù chữ, làm cho mọi người dân biết đọc, biết viết.",
+      "B": "Đào tạo những con người tốt, những cán bộ tốt",
+      "C": "Hình thành đội ngũ trí thức cách mạng",
+      "D": "Đào tạo nhân tài cho đất nước"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-417"
+    },
+    {
+     "q": "Chọn luận điểm đúng với tư tưởng Hồ Chí Minh:",
+     "options": {
+      "A": "Muốn tiến lên chủ nghĩa xã hội thì phải phát triển văn hóa và kinh tế",
+      "B": "Muốn tiến lên chủ nghĩa xã hội thì phải phát triển kinh tế và văn hóa",
+      "C": "Muốn tiến lên chủ nghĩa xã hội thì chỉ cần phát triển kinh tế",
+      "D": "Muốn tiến lên chủ nghĩa xã hội thì phải phát triển văn hóa"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-418"
+    },
+    {
+     "q": "Tác phẩm \"Đời sống mới” do Chủ Tịch Hồ Chí Minh viết vào tháng 3 năm 1947 bao gồm mấy điều?",
+     "options": {
+      "A": "5 điều",
+      "B": "10 điều",
+      "C": "14 điều",
+      "D": "19 điều"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-419"
+    },
+    {
+     "q": "Tác phẩm \"Đời sống mới” do Chủ Tịch Hồ Chí Minh viết vào thời gian nào?",
+     "options": {
+      "A": "8-1945",
+      "B": "3 -1947",
+      "C": "5 -1954",
+      "D": "10 -1965"
+     },
+     "answer": "B",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-420"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, đời sống mới bao gồm những mặt nào?",
+     "options": {
+      "A": "Đạo đức mới, lối sống mới, nếp sống mới",
+      "B": "Đạo đức mới, nếp sống mới và cách sống mới",
+      "C": "Đạo đức mới và lối sống mới",
+      "D": "Nếp sống mới, lối sống mới và tư tưởng mới"
+     },
+     "answer": "A",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-421"
+    },
+    {
+     "q": "Theo Hồ Chí Minh, nội dung của nền giáo dục mới là gì?",
+     "options": {
+      "A": "Giáo dục toàn diện cả đức và tài",
+      "B": "Giáo dục tư tưởng chính trị",
+      "C": "Giáo dục toàn diện cả đức, trí, thể, mỹ.",
+      "D": "Giáo dục thái độ lao động"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-422"
+    },
+    {
+     "q": "Bản chất con người theo Hồ Chí Minh là gì?",
+     "options": {
+      "A": "Sản phẩm của sự tiến hóa tự nhiên",
+      "B": "Sự thống nhất cả hai măth tự nhiện và xã hội",
+      "C": "Mang bản chất giai cấp công nhân",
+      "D": "Tổng hợp các quan hệ xã hội từ rộng đến hẹp"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-423"
+    },
+    {
+     "q": "Đặc điểm “Nền Văn hoá tiên tiến, đậm đà bản sắc dân tộc” được nêu đầu tiên tại Đại hội nào của Đảng?",
+     "options": {
+      "A": "Đại hội V (1982)",
+      "B": "Đại hội VI (1986)",
+      "C": "Đại hội VII (1991)",
+      "D": "Đại hội X (2006)"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-424"
+    },
+    {
+     "q": "Tại Đại hội nào của Đảng cộng sản Việt Nam coi: “Giáo dục và đào tạo, khoa học và công nghệ là quốc sách hàng đầu”?",
+     "options": {
+      "A": "Đại hội lần thứ V",
+      "B": "Đại hội lần thứ VII",
+      "C": "Đại hội lần thứ VI",
+      "D": "Đại hội lần thứ VIII"
+     },
+     "answer": "C",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-425"
+    },
+    {
+     "q": "Theo tư tưởng Hồ Chí Minh, chức năng cơ bản của văn hóa là:",
+     "options": {
+      "A": "Bồi dưỡng tư tưởng đúng đắn và tình cảm cao đẹp của con người",
+      "B": "Bồi dưỡng những phẩm chất, phong cách và lối sống tốt đẹp, lành mạnh, hướng con người đến chân, thiện, mỹ để hoàn thiện bản thân.",
+      "C": "Mở rộng hiểu biết, nâng cao dân trí",
+      "D": "Tất cả các phương án đều đúng"
+     },
+     "answer": "D",
+     "explain": "",
+     "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
+     "id": "tthcm-STD-426"
+    }
+   ]
   }
  ]
 };
