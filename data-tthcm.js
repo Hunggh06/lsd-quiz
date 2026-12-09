@@ -10146,8 +10146,8 @@ window.TTHCM_DATA = {
    ]
   },
   {
-   "title": "TTHCM - Đề cương Tổng hợp Studocu (426 câu)",
-   "subtitle": "426 câu trắc nghiệm tổng hợp có đáp án (Studocu)",
+   "title": "TTHCM - Đề cương Studocu 1 (100 câu)",
+   "subtitle": "Câu 1 – 100 (Đề cương tổng hợp Studocu)",
    "questions": [
     {
      "q": "Thuật ngữ “tư tưởng Hồ Chí Minh” được dùng theo nghĩa nào?",
@@ -11448,7 +11448,13 @@ window.TTHCM_DATA = {
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-100"
-    },
+    }
+   ]
+  },
+  {
+   "title": "TTHCM - Đề cương Studocu 2 (100 câu)",
+   "subtitle": "Câu 101 – 200 (Đề cương tổng hợp Studocu)",
+   "questions": [
     {
      "q": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để mô tả mối quan hệ giữa cách mạng giải phóng dân tộc ở các nước thuộc địa và cách mạng vô sản ở chính quốc?",
      "options": {
@@ -12748,7 +12754,13 @@ window.TTHCM_DATA = {
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-200"
-    },
+    }
+   ]
+  },
+  {
+   "title": "TTHCM - Đề cương Studocu 3 (100 câu)",
+   "subtitle": "Câu 201 – 300 (Đề cương tổng hợp Studocu)",
+   "questions": [
     {
      "q": "Theo Hồ Chí Minh, yếu tố nào là hạt nhân trong hệ động lực của chủ nghĩa xã hội?",
      "options": {
@@ -14048,7 +14060,13 @@ window.TTHCM_DATA = {
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-300"
-    },
+    }
+   ]
+  },
+  {
+   "title": "TTHCM - Đề cương Studocu 4 (126 câu)",
+   "subtitle": "Câu 301 – 426 (Đề cương tổng hợp Studocu)",
+   "questions": [
     {
      "q": "Chọn cụm từ điền vào chỗ trống [……] để hoàn chỉnh câu thơ của Hồ Chí Minh: “Rằng đây bốn bể một nhà [………] đều là anh em”",
      "options": {
