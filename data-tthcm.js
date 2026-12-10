@@ -10375,7 +10375,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Năm học 1905-1906",
       "B": "Năm học 1906-1907",
-      "C": "Năm học 1907-1908",
+      "C": "Năm học 1908-1909",
       "D": "Năm học 1911-1912"
      },
      "answer": "C",
@@ -10387,7 +10387,7 @@ window.TTHCM_DATA = {
      "q": "Nguyễn Tất Thành đã tham dự cuộc biểu tình chống thuế của nông dân tỉnh Thừa Thiên vào thời gian nào?",
      "options": {
       "A": "5/1905",
-      "B": "5/1908",
+      "B": "4/1908",
       "C": "5/1906",
       "D": "5/1911"
      },
@@ -10456,7 +10456,7 @@ window.TTHCM_DATA = {
       "C": "1919",
       "D": "1920"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-24"
@@ -10482,7 +10482,7 @@ window.TTHCM_DATA = {
       "C": "Quảng Châu, Trung Quốc",
       "D": "Máxcơva, Liên Xô"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-26"
@@ -10573,7 +10573,7 @@ window.TTHCM_DATA = {
       "C": "12/1925",
       "D": "10/ 1924"
      },
-     "answer": "A",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-33"
@@ -10651,7 +10651,7 @@ window.TTHCM_DATA = {
       "C": "1908",
       "D": "1917"
      },
-     "answer": "A",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-39"
@@ -10807,7 +10807,7 @@ window.TTHCM_DATA = {
       "C": "Đòi quyền độc lập của dân tộc",
       "D": "Đòi quyền giải phóng dân tộc"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-51"
@@ -11129,7 +11129,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Chủ nghĩa Mác – Lênin",
       "B": "Chủ nghĩa yêu nước Việt Nam",
-      "C": "Truyền thống đoàn kết của dân tộc Việt Nam",
+      "C": "Tư tưởng dân chủ tư sản phương Tây",
       "D": "Những mặt tích cực của Nho giáo"
      },
      "answer": "B",
@@ -11525,10 +11525,10 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Dân tộc với giai cấp",
       "B": "Độc lập dân tộc và chủ nghĩa xã hội",
-      "C": "Chủ nghĩa yêu nước với chủ nghĩa đế quốc",
+      "C": "Chủ nghĩa yêu nước với chủ nghĩa quốc tế",
       "D": "Cả a, b, c đều đúng"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-106"
@@ -11671,7 +11671,7 @@ window.TTHCM_DATA = {
       "C": "Phan Bội Châu",
       "D": "Nguyễn Thái Học"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-117"
@@ -11718,12 +11718,12 @@ window.TTHCM_DATA = {
     {
      "q": "Trong Lời kêu gọi toàn quốc kháng chiến, Hồ Chí Minh xác định: “Chúng ta thà hy sinh tất cả, chứ nhất định […..........], nhất định không chụi làm nô lệ”.",
      "options": {
-      "A": "Không chii",
+      "A": "Không chịu mất nước",
       "B": "Không chịu làm nô lệ",
       "C": "Không chịu khuất phục",
       "D": "Phải kháng chiến"
      },
-     "answer": "C",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-121"
@@ -11744,7 +11744,7 @@ window.TTHCM_DATA = {
     {
      "q": "Hồ Chí Minh nói: “Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta hoàn toàn được tự do, đồng bào ai cũng có cơm ăn, áo mặc, ai cũng được học hành” vào ngày tháng năm nào?",
      "options": {
-      "A": "21/11/1946",
+      "A": "21/1/1946",
       "B": "19/5/1960",
       "C": "19/5/1954",
       "D": "19/5/1969"
@@ -12293,9 +12293,9 @@ window.TTHCM_DATA = {
       "A": "Dân tộc và giai cấp",
       "B": "Chủ nghĩa yêu nước và chủ nghĩa quốc tế",
       "C": "Độc lập dân tộc và chủ nghĩa xã hội",
-      "D": "Cách mạng thuộc địa với cách mạng vô sản"
+      "D": "Cả A, B và C đều đúng"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-165"
@@ -12373,7 +12373,7 @@ window.TTHCM_DATA = {
       "C": "Kinh tế quốc doanh",
       "D": "Kinh tế cá thể - tiểu chủ"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-171"
@@ -12633,7 +12633,7 @@ window.TTHCM_DATA = {
       "C": "Sở hữu công cộng",
       "D": "Sở hữu của người lao động và của nhà tư bản"
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-191"
@@ -12644,9 +12644,9 @@ window.TTHCM_DATA = {
       "A": "Sỡ hữu của nhà nước",
       "B": "Sỡ hữu của người lao động riêng lẻ và sỡ hữu của nhà tư bản",
       "C": "Sỡ hữu của hợp tác xã",
-      "D": "Sỡ hữu công hữu"
+      "D": "Cả A, B và C đều đúng"
      },
-     "answer": "C",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-192"
@@ -12672,7 +12672,7 @@ window.TTHCM_DATA = {
       "C": "Làm theo năng lực, hưởng theo lao động",
       "D": "Phân phối bình quân cho tất cả mọi người"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-194"
@@ -12821,7 +12821,7 @@ window.TTHCM_DATA = {
       "C": "5",
       "D": "6"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-205"
@@ -12847,7 +12847,7 @@ window.TTHCM_DATA = {
       "C": "Tự do;",
       "D": "Sự phát triển toàn diện."
      },
-     "answer": "C",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-207"
@@ -12873,7 +12873,7 @@ window.TTHCM_DATA = {
       "C": "Huy động các nguồn lực sẵn có trong dân",
       "D": "Kết hợp xây dựng và bảo vệ đất nước"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-209"
@@ -12912,7 +12912,7 @@ window.TTHCM_DATA = {
       "C": "Hòa bình, hợp tác và phát triển.",
       "D": "Xung đột dân tộc và tôn giáo"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-212"
@@ -13003,7 +13003,7 @@ window.TTHCM_DATA = {
       "C": "Vừa trực tiếp, vừa gián tiếp",
       "D": "Phát triển tuần tự"
      },
-     "answer": "A",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-219"
@@ -13011,10 +13011,10 @@ window.TTHCM_DATA = {
     {
      "q": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
      "options": {
-      "A": "Xây dựng nền tảng vật chất và kỷ thuật của chủ nghĩa xã hội",
+      "A": "Xây dựng nền tảng vật chất và kỹ thuật của chủ nghĩa xã hội",
       "B": "Cải tạo nền kinh tế cũ và xây dựng nền kinh tế mới",
       "C": "Không có phương án nào đúng",
-      "D": "Không có phương án nào sai TƯ TƯỞNG HỒ CHÍ MINH VỀ ĐẢNG CỘNG SẢN VIỆT NAM"
+      "D": "Cả A và B đều đúng"
      },
      "answer": "D",
      "explain": "",
@@ -13276,7 +13276,7 @@ window.TTHCM_DATA = {
       "C": "Đường Cách mệnh",
       "D": "Di chúc"
      },
-     "answer": "C",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-240"
@@ -13456,7 +13456,7 @@ window.TTHCM_DATA = {
       "A": "Quân lệnh số 1 của Uỷ ban khởi nghĩa toàn quốc.",
       "B": "Lời kêu gọi Tổng khởi nghĩa của Hồ Chí Minh",
       "C": "Hiệu triệu Tổng khởi nghĩa của Tổng bộ Việt Minh.",
-      "D": "Lời kêu gọi Toàn quốc kháng chiến của Hồ Chí Minh"
+      "D": "Tuyên ngôn Độc lập của nước Việt Nam Dân chủ Cộng hòa"
      },
      "answer": "D",
      "explain": "",
@@ -13640,7 +13640,7 @@ window.TTHCM_DATA = {
       "C": "Phan Bội Châu",
       "D": "Nguyễn Thái Học"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-268"
@@ -13783,7 +13783,7 @@ window.TTHCM_DATA = {
       "C": "Tổ chức của công nhân và nông dân",
       "D": "Tổ chức của các tầng lớp nhân dân"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-279"
@@ -13822,7 +13822,7 @@ window.TTHCM_DATA = {
       "C": "Công nhân, nông dân, lao động trí óc",
       "D": "Học trò, nhà buôn"
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-282"
@@ -13872,7 +13872,7 @@ window.TTHCM_DATA = {
       "A": "Đảng Cộng sản",
       "B": "Nhà nước xã hội chủ nghĩa",
       "C": "Các tổ chức chính trị - xã hội",
-      "D": "Tòa án nhân dân"
+      "D": "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
      },
      "answer": "B",
      "explain": "",
@@ -13887,7 +13887,7 @@ window.TTHCM_DATA = {
       "C": "Vừa quan trọng vừa quyết định",
       "D": "Quan trọng"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-287"
@@ -13900,7 +13900,7 @@ window.TTHCM_DATA = {
       "C": "Đoàn kết công – nông",
       "D": "Đoàn kết toàn dân"
      },
-     "answer": "B",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-288"
@@ -13939,7 +13939,7 @@ window.TTHCM_DATA = {
       "C": "Mặt trận dân tộc thống nhất phản đế Đông Dương",
       "D": "Mặt trận Việt Minh"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-291"
@@ -14004,7 +14004,7 @@ window.TTHCM_DATA = {
       "C": "Đại đoàn kết dân tộc là vấn đề chiến lược",
       "D": "Đại đoàn kết dân tộc là vấn đề cấp bách"
      },
-     "answer": "B",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-296"
@@ -14205,7 +14205,7 @@ window.TTHCM_DATA = {
       "C": "Bài nói chuyện tại Đại hội đại biểu Mặt trận Tổ Quốc Việt Nam lần thứ II",
       "D": "Tuyên ngôn độc lập"
      },
-     "answer": "A",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-311"
@@ -14257,7 +14257,7 @@ window.TTHCM_DATA = {
       "C": "Là nền dân chủ rỗng rãi cho giai cấp công nhân và nhân dân lao động.",
       "D": "Là nền dân chủ thuần tuý"
      },
-     "answer": "D",
+     "answer": "C",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-315"
@@ -14294,7 +14294,7 @@ window.TTHCM_DATA = {
       "A": "Một",
       "B": "Hai",
       "C": "Ba",
-      "D": "Bốn"
+      "D": "Năm"
      },
      "answer": "D",
      "explain": "",
@@ -14322,7 +14322,7 @@ window.TTHCM_DATA = {
       "C": "Trực tiếp",
       "D": "Tự do"
      },
-     "answer": "C",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-320"
@@ -14367,7 +14367,7 @@ window.TTHCM_DATA = {
      "id": "tthcm-STD-323"
     },
     {
-     "q": "Xây dựng nhà nước pháp quyền XHCN của dân, do dân, vì dân ở nước ta hiện nay cần phải làm gì?",
+     "q": "Luận điểm nào sau đây là sai? Xây dựng nhà nước pháp quyền XHCN của dân, do dân, vì dân ở nước ta hiện nay cần phải làm gì?",
      "options": {
       "A": "Tăng cường sự lãnh đạo của Đảng",
       "B": "Dân chủ hoá tổ chức và hoạt động của bộ máy Nhà nước.",
@@ -14435,11 +14435,11 @@ window.TTHCM_DATA = {
      "q": "Theo tư tưởng Hồ Chí Minh, bản chất giai cấp công nhân của nhà nước thể hiện ở:",
      "options": {
       "A": "Nhà nước hoạt động theo nguyên tắc tập trung dân chủ",
-      "B": "Giai cấp công nhân là lực lượng cơ bản của nhà nước",
+      "B": "Cả A, C và D đều đúng",
       "C": "Nhà nước định hướng đưa đất nước đi lên chủ nghĩa xã hội",
       "D": "Nhà nước do Đảng lãnh đạo"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-329"
@@ -14526,11 +14526,11 @@ window.TTHCM_DATA = {
      "q": "Theo tư tưởng Hồ Chí Minh, nhà nước vì dân là nhà nước:",
      "options": {
       "A": "Tất cả đều vì lợi ích của nhân dân",
-      "B": "Do nhân dân làm chủ",
+      "B": "Cả A, C và D đều đúng",
       "C": "Phục vụ nhân dân",
       "D": "Chăm lo mọi mặt đời sống nhân dân"
      },
-     "answer": "A",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-336"
@@ -14621,7 +14621,7 @@ window.TTHCM_DATA = {
       "C": "Do giai cấp công nhân và nhân dân lao động làm chủ",
       "D": "Do giai cấp nông dân làm chủ"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-343"
@@ -14686,7 +14686,7 @@ window.TTHCM_DATA = {
       "C": "Nhà nước trong sạch, không có bất cứ một đặc quyền, đặc lợi nào",
       "D": "Cả a, b, c đều đúng"
      },
-     "answer": "A",
+     "answer": "D",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-348"
@@ -14709,7 +14709,7 @@ window.TTHCM_DATA = {
      "options": {
       "A": "Giai cấp công nhân",
       "B": "Dân chúng số nhiều",
-      "C": "Giai cấp công nhân",
+      "C": "Giai cấp tư sản",
       "D": "Giai cấp tư sản dân tộc"
      },
      "answer": "B",
@@ -14803,7 +14803,7 @@ window.TTHCM_DATA = {
       "C": "Mạnh Tử",
       "D": "Hồ Chí Minh"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-357"
@@ -14840,7 +14840,7 @@ window.TTHCM_DATA = {
       "A": "Vì lợi ích mười năm trồng người, vì lợi ích trăm năm trồng cây",
       "B": "Vì lợi ích mười năm trồng cây, vì lợi ích trăm năm trồng người",
       "C": "Vì lợi ích mười năm, trồng cây; vì lợi ích trăm năm, trồng người.",
-      "D": "Vì lợi ích mười năm thì phải trồng cây; vì lợi ích trăm năm thì phải trồng"
+      "D": "Vì lợi ích mười năm thì phải trồng cây; vì lợi ích trăm năm thì phải trồng người"
      },
      "answer": "D",
      "explain": "",
@@ -15505,7 +15505,7 @@ window.TTHCM_DATA = {
       "C": "5",
       "D": "6"
      },
-     "answer": "B",
+     "answer": "A",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-411"
@@ -15687,7 +15687,7 @@ window.TTHCM_DATA = {
       "C": "Đại hội lần thứ VI",
       "D": "Đại hội lần thứ VIII"
      },
-     "answer": "C",
+     "answer": "B",
      "explain": "",
      "hint": "Nguồn: Đề cương trắc nghiệm Tư tưởng Hồ Chí Minh (Studocu)",
      "id": "tthcm-STD-425"
